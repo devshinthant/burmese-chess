@@ -9,6 +9,8 @@
   "prerequisites": [
     "piece-movement"
   ],
-  "relatedLessons": [],
+  "relatedLessons": [
+    "lesson-check-01"
+  ],
   "examples": []
 }

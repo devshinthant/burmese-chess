@@ -10,6 +10,7 @@ export const HIGHLIGHT = {
   target: { background: 'radial-gradient(circle, rgba(42,26,20,0.28) 22%, transparent 24%)' },
   capture: { background: 'radial-gradient(circle, transparent 58%, rgba(42,26,20,0.28) 60%)' },
   danger: { backgroundColor: 'rgba(142, 31, 26, 0.45)' },
+  goal: { boxShadow: 'inset 0 0 0 4px rgba(192, 138, 36, 0.95)' },
 } satisfies Record<string, CSSProperties>
 
 export const ARROW = {

@@ -1,0 +1,60 @@
+{
+  "id": "lesson-capture-01",
+  "conceptId": "capture",
+  "level": "beginner",
+  "title": {
+    "en": "Take what is free",
+    "my": ""
+  },
+  "instructions": {
+    "en": "You capture by moving onto an enemy piece's square. Two black pieces can be taken by your rook, but only one of them is free. Win a piece without losing your rook.",
+    "my": ""
+  },
+  "startFen": "6k1/4p3/3n4/8/8/8/K7/3R3b w - - 0 1",
+  "playerColor": "white",
+  "opponent": {
+    "mode": "scripted",
+    "skill": 0,
+    "script": [
+      {
+        "expect": [
+          "d1h1"
+        ],
+        "reply": "g8f7"
+      }
+    ]
+  },
+  "solution": [
+    "d1h1"
+  ],
+  "hints": [
+    {
+      "en": "Before you take, ask: can the piece be taken back?",
+      "my": ""
+    },
+    {
+      "en": "The knight on d6 is protected by the pawn on e7. The bishop on h1 is not protected.",
+      "my": ""
+    }
+  ],
+  "success": {
+    "type": "material-gain",
+    "params": {
+      "amount": 3,
+      "maxMoves": 1
+    }
+  },
+  "feedback": {
+    "onGoodMove": {
+      "en": "Well taken.",
+      "my": ""
+    },
+    "onWrongMove": {
+      "en": "That piece is protected: you would lose your rook for it. Look for a piece nobody protects.",
+      "my": ""
+    }
+  },
+  "next": [
+    "lesson-defending-01"
+  ]
+}

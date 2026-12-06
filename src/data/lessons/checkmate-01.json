@@ -1,0 +1,54 @@
+{
+  "id": "lesson-checkmate-01",
+  "conceptId": "checkmate",
+  "level": "beginner",
+  "title": {
+    "en": "Checkmate in one",
+    "my": ""
+  },
+  "instructions": {
+    "en": "Checkmate means the king is in check and has no way out. Find the move that checkmates the black king. Your king can help.",
+    "my": ""
+  },
+  "startFen": "k7/7p/1K6/8/8/8/7P/7Q w - - 0 1",
+  "playerColor": "white",
+  "opponent": {
+    "mode": "scripted",
+    "skill": 0,
+    "script": [
+      {}
+    ]
+  },
+  "solution": [
+    "h1b7"
+  ],
+  "hints": [
+    {
+      "en": "The black king is stuck in the corner. Your king already covers a7 and b7.",
+      "my": ""
+    },
+    {
+      "en": "Put your queen next to the black king where your own king protects her.",
+      "my": ""
+    }
+  ],
+  "success": {
+    "type": "checkmate",
+    "params": {
+      "maxMoves": 1
+    }
+  },
+  "feedback": {
+    "onGoodMove": {
+      "en": "Checkmate!",
+      "my": ""
+    },
+    "onWrongMove": {
+      "en": "That is not checkmate: the black king can still escape or take. Look for a protected square next to it.",
+      "my": ""
+    }
+  },
+  "next": [
+    "lesson-fork-01"
+  ]
+}

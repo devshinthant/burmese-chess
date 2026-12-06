@@ -9,6 +9,8 @@
   "prerequisites": [
     "check"
   ],
-  "relatedLessons": [],
+  "relatedLessons": [
+    "lesson-checkmate-01"
+  ],
   "examples": []
 }

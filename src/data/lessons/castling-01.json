@@ -1,0 +1,54 @@
+{
+  "id": "lesson-castling-01",
+  "conceptId": "castling",
+  "level": "beginner",
+  "title": {
+    "en": "Castle to safety",
+    "my": ""
+  },
+  "instructions": {
+    "en": "Castling moves your king to safety and brings a rook into play in one move. Move your king two squares towards the h1 rook to castle kingside.",
+    "my": ""
+  },
+  "startFen": "r1bqk2r/pppp1ppp/2n2n2/2b1p3/2B1P3/5N2/PPPP1PPP/RNBQK2R w KQkq - 4 4",
+  "playerColor": "white",
+  "opponent": {
+    "mode": "scripted",
+    "skill": 0,
+    "script": [
+      {}
+    ]
+  },
+  "solution": [
+    "e1g1"
+  ],
+  "hints": [
+    {
+      "en": "The squares f1 and g1 are empty, and your king and rook have not moved yet.",
+      "my": ""
+    },
+    {
+      "en": "Move the king from e1 to g1; the rook jumps over to f1.",
+      "my": ""
+    }
+  ],
+  "success": {
+    "type": "piece-on-square",
+    "params": {
+      "piece": "k",
+      "square": "g1",
+      "maxMoves": 1
+    }
+  },
+  "feedback": {
+    "onGoodMove": {
+      "en": "Castled. Your king is tucked away behind its pawns.",
+      "my": ""
+    },
+    "onWrongMove": {
+      "en": "That isn't castling. Move the king two squares towards the h1 rook.",
+      "my": ""
+    }
+  },
+  "next": []
+}

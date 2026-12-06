@@ -1,0 +1,67 @@
+{
+  "id": "lesson-skewer-01",
+  "conceptId": "skewer",
+  "level": "beginner",
+  "title": {
+    "en": "Skewer",
+    "my": ""
+  },
+  "instructions": {
+    "en": "A skewer is like a pin turned around: you attack the more valuable piece, it moves away, and you take the piece behind it. Check the king so that the rook behind it falls.",
+    "my": ""
+  },
+  "startFen": "3r4/7p/8/8/3k4/8/7P/K6R w - - 0 1",
+  "playerColor": "white",
+  "opponent": {
+    "mode": "scripted",
+    "skill": 0,
+    "script": [
+      {
+        "expect": [
+          "h1d1"
+        ],
+        "reply": "d4e5"
+      },
+      {
+        "expect": [
+          "d1d8"
+        ],
+        "reply": "e5f6"
+      }
+    ]
+  },
+  "solution": [
+    "h1d1",
+    "d1d8"
+  ],
+  "hints": [
+    {
+      "en": "The king and the black rook are on the same file.",
+      "my": ""
+    },
+    {
+      "en": "Check the king along that file; when it steps aside, the rook is yours.",
+      "my": ""
+    }
+  ],
+  "success": {
+    "type": "material-gain",
+    "params": {
+      "amount": 3,
+      "maxMoves": 2
+    }
+  },
+  "feedback": {
+    "onGoodMove": {
+      "en": "The king had to step aside. Now take what was behind it.",
+      "my": ""
+    },
+    "onWrongMove": {
+      "en": "Check along the line that has the king in front and the rook behind.",
+      "my": ""
+    }
+  },
+  "next": [
+    "lesson-back-rank-mate-01"
+  ]
+}

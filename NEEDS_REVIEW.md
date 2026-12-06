@@ -79,7 +79,7 @@ _None._
 
 ## Interface text (my.json)
 
-### Draft Burmese to check (83)
+### Draft Burmese to check (90)
 
 | Key | English | Burmese |
 | --- | --- | --- |
@@ -112,7 +112,6 @@ _None._
 | `concept.leadsTo` | Leads to | ဆက်လက် လေ့လာရန် |
 | `concept.startingPoint` | A starting point: nothing to learn first. | စတင်ရာ အချက် ဖြစ်သည်။ ဦးစွာ လေ့လာရန် မလိုပါ။ |
 | `concept.nothingYet` | Nothing builds on this yet. | ဤအယူအဆပေါ်တွင် ဆက်လက် တည်ဆောက်ထားသည့်အရာ မရှိသေးပါ။ |
-| `concept.lessonsComing` | Lessons for this idea arrive in phase {phase}. | ဤအယူအဆအတွက် သင်ခန်းစာများကို အဆင့် {phase} တွင် ရရှိမည်။ |
 | `concept.close` | Close | ပိတ်ရန် |
 | `nav.analyse` | Analyse | သုံးသပ်ရန် |
 | `nav.play` | Play | ကစားရန် |
@@ -166,8 +165,16 @@ _None._
 | `play.you` | You | သင် |
 | `play.computer` | Computer (level {level}) | ကွန်ပျူတာ (အဆင့် {level}) |
 | `play.warning.takeBack` | Take it back | နောက်ပြန်ယူရန် |
+| `lessons.title` | Lessons | သင်ခန်းစာများ |
+| `lessons.done` | Done | ပြီးပါပြီ |
+| `lesson.yourMove` | Your move | သင့်အလှည့် |
+| `lesson.hint` | Hint | အရိပ်အမြွက် |
+| `lesson.tryAgain` | Try again | ထပ်ကြိုးစားပါ |
+| `lesson.restart` | Start over | အစက ပြန်စရန် |
+| `lesson.next` | Next lesson | နောက်သင်ခန်းစာ |
+| `concept.lessons` | Lessons | သင်ခန်းစာများ |
 
-### Missing Burmese (70)
+### Missing Burmese (80)
 
 | Key | English | Burmese |
 | --- | --- | --- |
@@ -241,6 +248,16 @@ _None._
 | `hint.center` | Fight for the center squares. |  |
 | `hint.capture` | Look at the captures available. |  |
 | `hint.general` | Look at checks, captures and threats first, then improve your worst piece. |  |
+| `lessons.subtitle` | Short games that each teach one idea. Finish a lesson to open the next one. |  |
+| `lessons.locked` | Finish the lesson before this one to open it. |  |
+| `lessons.progress` | {done} of {total} done |  |
+| `lesson.opponentThinking` | The opponent is replying… |  |
+| `lesson.showMove` | Show the move |  |
+| `lesson.passed` | Lesson complete! |  |
+| `lesson.all` | All lessons |  |
+| `lesson.goal` | Goal |  |
+| `lesson.notFound` | This lesson doesn't exist. |  |
+| `concept.noLessons` | No lesson for this idea yet. |  |
 
 ## Concept summaries (src/data/concepts)
 
@@ -289,3 +306,74 @@ _None._
 | `tactic` | A short, forcing sequence of moves that wins material or gives checkmate. Tactics usually begin with checks, captures or threats. |  |
 | `threat` | A move that prepares to win something on the next move, such as attacking an undefended piece or threatening checkmate. After every opponent move, ask what it threatens. |  |
 | `trade` | Exchanging pieces of about the same value. Trades are good when they help your position, for example when you are already ahead in material. |  |
+
+## Lessons (src/data/lessons)
+
+### Draft Burmese to check (0)
+
+_None._
+
+### Missing Burmese (60)
+
+| Lesson text | English | Burmese |
+| --- | --- | --- |
+| `lesson-piece-movement-01.title` | How the knight moves |  |
+| `lesson-piece-movement-01.instructions` | The knight moves in an L shape: two squares one way, then one square to the side. It can jump over pieces. Bring your knight to the marked square e5 in two moves. |  |
+| `lesson-piece-movement-01.hint1` | From g1 the knight can reach e2, f3 or h3. |  |
+| `lesson-piece-movement-01.hint2` | Which of those squares is an L-shape away from e5? |  |
+| `lesson-piece-movement-01.onGoodMove` | Good. Now one more jump. |  |
+| `lesson-piece-movement-01.onWrongMove` | That square doesn't lead to e5 in time. Try another L-shaped jump. |  |
+| `lesson-capture-01.title` | Take what is free |  |
+| `lesson-capture-01.instructions` | You capture by moving onto an enemy piece's square. Two black pieces can be taken by your rook, but only one of them is free. Win a piece without losing your rook. |  |
+| `lesson-capture-01.hint1` | Before you take, ask: can the piece be taken back? |  |
+| `lesson-capture-01.hint2` | The knight on d6 is protected by the pawn on e7. The bishop on h1 is not protected. |  |
+| `lesson-capture-01.onGoodMove` | Well taken. |  |
+| `lesson-capture-01.onWrongMove` | That piece is protected: you would lose your rook for it. Look for a piece nobody protects. |  |
+| `lesson-defending-01.title` | Keep your pieces safe |  |
+| `lesson-defending-01.instructions` | The black rook attacks your knight on e5. Save it: move it to a safe square, or protect it with a pawn. Then keep all your pieces safe for one more move. |  |
+| `lesson-defending-01.hint1` | Which of your pawns could stand next to the knight to protect it? |  |
+| `lesson-defending-01.hint2` | A pawn on d4 or f4 would protect the knight on e5. |  |
+| `lesson-defending-01.onGoodMove` | Your pieces are safe. Watch what the computer attacks next. |  |
+| `lesson-defending-01.onWrongMove` | You lost material. Look at which black pieces attack yours before you move. |  |
+| `lesson-check-01.title` | Give check safely |  |
+| `lesson-check-01.instructions` | A check attacks the enemy king. Give check with your queen, but on a square where the king cannot take her. |  |
+| `lesson-check-01.hint1` | The queen moves along straight lines and diagonals. Which lines reach the king on e8? |  |
+| `lesson-check-01.hint2` | The king can take a piece standing right next to it, unless that piece is protected. |  |
+| `lesson-check-01.onGoodMove` | Check! |  |
+| `lesson-check-01.onWrongMove` | That check puts the queen next to the king with no protection, so the king just takes her. Check from further away. |  |
+| `lesson-checkmate-01.title` | Checkmate in one |  |
+| `lesson-checkmate-01.instructions` | Checkmate means the king is in check and has no way out. Find the move that checkmates the black king. Your king can help. |  |
+| `lesson-checkmate-01.hint1` | The black king is stuck in the corner. Your king already covers a7 and b7. |  |
+| `lesson-checkmate-01.hint2` | Put your queen next to the black king where your own king protects her. |  |
+| `lesson-checkmate-01.onGoodMove` | Checkmate! |  |
+| `lesson-checkmate-01.onWrongMove` | That is not checkmate: the black king can still escape or take. Look for a protected square next to it. |  |
+| `lesson-fork-01.title` | Knight fork |  |
+| `lesson-fork-01.instructions` | A fork is one piece attacking two at once. Jump your knight to a square where it checks the king and attacks the rook at the same time, then win the rook. |  |
+| `lesson-fork-01.hint1` | Look for a square that is a knight's jump from both the king on e8 and the rook on a8. |  |
+| `lesson-fork-01.hint2` | From c7, the knight attacks e8 and a8. |  |
+| `lesson-fork-01.onGoodMove` | Fork! The king must move, and the rook is left alone. |  |
+| `lesson-fork-01.onWrongMove` | Look for the one knight jump that attacks the king and the rook together. |  |
+| `lesson-pin-01.title` | Pin the queen |  |
+| `lesson-pin-01.instructions` | A pin attacks a piece that cannot move away without exposing a more valuable piece behind it. Pin the black queen to her king, then win her. |  |
+| `lesson-pin-01.hint1` | The queen and the king stand on the same file. |  |
+| `lesson-pin-01.hint2` | Put your rook on that file, protected by your king. |  |
+| `lesson-pin-01.onGoodMove` | The queen is pinned: she cannot step off the file without leaving her king in check. |  |
+| `lesson-pin-01.onWrongMove` | Find a line that holds both the queen and the king behind her. |  |
+| `lesson-skewer-01.title` | Skewer |  |
+| `lesson-skewer-01.instructions` | A skewer is like a pin turned around: you attack the more valuable piece, it moves away, and you take the piece behind it. Check the king so that the rook behind it falls. |  |
+| `lesson-skewer-01.hint1` | The king and the black rook are on the same file. |  |
+| `lesson-skewer-01.hint2` | Check the king along that file; when it steps aside, the rook is yours. |  |
+| `lesson-skewer-01.onGoodMove` | The king had to step aside. Now take what was behind it. |  |
+| `lesson-skewer-01.onWrongMove` | Check along the line that has the king in front and the rook behind. |  |
+| `lesson-back-rank-mate-01.title` | Back-rank mate |  |
+| `lesson-back-rank-mate-01.instructions` | The black king is shut in by its own pawns. Find the checkmate on the back rank. |  |
+| `lesson-back-rank-mate-01.hint1` | The pawns on f7, g7 and h7 block the king's escape. |  |
+| `lesson-back-rank-mate-01.hint2` | A rook check on the eighth rank cannot be escaped or blocked here. |  |
+| `lesson-back-rank-mate-01.onGoodMove` | Back-rank mate! |  |
+| `lesson-back-rank-mate-01.onWrongMove` | Not checkmate yet. Which rank is the black king trapped on? |  |
+| `lesson-castling-01.title` | Castle to safety |  |
+| `lesson-castling-01.instructions` | Castling moves your king to safety and brings a rook into play in one move. Move your king two squares towards the h1 rook to castle kingside. |  |
+| `lesson-castling-01.hint1` | The squares f1 and g1 are empty, and your king and rook have not moved yet. |  |
+| `lesson-castling-01.hint2` | Move the king from e1 to g1; the rook jumps over to f1. |  |
+| `lesson-castling-01.onGoodMove` | Castled. Your king is tucked away behind its pawns. |  |
+| `lesson-castling-01.onWrongMove` | That isn't castling. Move the king two squares towards the h1 rook. |  |

@@ -9,6 +9,8 @@
   "prerequisites": [
     "pin"
   ],
-  "relatedLessons": [],
+  "relatedLessons": [
+    "lesson-skewer-01"
+  ],
   "examples": []
 }

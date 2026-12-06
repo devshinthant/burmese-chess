@@ -18,7 +18,7 @@ const SECTIONS: {
 }[] = [
   { id: 'analyse', title: 'home.analyse.title', description: 'home.analyse.description', to: '/analyse', phase: 1, Icon: AnalyseIcon },
   { id: 'play', title: 'home.play.title', description: 'home.play.description', to: '/play', phase: 3, Icon: PlayIcon },
-  { id: 'lessons', title: 'home.lessons.title', description: 'home.lessons.description', phase: 4, Icon: LessonsIcon },
+  { id: 'lessons', title: 'home.lessons.title', description: 'home.lessons.description', to: '/lessons', phase: 4, Icon: LessonsIcon },
 ]
 
 export default function HomePage() {

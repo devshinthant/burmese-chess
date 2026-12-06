@@ -139,10 +139,6 @@
     "text": "ဤအယူအဆပေါ်တွင် ဆက်လက် တည်ဆောက်ထားသည့်အရာ မရှိသေးပါ။",
     "needsReview": true
   },
-  "concept.lessonsComing": {
-    "text": "ဤအယူအဆအတွက် သင်ခန်းစာများကို အဆင့် {phase} တွင် ရရှိမည်။",
-    "needsReview": true
-  },
   "concept.close": {
     "text": "ပိတ်ရန်",
     "needsReview": true
@@ -539,6 +535,68 @@
     "text": ""
   },
   "hint.general": {
+    "text": ""
+  },
+  "lessons.title": {
+    "text": "သင်ခန်းစာများ",
+    "needsReview": true
+  },
+  "lessons.subtitle": {
+    "text": ""
+  },
+  "lessons.done": {
+    "text": "ပြီးပါပြီ",
+    "needsReview": true
+  },
+  "lessons.locked": {
+    "text": ""
+  },
+  "lessons.progress": {
+    "text": ""
+  },
+  "lesson.yourMove": {
+    "text": "သင့်အလှည့်",
+    "needsReview": true
+  },
+  "lesson.opponentThinking": {
+    "text": ""
+  },
+  "lesson.hint": {
+    "text": "အရိပ်အမြွက်",
+    "needsReview": true
+  },
+  "lesson.showMove": {
+    "text": ""
+  },
+  "lesson.tryAgain": {
+    "text": "ထပ်ကြိုးစားပါ",
+    "needsReview": true
+  },
+  "lesson.restart": {
+    "text": "အစက ပြန်စရန်",
+    "needsReview": true
+  },
+  "lesson.passed": {
+    "text": ""
+  },
+  "lesson.next": {
+    "text": "နောက်သင်ခန်းစာ",
+    "needsReview": true
+  },
+  "lesson.all": {
+    "text": ""
+  },
+  "lesson.goal": {
+    "text": ""
+  },
+  "lesson.notFound": {
+    "text": ""
+  },
+  "concept.lessons": {
+    "text": "သင်ခန်းစာများ",
+    "needsReview": true
+  },
+  "concept.noLessons": {
     "text": ""
   }
 }

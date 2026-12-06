@@ -1,0 +1,54 @@
+{
+  "id": "lesson-back-rank-mate-01",
+  "conceptId": "back-rank-mate",
+  "level": "beginner",
+  "title": {
+    "en": "Back-rank mate",
+    "my": ""
+  },
+  "instructions": {
+    "en": "The black king is shut in by its own pawns. Find the checkmate on the back rank.",
+    "my": ""
+  },
+  "startFen": "6k1/5ppp/8/8/8/8/r4PPP/3R2K1 w - - 0 1",
+  "playerColor": "white",
+  "opponent": {
+    "mode": "scripted",
+    "skill": 0,
+    "script": [
+      {}
+    ]
+  },
+  "solution": [
+    "d1d8"
+  ],
+  "hints": [
+    {
+      "en": "The pawns on f7, g7 and h7 block the king's escape.",
+      "my": ""
+    },
+    {
+      "en": "A rook check on the eighth rank cannot be escaped or blocked here.",
+      "my": ""
+    }
+  ],
+  "success": {
+    "type": "checkmate",
+    "params": {
+      "maxMoves": 1
+    }
+  },
+  "feedback": {
+    "onGoodMove": {
+      "en": "Back-rank mate!",
+      "my": ""
+    },
+    "onWrongMove": {
+      "en": "Not checkmate yet. Which rank is the black king trapped on?",
+      "my": ""
+    }
+  },
+  "next": [
+    "lesson-castling-01"
+  ]
+}

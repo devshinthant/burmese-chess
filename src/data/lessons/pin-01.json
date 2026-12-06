@@ -1,0 +1,67 @@
+{
+  "id": "lesson-pin-01",
+  "conceptId": "pin",
+  "level": "beginner",
+  "title": {
+    "en": "Pin the queen",
+    "my": ""
+  },
+  "instructions": {
+    "en": "A pin attacks a piece that cannot move away without exposing a more valuable piece behind it. Pin the black queen to her king, then win her.",
+    "my": ""
+  },
+  "startFen": "4k3/7p/8/4q3/8/8/3K3P/R7 w - - 0 1",
+  "playerColor": "white",
+  "opponent": {
+    "mode": "scripted",
+    "skill": 0,
+    "script": [
+      {
+        "expect": [
+          "a1e1"
+        ],
+        "reply": "e5e1"
+      },
+      {
+        "expect": [
+          "d2e1"
+        ],
+        "reply": "e8d7"
+      }
+    ]
+  },
+  "solution": [
+    "a1e1",
+    "d2e1"
+  ],
+  "hints": [
+    {
+      "en": "The queen and the king stand on the same file.",
+      "my": ""
+    },
+    {
+      "en": "Put your rook on that file, protected by your king.",
+      "my": ""
+    }
+  ],
+  "success": {
+    "type": "material-gain",
+    "params": {
+      "amount": 3,
+      "maxMoves": 2
+    }
+  },
+  "feedback": {
+    "onGoodMove": {
+      "en": "The queen is pinned: she cannot step off the file without leaving her king in check.",
+      "my": ""
+    },
+    "onWrongMove": {
+      "en": "Find a line that holds both the queen and the king behind her.",
+      "my": ""
+    }
+  },
+  "next": [
+    "lesson-skewer-01"
+  ]
+}

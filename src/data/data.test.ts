@@ -6,6 +6,8 @@ import { validateConceptGraph, type ConceptLinks } from '../lib/validate/concept
 import { validateGlossary, validateMessages } from '../lib/validate/i18n'
 import { validateConceptContent } from '../lib/validate/concepts'
 import { buildReviewDoc } from '../lib/review/needsReview'
+import { validateLessons } from '../lib/validate/lessons'
+import type { Lesson } from '../lib/lessons/types'
 
 // Build-time checks on the real content. `pnpm build` runs these first and stops on failure.
 
@@ -24,8 +26,13 @@ it('concept files are well formed and named by glossary terms', () => {
   expect(validateConceptContent(content, new Set(Object.keys(glossaryData)))).toEqual([])
 })
 
+const lessons = Object.values(import.meta.glob<Lesson>('./lessons/*.json', { eager: true, import: 'default' }))
+
+it('lessons are well formed and every scripted solution wins', () => {
+  expect(validateLessons(lessons, concepts as { id: string; relatedLessons: string[] }[])).toEqual([])
+})
+
 it('concept graph is valid', () => {
-  const lessons = Object.values(import.meta.glob<{ id: string }>('./lessons/*.json', { eager: true, import: 'default' }))
   expect(validateConceptGraph(concepts, new Set(lessons.map((l) => l.id)))).toEqual([])
 })
 

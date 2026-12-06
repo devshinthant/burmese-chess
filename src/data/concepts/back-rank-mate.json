@@ -10,6 +10,8 @@
     "checkmate",
     "pawn-shield"
   ],
-  "relatedLessons": [],
+  "relatedLessons": [
+    "lesson-back-rank-mate-01"
+  ],
   "examples": []
 }

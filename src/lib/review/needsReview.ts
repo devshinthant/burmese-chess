@@ -1,5 +1,7 @@
 import { en, glossary, my } from '../../i18n'
 import { CONCEPTS } from '../concepts'
+import { LESSONS } from '../lessons'
+import type { LocalText } from '../concepts'
 
 interface Row {
   key: string
@@ -23,6 +25,17 @@ export function buildReviewDoc(): string {
   const terms = Object.entries(glossary).map(([key, e]) => ({ key, en: e.en, text: e.my, needsReview: e.needsReview }))
 
   const summaries = CONCEPTS.map((c) => ({ key: c.id, en: c.summary.en, text: c.summary.my, needsReview: c.summary.needsReview }))
+
+  const lessonTexts = LESSONS.flatMap((l) => {
+    const fields: [string, LocalText][] = [
+      ['title', l.title],
+      ['instructions', l.instructions],
+      ...l.hints.map((h, i): [string, LocalText] => [`hint${i + 1}`, h]),
+      ['onGoodMove', l.feedback.onGoodMove],
+      ['onWrongMove', l.feedback.onWrongMove],
+    ]
+    return fields.map(([field, t]) => ({ key: `${l.id}.${field}`, en: t.en, text: t.my, needsReview: t.needsReview }))
+  })
 
   const section = (title: string, items: { key: string; en: string; text: string; needsReview?: boolean }[], keyLabel: string) => {
     const missing = items.filter((i) => !i.text).map((i) => ({ key: i.key, en: i.en, my: '' }))
@@ -49,5 +62,6 @@ export function buildReviewDoc(): string {
     section('Chess terms (glossary.json)', terms, 'Term'),
     section('Interface text (my.json)', messages, 'Key'),
     section('Concept summaries (src/data/concepts)', summaries, 'Concept'),
+    section('Lessons (src/data/lessons)', lessonTexts, 'Lesson text'),
   ].join('\n')
 }

@@ -1,0 +1,67 @@
+{
+  "id": "lesson-piece-movement-01",
+  "conceptId": "piece-movement",
+  "level": "beginner",
+  "title": {
+    "en": "How the knight moves",
+    "my": ""
+  },
+  "instructions": {
+    "en": "The knight moves in an L shape: two squares one way, then one square to the side. It can jump over pieces. Bring your knight to the marked square e5 in two moves.",
+    "my": ""
+  },
+  "startFen": "7k/7p/8/8/8/8/P7/K5N1 w - - 0 1",
+  "playerColor": "white",
+  "opponent": {
+    "mode": "scripted",
+    "skill": 0,
+    "script": [
+      {
+        "expect": [
+          "g1f3"
+        ],
+        "reply": "h7h6"
+      },
+      {
+        "expect": [
+          "f3e5"
+        ]
+      }
+    ]
+  },
+  "solution": [
+    "g1f3",
+    "f3e5"
+  ],
+  "hints": [
+    {
+      "en": "From g1 the knight can reach e2, f3 or h3.",
+      "my": ""
+    },
+    {
+      "en": "Which of those squares is an L-shape away from e5?",
+      "my": ""
+    }
+  ],
+  "success": {
+    "type": "piece-on-square",
+    "params": {
+      "piece": "n",
+      "square": "e5",
+      "maxMoves": 2
+    }
+  },
+  "feedback": {
+    "onGoodMove": {
+      "en": "Good. Now one more jump.",
+      "my": ""
+    },
+    "onWrongMove": {
+      "en": "That square doesn't lead to e5 in time. Try another L-shaped jump.",
+      "my": ""
+    }
+  },
+  "next": [
+    "lesson-capture-01"
+  ]
+}

@@ -9,6 +9,8 @@
   "prerequisites": [
     "capture"
   ],
-  "relatedLessons": [],
+  "relatedLessons": [
+    "lesson-defending-01"
+  ],
   "examples": []
 }

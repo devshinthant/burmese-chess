@@ -10,6 +10,8 @@
     "piece-movement",
     "check"
   ],
-  "relatedLessons": [],
+  "relatedLessons": [
+    "lesson-castling-01"
+  ],
   "examples": []
 }

@@ -9,6 +9,8 @@
   "prerequisites": [
     "tactic"
   ],
-  "relatedLessons": [],
+  "relatedLessons": [
+    "lesson-pin-01"
+  ],
   "examples": []
 }

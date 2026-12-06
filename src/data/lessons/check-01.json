@@ -1,0 +1,60 @@
+{
+  "id": "lesson-check-01",
+  "conceptId": "check",
+  "level": "beginner",
+  "title": {
+    "en": "Give check safely",
+    "my": ""
+  },
+  "instructions": {
+    "en": "A check attacks the enemy king. Give check with your queen, but on a square where the king cannot take her.",
+    "my": ""
+  },
+  "startFen": "4k3/7p/8/8/8/8/7P/3QK3 w - - 0 1",
+  "playerColor": "white",
+  "opponent": {
+    "mode": "scripted",
+    "skill": 0,
+    "script": [
+      {
+        "expect": [
+          "d1a4",
+          "d1e2",
+          "d1h5"
+        ]
+      }
+    ]
+  },
+  "solution": [
+    "d1h5"
+  ],
+  "hints": [
+    {
+      "en": "The queen moves along straight lines and diagonals. Which lines reach the king on e8?",
+      "my": ""
+    },
+    {
+      "en": "The king can take a piece standing right next to it, unless that piece is protected.",
+      "my": ""
+    }
+  ],
+  "success": {
+    "type": "give-check",
+    "params": {
+      "maxMoves": 1
+    }
+  },
+  "feedback": {
+    "onGoodMove": {
+      "en": "Check!",
+      "my": ""
+    },
+    "onWrongMove": {
+      "en": "That check puts the queen next to the king with no protection, so the king just takes her. Check from further away.",
+      "my": ""
+    }
+  },
+  "next": [
+    "lesson-checkmate-01"
+  ]
+}

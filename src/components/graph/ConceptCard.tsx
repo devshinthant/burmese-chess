@@ -1,7 +1,10 @@
+import { Link } from 'react-router'
 import { term, type TermId } from '../../i18n'
 import { useLang } from '../../i18n/I18nProvider'
 import { Rendered, T } from '../../i18n/T'
 import { CONCEPT_BY_ID, dependentsOf, localText, type Concept } from '../../lib/concepts'
+import { LESSON_BY_ID } from '../../lib/lessons'
+import { useProgress } from '../../lib/progress'
 import { CATEGORY_COLOR } from './KnowledgeGraph'
 
 function ConceptChips({ ids, onPick }: { ids: string[]; onPick: (id: string) => void }) {
@@ -39,6 +42,8 @@ export function ConceptCard({
   const { lang } = useLang()
   const name = term(concept.id, lang)
   const dependents = dependentsOf(concept.id).map((c) => c.id as string)
+  const lessons = concept.relatedLessons.flatMap((id) => LESSON_BY_ID.get(id) ?? [])
+  const progress = useProgress()
 
   return (
     <article className="rounded-2xl border-t-4 bg-white/80 p-5 shadow-sm ring-1 ring-gold-soft md:p-6" style={{ borderTopColor: CATEGORY_COLOR[concept.category] }}>
@@ -100,9 +105,27 @@ export function ConceptCard({
         </p>
       )}
 
-      <p className="mt-5 rounded-xl bg-paper-deep/70 px-4 py-3 text-sm text-ink-soft">
-        <T k="concept.lessonsComing" params={{ phase: 4 }} />
-      </p>
+      <h3 className="mt-5 mb-2 text-sm font-bold text-ink-soft">
+        <T k="concept.lessons" />
+      </h3>
+      {lessons.length > 0 ? (
+        <ul className="space-y-2">
+          {lessons.map((l) => (
+            <li key={l.id}>
+              <Link
+                to={`/lessons/${l.id}`}
+                className="flex min-h-11 items-center gap-2 rounded-xl bg-lacquer/5 px-4 font-bold text-lacquer ring-1 ring-lacquer/20 transition-colors hover:bg-lacquer/10"
+              >
+                {progress.lessons[l.id] ? '✓' : '▶'} <Rendered t={localText(l.title, lang)} />
+              </Link>
+            </li>
+          ))}
+        </ul>
+      ) : (
+        <p className="text-sm text-ink-soft">
+          <T k="concept.noLessons" />
+        </p>
+      )}
     </article>
   )
 }

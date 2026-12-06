@@ -9,6 +9,8 @@
   "prerequisites": [
     "tactic"
   ],
-  "relatedLessons": [],
+  "relatedLessons": [
+    "lesson-fork-01"
+  ],
   "examples": []
 }
