@@ -1,0 +1,218 @@
+{
+  "king": {
+    "en": "King",
+    "my": ""
+  },
+  "queen": {
+    "en": "Queen",
+    "my": ""
+  },
+  "rook": {
+    "en": "Rook",
+    "my": ""
+  },
+  "bishop": {
+    "en": "Bishop",
+    "my": ""
+  },
+  "knight": {
+    "en": "Knight",
+    "my": ""
+  },
+  "pawn": {
+    "en": "Pawn",
+    "my": ""
+  },
+  "piece": {
+    "en": "Piece",
+    "my": ""
+  },
+  "square": {
+    "en": "Square",
+    "my": ""
+  },
+  "file": {
+    "en": "File",
+    "my": ""
+  },
+  "rank": {
+    "en": "Rank",
+    "my": ""
+  },
+  "diagonal": {
+    "en": "Diagonal",
+    "my": ""
+  },
+  "move": {
+    "en": "Move",
+    "my": ""
+  },
+  "capture": {
+    "en": "Capture",
+    "my": ""
+  },
+  "check": {
+    "en": "Check",
+    "my": ""
+  },
+  "checkmate": {
+    "en": "Checkmate",
+    "my": ""
+  },
+  "stalemate": {
+    "en": "Stalemate",
+    "my": ""
+  },
+  "castling": {
+    "en": "Castling",
+    "my": ""
+  },
+  "en-passant": {
+    "en": "En passant",
+    "my": ""
+  },
+  "promotion": {
+    "en": "Promotion",
+    "my": ""
+  },
+  "material": {
+    "en": "Material",
+    "my": ""
+  },
+  "trade": {
+    "en": "Trade (exchange)",
+    "my": ""
+  },
+  "threat": {
+    "en": "Threat",
+    "my": ""
+  },
+  "tempo": {
+    "en": "Tempo",
+    "my": ""
+  },
+  "opening": {
+    "en": "Opening",
+    "my": ""
+  },
+  "middlegame": {
+    "en": "Middlegame",
+    "my": ""
+  },
+  "endgame": {
+    "en": "Endgame",
+    "my": ""
+  },
+  "development": {
+    "en": "Development",
+    "my": ""
+  },
+  "center-control": {
+    "en": "Center control",
+    "my": ""
+  },
+  "king-safety": {
+    "en": "King safety",
+    "my": ""
+  },
+  "pawn-shield": {
+    "en": "Pawn shield",
+    "my": ""
+  },
+  "hanging-piece": {
+    "en": "Hanging piece",
+    "my": ""
+  },
+  "fork": {
+    "en": "Fork",
+    "my": ""
+  },
+  "pin": {
+    "en": "Pin",
+    "my": ""
+  },
+  "skewer": {
+    "en": "Skewer",
+    "my": ""
+  },
+  "discovered-attack": {
+    "en": "Discovered attack",
+    "my": ""
+  },
+  "back-rank-mate": {
+    "en": "Back-rank mate",
+    "my": ""
+  },
+  "open-file": {
+    "en": "Open file",
+    "my": ""
+  },
+  "semi-open-file": {
+    "en": "Semi-open file",
+    "my": ""
+  },
+  "isolated-pawn": {
+    "en": "Isolated pawn",
+    "my": ""
+  },
+  "doubled-pawns": {
+    "en": "Doubled pawns",
+    "my": ""
+  },
+  "passed-pawn": {
+    "en": "Passed pawn",
+    "my": ""
+  },
+  "outpost": {
+    "en": "Outpost",
+    "my": ""
+  },
+  "bishop-pair": {
+    "en": "Bishop pair",
+    "my": ""
+  },
+  "space": {
+    "en": "Space",
+    "my": ""
+  },
+  "best-move": {
+    "en": "Best move",
+    "my": ""
+  },
+  "good-move": {
+    "en": "Good move",
+    "my": ""
+  },
+  "inaccuracy": {
+    "en": "Inaccuracy",
+    "my": ""
+  },
+  "mistake": {
+    "en": "Mistake",
+    "my": ""
+  },
+  "blunder": {
+    "en": "Blunder",
+    "my": ""
+  },
+  "evaluation": {
+    "en": "Evaluation",
+    "my": ""
+  },
+  "hint": {
+    "en": "Hint",
+    "my": ""
+  },
+  "takeback": {
+    "en": "Takeback",
+    "my": ""
+  },
+  "tactic": {
+    "en": "Tactic",
+    "my": ""
+  },
+  "strategy": {
+    "en": "Strategy",
+    "my": ""
+  }
+}

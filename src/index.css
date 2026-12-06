@@ -1,0 +1,18 @@
+@import 'tailwindcss';
+@import '@fontsource/noto-sans-myanmar/myanmar-400.css';
+@import '@fontsource/noto-sans-myanmar/myanmar-700.css';
+
+@theme {
+  /* Myanmar glyphs come from Noto Sans Myanmar; Latin falls through to the system font. */
+  --font-sans: 'Noto Sans Myanmar', ui-sans-serif, system-ui, sans-serif;
+}
+
+/* Myanmar script stacks marks above and below the line, so it needs more line height. */
+:lang(my) {
+  line-height: 1.8;
+}
+
+html,
+body {
+  background-color: var(--color-stone-950);
+}

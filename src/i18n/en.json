@@ -1,0 +1,14 @@
+{
+  "app.title": "Burmese Chess Coach",
+  "app.tagline": "Learn chess with a reason for every move.",
+  "lang.label": "Language",
+  "lang.autonym": "English",
+  "i18n.missingTranslation": "Burmese translation not available yet",
+  "common.comingSoon": "Coming in phase {phase}",
+  "home.analyse.title": "Analyse a game",
+  "home.analyse.description": "Paste a PGN and see why each move was good or bad.",
+  "home.play.title": "Play the AI",
+  "home.play.description": "Play at your level, with hints and takebacks.",
+  "home.lessons.title": "Lessons",
+  "home.lessons.description": "Learn tactics and strategy by playing short games."
+}
