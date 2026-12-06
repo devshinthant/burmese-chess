@@ -1,0 +1,14 @@
+{
+  "id": "checkmate",
+  "level": "beginner",
+  "category": "rules",
+  "summary": {
+    "en": "Check with no legal way out. Checkmate ends the game, and the side giving it wins.",
+    "my": ""
+  },
+  "prerequisites": [
+    "check"
+  ],
+  "relatedLessons": [],
+  "examples": []
+}

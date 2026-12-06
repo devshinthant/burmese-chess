@@ -23,8 +23,21 @@ Source brief: `chess-project-brief.md` (Burmese Chess Coach). Build one phase at
 - `NEEDS_REVIEW.md` is generated from the data; the build fails if it is stale (`pnpm review:update` regenerates it).
 - Responsive placeholder home page (phone/tablet/desktop) with language switch.
 
+### Look and feel (requested during Phase 0)
+- Burmese-inspired theme: parabaik-cream ground, lacquer red, gold leaf, acheik wave band; jade and sapphire for graph groups.
+- Burmese-friendly type: larger sizes, line height 1.85 for Burmese body text and 1.55 for headings, nothing under 14 px, no all-caps, only weights 400/700.
+- Hero illustration: knight-fork board (SVG, no image download).
+
+### Knowledge graph (Phase 5 graph view, pulled forward on request)
+- 37 concepts in `src/data/concepts/*.json` (rules, tactics, strategy, game phases; beginner and intermediate) with prerequisites and English summaries. Burmese summaries empty.
+- Concept ids are glossary term ids, so names come from `glossary.json` (single source of truth). 5 terms added.
+- `/graph`: Obsidian-style force-directed view (own ~100-line layout in `src/lib/graph/forceLayout.ts`, tested; no graph library). Drag nodes, pan, wheel and pinch zoom, zoom/fit buttons, hover highlights neighbours, tap selects, search by Burmese or English name, selection in the URL (`?c=fork`).
+- Concept card: group, level, summary, "learn first" and "leads to" links.
+- Lazy-loaded route (~9 KB gzip). `react-router` added (pinned, MIT) and `vercel.json` SPA rewrite.
+- Still to do for Phase 5: progress colouring on the graph and study recommendations (needs Phase 4 progress data), concept examples with FENs (needs chess.js to validate them).
+
 ## Next: Phase 1 — Paste a game
-- Add `chess.js`, `react-chessboard`, `react-router`, `stockfish` (pinned; check Stockfish lite download size).
+- Add `chess.js`, `react-chessboard`, `stockfish` (pinned; check Stockfish lite download size).
 - Engine wrapper (Web Worker, queue, `analyse(fen, depth)`), per-position cache.
 - PGN input, board, move list and navigation.
 - Move classification by centipawn loss (defaults 50/100/300, configurable), beginner labels instead of numbers.

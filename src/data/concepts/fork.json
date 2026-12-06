@@ -1,0 +1,14 @@
+{
+  "id": "fork",
+  "level": "beginner",
+  "category": "tactics",
+  "summary": {
+    "en": "One piece attacks two or more enemy pieces at the same time, so the opponent can save only one. Knights are famous for forks.",
+    "my": ""
+  },
+  "prerequisites": [
+    "tactic"
+  ],
+  "relatedLessons": [],
+  "examples": []
+}

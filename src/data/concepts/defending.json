@@ -1,0 +1,14 @@
+{
+  "id": "defending",
+  "level": "beginner",
+  "category": "tactics",
+  "summary": {
+    "en": "Making sure a piece is protected, so that if the opponent captures it you can capture back.",
+    "my": ""
+  },
+  "prerequisites": [
+    "capture"
+  ],
+  "relatedLessons": [],
+  "examples": []
+}

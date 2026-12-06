@@ -214,5 +214,25 @@
   "strategy": {
     "en": "Strategy",
     "my": ""
+  },
+  "piece-movement": {
+    "en": "Piece movement",
+    "my": ""
+  },
+  "defending": {
+    "en": "Defending a piece",
+    "my": ""
+  },
+  "double-check": {
+    "en": "Double check",
+    "my": ""
+  },
+  "piece-activity": {
+    "en": "Piece activity",
+    "my": ""
+  },
+  "pawn-structure": {
+    "en": "Pawn structure",
+    "my": ""
   }
 }

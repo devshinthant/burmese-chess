@@ -1,0 +1,15 @@
+{
+  "id": "king-safety",
+  "level": "beginner",
+  "category": "strategy",
+  "summary": {
+    "en": "Keeping the king protected from attack, usually by castling early and keeping pawns in front of it.",
+    "my": ""
+  },
+  "prerequisites": [
+    "check",
+    "castling"
+  ],
+  "relatedLessons": [],
+  "examples": []
+}

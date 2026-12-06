@@ -1,0 +1,15 @@
+{
+  "id": "space",
+  "level": "intermediate",
+  "category": "strategy",
+  "summary": {
+    "en": "Control of more squares, especially in the opponent's half, usually gained with advanced pawns. More space gives your pieces more room to move.",
+    "my": ""
+  },
+  "prerequisites": [
+    "center-control",
+    "pawn-structure"
+  ],
+  "relatedLessons": [],
+  "examples": []
+}

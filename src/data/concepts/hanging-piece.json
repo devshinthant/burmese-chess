@@ -1,0 +1,15 @@
+{
+  "id": "hanging-piece",
+  "level": "beginner",
+  "category": "tactics",
+  "summary": {
+    "en": "A piece that is attacked and not defended, or attacked by a cheaper piece. It can be taken for free. Checking for hanging pieces before every move prevents most beginner blunders.",
+    "my": ""
+  },
+  "prerequisites": [
+    "defending",
+    "material"
+  ],
+  "relatedLessons": [],
+  "examples": []
+}

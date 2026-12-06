@@ -1,0 +1,15 @@
+{
+  "id": "endgame",
+  "level": "intermediate",
+  "category": "phases",
+  "summary": {
+    "en": "The final phase, with few pieces left. The king becomes an active fighting piece and passed pawns become very important.",
+    "my": ""
+  },
+  "prerequisites": [
+    "middlegame",
+    "passed-pawn"
+  ],
+  "relatedLessons": [],
+  "examples": []
+}

@@ -1,0 +1,14 @@
+{
+  "id": "stalemate",
+  "level": "beginner",
+  "category": "rules",
+  "summary": {
+    "en": "The player to move is not in check but has no legal move. The game is a draw, so the side that is winning must avoid it.",
+    "my": ""
+  },
+  "prerequisites": [
+    "checkmate"
+  ],
+  "relatedLessons": [],
+  "examples": []
+}

@@ -1,0 +1,14 @@
+{
+  "id": "threat",
+  "level": "beginner",
+  "category": "tactics",
+  "summary": {
+    "en": "A move that prepares to win something on the next move, such as attacking an undefended piece or threatening checkmate. After every opponent move, ask what it threatens.",
+    "my": ""
+  },
+  "prerequisites": [
+    "capture"
+  ],
+  "relatedLessons": [],
+  "examples": []
+}

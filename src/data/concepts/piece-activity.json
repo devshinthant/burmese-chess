@@ -1,0 +1,14 @@
+{
+  "id": "piece-activity",
+  "level": "intermediate",
+  "category": "strategy",
+  "summary": {
+    "en": "How many useful squares a piece controls. An active piece helps in attack and defence; a passive piece is blocked or stuck guarding.",
+    "my": ""
+  },
+  "prerequisites": [
+    "development"
+  ],
+  "relatedLessons": [],
+  "examples": []
+}

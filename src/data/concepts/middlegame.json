@@ -1,0 +1,16 @@
+{
+  "id": "middlegame",
+  "level": "intermediate",
+  "category": "phases",
+  "summary": {
+    "en": "The phase after the opening, while most pieces are still on the board. Plans and tactics decide the game here.",
+    "my": ""
+  },
+  "prerequisites": [
+    "opening",
+    "tactic",
+    "pawn-structure"
+  ],
+  "relatedLessons": [],
+  "examples": []
+}

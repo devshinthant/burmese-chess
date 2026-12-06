@@ -1,0 +1,15 @@
+{
+  "id": "tactic",
+  "level": "beginner",
+  "category": "tactics",
+  "summary": {
+    "en": "A short, forcing sequence of moves that wins material or gives checkmate. Tactics usually begin with checks, captures or threats.",
+    "my": ""
+  },
+  "prerequisites": [
+    "threat",
+    "hanging-piece"
+  ],
+  "relatedLessons": [],
+  "examples": []
+}

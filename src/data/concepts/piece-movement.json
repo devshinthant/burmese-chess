@@ -1,0 +1,12 @@
+{
+  "id": "piece-movement",
+  "level": "beginner",
+  "category": "rules",
+  "summary": {
+    "en": "How each piece moves: the king one square in any direction, the queen any distance in any direction, the rook along ranks and files, the bishop along diagonals, the knight in an L-shape that can jump over pieces, and the pawn straight forward one square (or two from its starting square).",
+    "my": ""
+  },
+  "prerequisites": [],
+  "relatedLessons": [],
+  "examples": []
+}

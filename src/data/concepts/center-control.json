@@ -1,0 +1,14 @@
+{
+  "id": "center-control",
+  "level": "beginner",
+  "category": "strategy",
+  "summary": {
+    "en": "Occupying or attacking the central squares d4, d5, e4 and e5. Pieces in the center control more squares and can quickly reach either side of the board.",
+    "my": ""
+  },
+  "prerequisites": [
+    "piece-movement"
+  ],
+  "relatedLessons": [],
+  "examples": []
+}

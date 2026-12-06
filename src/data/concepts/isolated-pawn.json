@@ -1,0 +1,14 @@
+{
+  "id": "isolated-pawn",
+  "level": "intermediate",
+  "category": "strategy",
+  "summary": {
+    "en": "A pawn with no friendly pawns on the files next to it. No pawn can defend it, so it can become a target, although it can also support active piece play.",
+    "my": ""
+  },
+  "prerequisites": [
+    "pawn-structure"
+  ],
+  "relatedLessons": [],
+  "examples": []
+}

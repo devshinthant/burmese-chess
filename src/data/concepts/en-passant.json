@@ -1,0 +1,14 @@
+{
+  "id": "en-passant",
+  "level": "beginner",
+  "category": "rules",
+  "summary": {
+    "en": "When a pawn moves two squares from its starting square and lands beside an enemy pawn, that enemy pawn may capture it as if it had moved only one square. It must be done on the very next move or the chance is lost.",
+    "my": ""
+  },
+  "prerequisites": [
+    "capture"
+  ],
+  "relatedLessons": [],
+  "examples": []
+}

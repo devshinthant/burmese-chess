@@ -1,0 +1,14 @@
+{
+  "id": "development",
+  "level": "beginner",
+  "category": "strategy",
+  "summary": {
+    "en": "Bringing knights and bishops off their starting squares so they join the game. In the opening, develop quickly and avoid moving the same piece twice without a good reason.",
+    "my": ""
+  },
+  "prerequisites": [
+    "piece-movement"
+  ],
+  "relatedLessons": [],
+  "examples": []
+}

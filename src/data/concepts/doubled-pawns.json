@@ -1,0 +1,14 @@
+{
+  "id": "doubled-pawns",
+  "level": "intermediate",
+  "category": "strategy",
+  "summary": {
+    "en": "Two pawns of the same colour on one file, usually after a capture. They often become weak because they cannot protect each other.",
+    "my": ""
+  },
+  "prerequisites": [
+    "pawn-structure"
+  ],
+  "relatedLessons": [],
+  "examples": []
+}

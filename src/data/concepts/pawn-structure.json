@@ -1,0 +1,14 @@
+{
+  "id": "pawn-structure",
+  "level": "intermediate",
+  "category": "strategy",
+  "summary": {
+    "en": "The arrangement of both sides' pawns. Pawns cannot move backward, so the structure shapes the plans for the whole game.",
+    "my": ""
+  },
+  "prerequisites": [
+    "capture"
+  ],
+  "relatedLessons": [],
+  "examples": []
+}

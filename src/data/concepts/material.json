@@ -1,0 +1,14 @@
+{
+  "id": "material",
+  "level": "beginner",
+  "category": "strategy",
+  "summary": {
+    "en": "The value of the pieces each side has. A common guide: pawn 1, knight 3, bishop 3, rook 5, queen 9. Being ahead in material usually means being ahead in the game.",
+    "my": ""
+  },
+  "prerequisites": [
+    "capture"
+  ],
+  "relatedLessons": [],
+  "examples": []
+}

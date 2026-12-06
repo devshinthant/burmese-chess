@@ -1,0 +1,16 @@
+{
+  "id": "opening",
+  "level": "beginner",
+  "category": "phases",
+  "summary": {
+    "en": "The first phase of the game. The main goals are to develop the pieces, fight for the center and castle.",
+    "my": ""
+  },
+  "prerequisites": [
+    "development",
+    "center-control",
+    "king-safety"
+  ],
+  "relatedLessons": [],
+  "examples": []
+}

@@ -1,0 +1,14 @@
+{
+  "id": "pawn-shield",
+  "level": "beginner",
+  "category": "strategy",
+  "summary": {
+    "en": "The pawns in front of a castled king. Moving them creates weak squares that the opponent can attack.",
+    "my": ""
+  },
+  "prerequisites": [
+    "king-safety"
+  ],
+  "relatedLessons": [],
+  "examples": []
+}

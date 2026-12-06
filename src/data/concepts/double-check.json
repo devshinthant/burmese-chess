@@ -1,0 +1,15 @@
+{
+  "id": "double-check",
+  "level": "intermediate",
+  "category": "tactics",
+  "summary": {
+    "en": "Check from two pieces at the same time, usually created by a discovered attack. The only defence is to move the king.",
+    "my": ""
+  },
+  "prerequisites": [
+    "discovered-attack",
+    "check"
+  ],
+  "relatedLessons": [],
+  "examples": []
+}

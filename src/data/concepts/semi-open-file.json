@@ -1,0 +1,14 @@
+{
+  "id": "semi-open-file",
+  "level": "intermediate",
+  "category": "strategy",
+  "summary": {
+    "en": "A file with only the opponent's pawns on it. A rook there puts pressure on the enemy pawn.",
+    "my": ""
+  },
+  "prerequisites": [
+    "open-file"
+  ],
+  "relatedLessons": [],
+  "examples": []
+}

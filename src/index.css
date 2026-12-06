@@ -19,6 +19,9 @@
   --color-lacquer-deep: #651410;
   --color-gold: #c08a24;
   --color-gold-soft: #ead6a6;
+  /* Myanmar gems for the graph's groups: ruby (lacquer), jade, sapphire, gold. */
+  --color-jade: #2f6f5e;
+  --color-sapphire: #34508f;
   --color-square-light: #f1e2c3;
   --color-square-dark: #a3442f;
 }

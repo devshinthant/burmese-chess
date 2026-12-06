@@ -1,0 +1,15 @@
+{
+  "id": "back-rank-mate",
+  "level": "beginner",
+  "category": "tactics",
+  "summary": {
+    "en": "A rook or queen checkmates a king that is trapped on its first rank by its own pawns. Giving the king an escape square in time prevents it.",
+    "my": ""
+  },
+  "prerequisites": [
+    "checkmate",
+    "pawn-shield"
+  ],
+  "relatedLessons": [],
+  "examples": []
+}

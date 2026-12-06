@@ -1,6 +1,6 @@
 # Burmese text needing native-speaker review
 
-<!-- Generated from src/i18n by `pnpm review:update`. Do not edit by hand. -->
+<!-- Generated from src/i18n and src/data by `pnpm review:update`. Do not edit by hand. -->
 
 To approve a draft, edit it in `src/i18n/my.json` (or `glossary.json`), remove `"needsReview": true`, then run `pnpm review:update`.
 
@@ -10,7 +10,7 @@ To approve a draft, edit it in `src/i18n/my.json` (or `glossary.json`), remove `
 
 _None._
 
-### Missing Burmese (54)
+### Missing Burmese (59)
 
 | Term | English | Burmese |
 | --- | --- | --- |
@@ -68,10 +68,15 @@ _None._
 | `takeback` | Takeback |  |
 | `tactic` | Tactic |  |
 | `strategy` | Strategy |  |
+| `piece-movement` | Piece movement |  |
+| `defending` | Defending a piece |  |
+| `double-check` | Double check |  |
+| `piece-activity` | Piece activity |  |
+| `pawn-structure` | Pawn structure |  |
 
 ## Interface text (my.json)
 
-### Draft Burmese to check (11)
+### Draft Burmese to check (31)
 
 | Key | English | Burmese |
 | --- | --- | --- |
@@ -86,8 +91,28 @@ _None._
 | `home.hero.subtitle` | Paste a game, play the computer or take a lesson. Every step is explained in Burmese. | ပွဲတစ်ပွဲကို ကူးထည့်ပါ၊ ကွန်ပျူတာနှင့် ကစားပါ၊ သို့မဟုတ် သင်ခန်းစာ ယူပါ။ အဆင့်တိုင်းကို မြန်မာလို ရှင်းပြပေးပါမည်။ |
 | `home.features.heading` | Three ways to learn | လေ့လာနိုင်သည့် နည်းလမ်း သုံးမျိုး |
 | `footer.reviewNote` | Some Burmese text is still being checked by a native speaker. | မြန်မာစာ အချို့ကို မြန်မာစကား မိခင်ဘာသာစကားသူ တစ်ဦးက စစ်ဆေးနေဆဲ ဖြစ်ပါသည်။ |
+| `nav.home` | Home | ပင်မစာမျက်နှာ |
+| `home.graph.cta` | Explore the knowledge graph | အသိပညာ ကွန်ရက်ကို ကြည့်ရန် |
+| `graph.title` | Chess knowledge graph | စစ်တုရင် အသိပညာ ကွန်ရက် |
+| `graph.intro` | Each dot is a chess idea. Arrows point from what to learn first to what it unlocks. | အစက်တစ်ခုစီသည် စစ်တုရင် အယူအဆ တစ်ခု ဖြစ်သည်။ မြှားများသည် ဦးစွာ လေ့လာရမည့်အရာမှ နောက်ထပ် လေ့လာနိုင်သည့်အရာဆီသို့ ညွှန်ပြသည်။ |
+| `graph.conceptCount` | {count} ideas | အယူအဆ {count} ခု |
+| `graph.search` | Search ideas | အယူအဆ ရှာရန် |
+| `graph.noResults` | No matching ideas | ကိုက်ညီသည့် အယူအဆ မရှိပါ |
+| `graph.zoomIn` | Zoom in | ချဲ့ရန် |
+| `graph.zoomOut` | Zoom out | ချုံ့ရန် |
+| `graph.fit` | Fit to screen | မျက်နှာပြင်နှင့် အံကိုက် ပြရန် |
+| `graph.selectPrompt` | Tap a dot to read about that idea, what to learn first and what it leads to. | အစက်တစ်ခုကို နှိပ်၍ ထိုအယူအဆ၊ ဦးစွာ လေ့လာရမည့်အရာနှင့် ဆက်လက် လေ့လာနိုင်သည့်အရာများကို ဖတ်ပါ။ |
+| `category.rules` | Rules | စည်းမျဉ်းများ |
+| `level.beginner` | Beginner | အစပြုသူ |
+| `level.intermediate` | Intermediate | အလယ်အလတ် |
+| `concept.learnFirst` | Learn first | ဦးစွာ လေ့လာရန် |
+| `concept.leadsTo` | Leads to | ဆက်လက် လေ့လာရန် |
+| `concept.startingPoint` | A starting point: nothing to learn first. | စတင်ရာ အချက် ဖြစ်သည်။ ဦးစွာ လေ့လာရန် မလိုပါ။ |
+| `concept.nothingYet` | Nothing builds on this yet. | ဤအယူအဆပေါ်တွင် ဆက်လက် တည်ဆောက်ထားသည့်အရာ မရှိသေးပါ။ |
+| `concept.lessonsComing` | Lessons for this idea arrive in phase {phase}. | ဤအယူအဆအတွက် သင်ခန်းစာများကို အဆင့် {phase} တွင် ရရှိမည်။ |
+| `concept.close` | Close | ပိတ်ရန် |
 
-### Missing Burmese (4)
+### Missing Burmese (8)
 
 | Key | English | Burmese |
 | --- | --- | --- |
@@ -95,3 +120,55 @@ _None._
 | `home.play.title` | Play the AI |  |
 | `home.play.description` | Play at your level, with hints and takebacks. |  |
 | `home.lessons.description` | Learn tactics and strategy by playing short games. |  |
+| `graph.hint` | Drag a dot to move it. Pinch or scroll to zoom. |  |
+| `category.tactics` | Tactics |  |
+| `category.strategy` | Strategy |  |
+| `category.phases` | Game phases |  |
+
+## Concept summaries (src/data/concepts)
+
+### Draft Burmese to check (0)
+
+_None._
+
+### Missing Burmese (37)
+
+| Concept | English | Burmese |
+| --- | --- | --- |
+| `back-rank-mate` | A rook or queen checkmates a king that is trapped on its first rank by its own pawns. Giving the king an escape square in time prevents it. |  |
+| `bishop-pair` | Having both bishops when the opponent does not. Together they cover squares of both colours and are often an advantage in open positions. |  |
+| `capture` | Taking an opponent's piece by moving onto its square. Pawns capture one square diagonally forward, which is different from how they move. |  |
+| `castling` | A special move of the king and a rook: the king moves two squares toward the rook, and the rook moves to the square the king crossed. It is not allowed if the king is in check, would pass through or land on an attacked square, if either piece has already moved, or if any square between them is occupied. |  |
+| `center-control` | Occupying or attacking the central squares d4, d5, e4 and e5. Pieces in the center control more squares and can quickly reach either side of the board. |  |
+| `check` | An attack on the king. The player in check must end it at once: move the king, block the attack, or capture the attacking piece. |  |
+| `checkmate` | Check with no legal way out. Checkmate ends the game, and the side giving it wins. |  |
+| `defending` | Making sure a piece is protected, so that if the opponent captures it you can capture back. |  |
+| `development` | Bringing knights and bishops off their starting squares so they join the game. In the opening, develop quickly and avoid moving the same piece twice without a good reason. |  |
+| `discovered-attack` | Moving one piece uncovers an attack by another piece behind it. The piece that moves can make its own threat, so the opponent faces two threats at once. |  |
+| `double-check` | Check from two pieces at the same time, usually created by a discovered attack. The only defence is to move the king. |  |
+| `doubled-pawns` | Two pawns of the same colour on one file, usually after a capture. They often become weak because they cannot protect each other. |  |
+| `en-passant` | When a pawn moves two squares from its starting square and lands beside an enemy pawn, that enemy pawn may capture it as if it had moved only one square. It must be done on the very next move or the chance is lost. |  |
+| `endgame` | The final phase, with few pieces left. The king becomes an active fighting piece and passed pawns become very important. |  |
+| `fork` | One piece attacks two or more enemy pieces at the same time, so the opponent can save only one. Knights are famous for forks. |  |
+| `hanging-piece` | A piece that is attacked and not defended, or attacked by a cheaper piece. It can be taken for free. Checking for hanging pieces before every move prevents most beginner blunders. |  |
+| `isolated-pawn` | A pawn with no friendly pawns on the files next to it. No pawn can defend it, so it can become a target, although it can also support active piece play. |  |
+| `king-safety` | Keeping the king protected from attack, usually by castling early and keeping pawns in front of it. |  |
+| `material` | The value of the pieces each side has. A common guide: pawn 1, knight 3, bishop 3, rook 5, queen 9. Being ahead in material usually means being ahead in the game. |  |
+| `middlegame` | The phase after the opening, while most pieces are still on the board. Plans and tactics decide the game here. |  |
+| `open-file` | A file with no pawns on it. Rooks and queens are strongest on open files, where they can reach deep into the opponent's position. |  |
+| `opening` | The first phase of the game. The main goals are to develop the pieces, fight for the center and castle. |  |
+| `outpost` | A square, usually in the opponent's half, that no enemy pawn can attack. A piece there, often a knight supported by a pawn, is very hard to remove. |  |
+| `passed-pawn` | A pawn with no enemy pawns in front of it on its own file or the files next to it. Only pieces can stop it from promoting. |  |
+| `pawn-shield` | The pawns in front of a castled king. Moving them creates weak squares that the opponent can attack. |  |
+| `pawn-structure` | The arrangement of both sides' pawns. Pawns cannot move backward, so the structure shapes the plans for the whole game. |  |
+| `piece-activity` | How many useful squares a piece controls. An active piece helps in attack and defence; a passive piece is blocked or stuck guarding. |  |
+| `piece-movement` | How each piece moves: the king one square in any direction, the queen any distance in any direction, the rook along ranks and files, the bishop along diagonals, the knight in an L-shape that can jump over pieces, and the pawn straight forward one square (or two from its starting square). |  |
+| `pin` | A piece cannot move without exposing a more valuable piece behind it. When the piece behind is the king, moving the pinned piece is illegal. |  |
+| `promotion` | A pawn that reaches the last rank is replaced by a queen, rook, bishop or knight of the same colour. Players choose a queen almost every time. |  |
+| `semi-open-file` | A file with only the opponent's pawns on it. A rook there puts pressure on the enemy pawn. |  |
+| `skewer` | Like a pin in reverse: a valuable piece is attacked and has to move, exposing a less valuable piece behind it to capture. |  |
+| `space` | Control of more squares, especially in the opponent's half, usually gained with advanced pawns. More space gives your pieces more room to move. |  |
+| `stalemate` | The player to move is not in check but has no legal move. The game is a draw, so the side that is winning must avoid it. |  |
+| `tactic` | A short, forcing sequence of moves that wins material or gives checkmate. Tactics usually begin with checks, captures or threats. |  |
+| `threat` | A move that prepares to win something on the next move, such as attacking an undefended piece or threatening checkmate. After every opponent move, ask what it threatens. |  |
+| `trade` | Exchanging pieces of about the same value. Trades are good when they help your position, for example when you are already ahead in material. |  |

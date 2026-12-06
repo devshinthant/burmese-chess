@@ -1,0 +1,15 @@
+{
+  "id": "bishop-pair",
+  "level": "intermediate",
+  "category": "strategy",
+  "summary": {
+    "en": "Having both bishops when the opponent does not. Together they cover squares of both colours and are often an advantage in open positions.",
+    "my": ""
+  },
+  "prerequisites": [
+    "material",
+    "piece-activity"
+  ],
+  "relatedLessons": [],
+  "examples": []
+}

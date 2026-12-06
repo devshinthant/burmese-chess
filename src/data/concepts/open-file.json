@@ -1,0 +1,14 @@
+{
+  "id": "open-file",
+  "level": "intermediate",
+  "category": "strategy",
+  "summary": {
+    "en": "A file with no pawns on it. Rooks and queens are strongest on open files, where they can reach deep into the opponent's position.",
+    "my": ""
+  },
+  "prerequisites": [
+    "piece-activity"
+  ],
+  "relatedLessons": [],
+  "examples": []
+}

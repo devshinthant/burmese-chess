@@ -1,0 +1,15 @@
+{
+  "id": "outpost",
+  "level": "intermediate",
+  "category": "strategy",
+  "summary": {
+    "en": "A square, usually in the opponent's half, that no enemy pawn can attack. A piece there, often a knight supported by a pawn, is very hard to remove.",
+    "my": ""
+  },
+  "prerequisites": [
+    "pawn-structure",
+    "piece-activity"
+  ],
+  "relatedLessons": [],
+  "examples": []
+}

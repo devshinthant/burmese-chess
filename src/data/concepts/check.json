@@ -1,0 +1,14 @@
+{
+  "id": "check",
+  "level": "beginner",
+  "category": "rules",
+  "summary": {
+    "en": "An attack on the king. The player in check must end it at once: move the king, block the attack, or capture the attacking piece.",
+    "my": ""
+  },
+  "prerequisites": [
+    "piece-movement"
+  ],
+  "relatedLessons": [],
+  "examples": []
+}

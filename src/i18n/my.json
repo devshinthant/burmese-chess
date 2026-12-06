@@ -54,5 +54,97 @@
   "footer.reviewNote": {
     "text": "မြန်မာစာ အချို့ကို မြန်မာစကား မိခင်ဘာသာစကားသူ တစ်ဦးက စစ်ဆေးနေဆဲ ဖြစ်ပါသည်။",
     "needsReview": true
+  },
+  "nav.home": {
+    "text": "ပင်မစာမျက်နှာ",
+    "needsReview": true
+  },
+  "home.graph.cta": {
+    "text": "အသိပညာ ကွန်ရက်ကို ကြည့်ရန်",
+    "needsReview": true
+  },
+  "graph.title": {
+    "text": "စစ်တုရင် အသိပညာ ကွန်ရက်",
+    "needsReview": true
+  },
+  "graph.intro": {
+    "text": "အစက်တစ်ခုစီသည် စစ်တုရင် အယူအဆ တစ်ခု ဖြစ်သည်။ မြှားများသည် ဦးစွာ လေ့လာရမည့်အရာမှ နောက်ထပ် လေ့လာနိုင်သည့်အရာဆီသို့ ညွှန်ပြသည်။",
+    "needsReview": true
+  },
+  "graph.conceptCount": {
+    "text": "အယူအဆ {count} ခု",
+    "needsReview": true
+  },
+  "graph.search": {
+    "text": "အယူအဆ ရှာရန်",
+    "needsReview": true
+  },
+  "graph.noResults": {
+    "text": "ကိုက်ညီသည့် အယူအဆ မရှိပါ",
+    "needsReview": true
+  },
+  "graph.zoomIn": {
+    "text": "ချဲ့ရန်",
+    "needsReview": true
+  },
+  "graph.zoomOut": {
+    "text": "ချုံ့ရန်",
+    "needsReview": true
+  },
+  "graph.fit": {
+    "text": "မျက်နှာပြင်နှင့် အံကိုက် ပြရန်",
+    "needsReview": true
+  },
+  "graph.hint": {
+    "text": ""
+  },
+  "graph.selectPrompt": {
+    "text": "အစက်တစ်ခုကို နှိပ်၍ ထိုအယူအဆ၊ ဦးစွာ လေ့လာရမည့်အရာနှင့် ဆက်လက် လေ့လာနိုင်သည့်အရာများကို ဖတ်ပါ။",
+    "needsReview": true
+  },
+  "category.rules": {
+    "text": "စည်းမျဉ်းများ",
+    "needsReview": true
+  },
+  "category.tactics": {
+    "text": ""
+  },
+  "category.strategy": {
+    "text": ""
+  },
+  "category.phases": {
+    "text": ""
+  },
+  "level.beginner": {
+    "text": "အစပြုသူ",
+    "needsReview": true
+  },
+  "level.intermediate": {
+    "text": "အလယ်အလတ်",
+    "needsReview": true
+  },
+  "concept.learnFirst": {
+    "text": "ဦးစွာ လေ့လာရန်",
+    "needsReview": true
+  },
+  "concept.leadsTo": {
+    "text": "ဆက်လက် လေ့လာရန်",
+    "needsReview": true
+  },
+  "concept.startingPoint": {
+    "text": "စတင်ရာ အချက် ဖြစ်သည်။ ဦးစွာ လေ့လာရန် မလိုပါ။",
+    "needsReview": true
+  },
+  "concept.nothingYet": {
+    "text": "ဤအယူအဆပေါ်တွင် ဆက်လက် တည်ဆောက်ထားသည့်အရာ မရှိသေးပါ။",
+    "needsReview": true
+  },
+  "concept.lessonsComing": {
+    "text": "ဤအယူအဆအတွက် သင်ခန်းစာများကို အဆင့် {phase} တွင် ရရှိမည်။",
+    "needsReview": true
+  },
+  "concept.close": {
+    "text": "ပိတ်ရန်",
+    "needsReview": true
   }
 }

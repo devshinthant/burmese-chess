@@ -1,0 +1,14 @@
+{
+  "id": "discovered-attack",
+  "level": "beginner",
+  "category": "tactics",
+  "summary": {
+    "en": "Moving one piece uncovers an attack by another piece behind it. The piece that moves can make its own threat, so the opponent faces two threats at once.",
+    "my": ""
+  },
+  "prerequisites": [
+    "tactic"
+  ],
+  "relatedLessons": [],
+  "examples": []
+}

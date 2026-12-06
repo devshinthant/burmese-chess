@@ -1,0 +1,15 @@
+{
+  "id": "castling",
+  "level": "beginner",
+  "category": "rules",
+  "summary": {
+    "en": "A special move of the king and a rook: the king moves two squares toward the rook, and the rook moves to the square the king crossed. It is not allowed if the king is in check, would pass through or land on an attacked square, if either piece has already moved, or if any square between them is occupied.",
+    "my": ""
+  },
+  "prerequisites": [
+    "piece-movement",
+    "check"
+  ],
+  "relatedLessons": [],
+  "examples": []
+}

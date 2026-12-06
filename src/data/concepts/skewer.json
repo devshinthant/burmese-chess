@@ -1,0 +1,14 @@
+{
+  "id": "skewer",
+  "level": "beginner",
+  "category": "tactics",
+  "summary": {
+    "en": "Like a pin in reverse: a valuable piece is attacked and has to move, exposing a less valuable piece behind it to capture.",
+    "my": ""
+  },
+  "prerequisites": [
+    "pin"
+  ],
+  "relatedLessons": [],
+  "examples": []
+}

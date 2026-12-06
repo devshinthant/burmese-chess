@@ -1,0 +1,15 @@
+{
+  "id": "passed-pawn",
+  "level": "intermediate",
+  "category": "strategy",
+  "summary": {
+    "en": "A pawn with no enemy pawns in front of it on its own file or the files next to it. Only pieces can stop it from promoting.",
+    "my": ""
+  },
+  "prerequisites": [
+    "pawn-structure",
+    "promotion"
+  ],
+  "relatedLessons": [],
+  "examples": []
+}
