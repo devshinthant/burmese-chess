@@ -1,14 +1,58 @@
 {
-  "app.title": { "text": "စစ်တုရင် နည်းပြ", "needsReview": true },
-  "app.tagline": { "text": "အကွက်တိုင်းအတွက် အကြောင်းပြချက်နှင့်အတူ စစ်တုရင်ကို လေ့လာပါ။", "needsReview": true },
-  "lang.label": { "text": "ဘာသာစကား", "needsReview": true },
-  "lang.autonym": { "text": "မြန်မာ", "needsReview": true },
-  "i18n.missingTranslation": { "text": "မြန်မာဘာသာပြန် မရှိသေးပါ", "needsReview": true },
-  "common.comingSoon": { "text": "အဆင့် {phase} တွင် ရရှိမည်", "needsReview": true },
-  "home.analyse.title": { "text": "ပွဲကို သုံးသပ်ရန်", "needsReview": true },
-  "home.analyse.description": { "text": "" },
-  "home.play.title": { "text": "" },
-  "home.play.description": { "text": "" },
-  "home.lessons.title": { "text": "သင်ခန်းစာများ", "needsReview": true },
-  "home.lessons.description": { "text": "" }
+  "app.title": {
+    "text": "စစ်တုရင် နည်းပြ",
+    "needsReview": true
+  },
+  "app.tagline": {
+    "text": "အကွက်တိုင်းအတွက် အကြောင်းပြချက်နှင့်အတူ စစ်တုရင်ကို လေ့လာပါ။",
+    "needsReview": true
+  },
+  "lang.label": {
+    "text": "ဘာသာစကား",
+    "needsReview": true
+  },
+  "lang.autonym": {
+    "text": "မြန်မာ",
+    "needsReview": true
+  },
+  "i18n.missingTranslation": {
+    "text": "မြန်မာဘာသာပြန် မရှိသေးပါ",
+    "needsReview": true
+  },
+  "common.comingSoon": {
+    "text": "အဆင့် {phase} တွင် ရရှိမည်",
+    "needsReview": true
+  },
+  "home.analyse.title": {
+    "text": "ပွဲကို သုံးသပ်ရန်",
+    "needsReview": true
+  },
+  "home.analyse.description": {
+    "text": ""
+  },
+  "home.play.title": {
+    "text": ""
+  },
+  "home.play.description": {
+    "text": ""
+  },
+  "home.lessons.title": {
+    "text": "သင်ခန်းစာများ",
+    "needsReview": true
+  },
+  "home.lessons.description": {
+    "text": ""
+  },
+  "home.hero.subtitle": {
+    "text": "ပွဲတစ်ပွဲကို ကူးထည့်ပါ၊ ကွန်ပျူတာနှင့် ကစားပါ၊ သို့မဟုတ် သင်ခန်းစာ ယူပါ။ အဆင့်တိုင်းကို မြန်မာလို ရှင်းပြပေးပါမည်။",
+    "needsReview": true
+  },
+  "home.features.heading": {
+    "text": "လေ့လာနိုင်သည့် နည်းလမ်း သုံးမျိုး",
+    "needsReview": true
+  },
+  "footer.reviewNote": {
+    "text": "မြန်မာစာ အချို့ကို မြန်မာစကား မိခင်ဘာသာစကားသူ တစ်ဦးက စစ်ဆေးနေဆဲ ဖြစ်ပါသည်။",
+    "needsReview": true
+  }
 }

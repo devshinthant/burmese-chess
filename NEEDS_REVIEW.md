@@ -71,7 +71,7 @@ _None._
 
 ## Interface text (my.json)
 
-### Draft Burmese to check (8)
+### Draft Burmese to check (11)
 
 | Key | English | Burmese |
 | --- | --- | --- |
@@ -83,6 +83,9 @@ _None._
 | `common.comingSoon` | Coming in phase {phase} | အဆင့် {phase} တွင် ရရှိမည် |
 | `home.analyse.title` | Analyse a game | ပွဲကို သုံးသပ်ရန် |
 | `home.lessons.title` | Lessons | သင်ခန်းစာများ |
+| `home.hero.subtitle` | Paste a game, play the computer or take a lesson. Every step is explained in Burmese. | ပွဲတစ်ပွဲကို ကူးထည့်ပါ၊ ကွန်ပျူတာနှင့် ကစားပါ၊ သို့မဟုတ် သင်ခန်းစာ ယူပါ။ အဆင့်တိုင်းကို မြန်မာလို ရှင်းပြပေးပါမည်။ |
+| `home.features.heading` | Three ways to learn | လေ့လာနိုင်သည့် နည်းလမ်း သုံးမျိုး |
+| `footer.reviewNote` | Some Burmese text is still being checked by a native speaker. | မြန်မာစာ အချို့ကို မြန်မာစကား မိခင်ဘာသာစကားသူ တစ်ဦးက စစ်ဆေးနေဆဲ ဖြစ်ပါသည်။ |
 
 ### Missing Burmese (4)
 

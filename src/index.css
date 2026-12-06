@@ -2,17 +2,55 @@
 @import '@fontsource/noto-sans-myanmar/myanmar-400.css';
 @import '@fontsource/noto-sans-myanmar/myanmar-700.css';
 
+/*
+ * Palette from Myanmar lacquerware and parabaik paper: cream ground,
+ * lacquer red, gold leaf, dark brown ink.
+ * Only weights 400 and 700 are loaded for Myanmar, so use font-normal / font-bold only.
+ */
 @theme {
-  /* Myanmar glyphs come from Noto Sans Myanmar; Latin falls through to the system font. */
   --font-sans: 'Noto Sans Myanmar', ui-sans-serif, system-ui, sans-serif;
-}
+  --font-chess: 'Apple Symbols', 'Segoe UI Symbol', 'Noto Sans Symbols 2', 'DejaVu Sans', serif;
 
-/* Myanmar script stacks marks above and below the line, so it needs more line height. */
-:lang(my) {
-  line-height: 1.8;
+  --color-paper: #fbf6ec;
+  --color-paper-deep: #f3e8d2;
+  --color-ink: #2a1a14;
+  --color-ink-soft: #6b5446;
+  --color-lacquer: #8e1f1a;
+  --color-lacquer-deep: #651410;
+  --color-gold: #c08a24;
+  --color-gold-soft: #ead6a6;
+  --color-square-light: #f1e2c3;
+  --color-square-dark: #a3442f;
 }
 
 html,
 body {
-  background-color: var(--color-stone-950);
+  background-color: var(--color-paper);
+  color: var(--color-ink);
+}
+
+body {
+  background-image: radial-gradient(ellipse at top, #fffaf0 0%, transparent 60%);
+  -webkit-tap-highlight-color: transparent;
+}
+
+/*
+ * Myanmar script stacks marks above and below the line: give body text room,
+ * and headings a little less. Unlayered, so these beat Tailwind's line heights
+ * whenever the UI is in Burmese; English keeps Tailwind's defaults.
+ */
+html:lang(my) body {
+  line-height: 1.85;
+}
+
+html:lang(my) :is(h1, h2, h3) {
+  line-height: 1.55;
+}
+
+/* Gold waves on lacquer, after the acheik textile pattern. */
+.acheik {
+  background-color: var(--color-lacquer);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='12' viewBox='0 0 28 12'%3E%3Cpath d='M0 6 Q7 0 14 6 T28 6' fill='none' stroke='%23c08a24' stroke-width='2'/%3E%3C/svg%3E");
+  background-repeat: repeat-x;
+  background-position: center;
 }

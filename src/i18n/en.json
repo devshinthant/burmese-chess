@@ -10,5 +10,8 @@
   "home.play.title": "Play the AI",
   "home.play.description": "Play at your level, with hints and takebacks.",
   "home.lessons.title": "Lessons",
-  "home.lessons.description": "Learn tactics and strategy by playing short games."
+  "home.lessons.description": "Learn tactics and strategy by playing short games.",
+  "home.hero.subtitle": "Paste a game, play the computer or take a lesson. Every step is explained in Burmese.",
+  "home.features.heading": "Three ways to learn",
+  "footer.reviewNote": "Some Burmese text is still being checked by a native speaker."
 }
