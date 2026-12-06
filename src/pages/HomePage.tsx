@@ -6,6 +6,7 @@ import { ForkBoard } from '../components/ForkBoard'
 import { AnalyseIcon, LessonsIcon, PlayIcon } from '../components/icons'
 import { SiteFooter } from '../components/SiteFooter'
 import { SiteHeader } from '../components/SiteHeader'
+import { StudyNext } from '../components/StudyNext'
 
 const SECTIONS: {
   id: string
@@ -46,6 +47,8 @@ export default function HomePage() {
           </div>
           <ForkBoard className="mx-auto w-4/5 max-w-sm drop-shadow-[0_18px_30px_rgba(101,20,16,0.28)] md:w-full" />
         </section>
+
+        <StudyNext />
 
         <section className="pb-12 md:pb-16">
           <h2 className="mb-4 flex items-center gap-3 text-xl font-bold text-ink md:mb-6 md:text-2xl">

@@ -261,7 +261,7 @@ export default function PlayPage() {
                     <div className="flex flex-wrap gap-3">
                       <button
                         type="button"
-                        onClick={() => navigate('/analyse', { state: { pgn: chess.current.pgn() } })}
+                        onClick={() => navigate('/analyse', { state: { pgn: chess.current.pgn(), playerColor: color } })}
                         className="min-h-12 rounded-full bg-lacquer px-6 font-bold text-paper hover:bg-lacquer-deep"
                       >
                         <T k="play.review" />

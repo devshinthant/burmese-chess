@@ -79,7 +79,7 @@ _None._
 
 ## Interface text (my.json)
 
-### Draft Burmese to check (90)
+### Draft Burmese to check (91)
 
 | Key | English | Burmese |
 | --- | --- | --- |
@@ -173,8 +173,9 @@ _None._
 | `lesson.restart` | Start over | အစက ပြန်စရန် |
 | `lesson.next` | Next lesson | နောက်သင်ခန်းစာ |
 | `concept.lessons` | Lessons | သင်ခန်းစာများ |
+| `recommend.start` | Start | စတင်ရန် |
 
-### Missing Burmese (80)
+### Missing Burmese (85)
 
 | Key | English | Burmese |
 | --- | --- | --- |
@@ -258,6 +259,11 @@ _None._
 | `lesson.goal` | Goal |  |
 | `lesson.notFound` | This lesson doesn't exist. |  |
 | `concept.noLessons` | No lesson for this idea yet. |  |
+| `home.next.heading` | Study next |  |
+| `recommend.weakness` | {concept} came up in {count} of your mistakes. |  |
+| `recommend.nextLesson` | Next in the course |  |
+| `recommend.practise` | Practise it |  |
+| `recommend.readConcept` | Read about it |  |
 
 ## Concept summaries (src/data/concepts)
 

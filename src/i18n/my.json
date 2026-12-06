@@ -598,5 +598,24 @@
   },
   "concept.noLessons": {
     "text": ""
+  },
+  "home.next.heading": {
+    "text": ""
+  },
+  "recommend.weakness": {
+    "text": ""
+  },
+  "recommend.nextLesson": {
+    "text": ""
+  },
+  "recommend.practise": {
+    "text": ""
+  },
+  "recommend.readConcept": {
+    "text": ""
+  },
+  "recommend.start": {
+    "text": "စတင်ရန်",
+    "needsReview": true
   }
 }

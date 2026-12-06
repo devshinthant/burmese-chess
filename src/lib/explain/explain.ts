@@ -1,3 +1,5 @@
+import type { Color } from 'chess.js'
+import type { MoveReport } from '../analysis/report'
 import type { MessageKey, TermId } from '../../i18n'
 import type { MoveClass } from '../analysis/classify'
 import type { Evaluation } from '../analysis/evaluation'
@@ -216,4 +218,22 @@ export function explainMove(input: ExplainInput): Explanation {
   }
   extras.forEach((e) => e(b, played.features, input.classification))
   return b.build({ key: input.classification === 'best' ? 'explain.best' : 'explain.good' })
+}
+
+/** Explanation of one analysed move of a game. */
+export function explainReport(report: MoveReport): Explanation {
+  return explainMove({
+    classification: report.classification,
+    fenBefore: report.move.fenBefore,
+    uci: report.move.uci,
+    bestMove: report.before.bestMove,
+    reply: report.after.bestMove,
+    line: report.after.pv,
+    after: report.after.evaluation,
+  })
+}
+
+/** Concepts behind one side's critical moves (mistakes and blunders), one entry per move and concept. */
+export function mistakeConcepts(reports: MoveReport[], color: Color): string[] {
+  return reports.filter((r) => r.critical && r.move.color === color).flatMap((r) => [...new Set(explainReport(r).conceptIds)])
 }

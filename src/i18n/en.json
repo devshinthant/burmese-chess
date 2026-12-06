@@ -168,5 +168,11 @@
   "lesson.goal": "Goal",
   "lesson.notFound": "This lesson doesn't exist.",
   "concept.lessons": "Lessons",
-  "concept.noLessons": "No lesson for this idea yet."
+  "concept.noLessons": "No lesson for this idea yet.",
+  "home.next.heading": "Study next",
+  "recommend.weakness": "{concept} came up in {count} of your mistakes.",
+  "recommend.nextLesson": "Next in the course",
+  "recommend.practise": "Practise it",
+  "recommend.readConcept": "Read about it",
+  "recommend.start": "Start"
 }

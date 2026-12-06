@@ -1,3 +1,4 @@
+import type { Color } from 'chess.js'
 import { useCallback, useEffect, useMemo, useState } from 'react'
 import { useLocation } from 'react-router'
 import { term } from '../i18n'
@@ -17,7 +18,10 @@ import { parsePgn, positions, type ParsedGame } from '../lib/analysis/game'
 import { buildReports, countByClass, type PositionEval } from '../lib/analysis/report'
 import { SAMPLE_PGN } from '../lib/analysis/samples'
 import { getEngine } from '../lib/engine/engine'
-import { updateSettings, useSettings } from '../lib/settings'
+import { recordGameMistakes } from '../lib/progress'
+import { mistakeConcepts } from '../lib/explain/explain'
+import { gameKey } from '../lib/recommend'
+import { updateSettings, useSettings, type Settings } from '../lib/settings'
 
 type Status = 'idle' | 'loading' | 'analysing' | 'done' | 'error'
 
@@ -109,10 +113,21 @@ function Summary({ game, reports }: { game: ParsedGame; reports: ReturnType<type
   )
 }
 
+/** The learner's side in an imported game: the player whose name matches the saved username. */
+function learnerSide(game: ImportedGame, settings: Settings): Color | null {
+  const name = (game.site === 'chess.com' ? settings.chessComUsername : settings.lichessUsername).toLowerCase()
+  if (!name) return null
+  if (game.white.toLowerCase() === name) return 'w'
+  if (game.black.toLowerCase() === name) return 'b'
+  return null
+}
+
 export default function AnalysePage() {
   const location = useLocation()
-  const handedPgn = (location.state as { pgn?: string } | null)?.pgn
-  const { showNumbers } = useSettings()
+  const handed = location.state as { pgn?: string; playerColor?: Color } | null
+  const handedPgn = handed?.pgn
+  const settings = useSettings()
+  const { showNumbers } = settings
 
   const [game, setGame] = useState<ParsedGame | null>(null)
   const [evals, setEvals] = useState<PositionEval[]>([])
@@ -120,23 +135,26 @@ export default function AnalysePage() {
   const [index, setIndex] = useState(0)
   const [orientation, setOrientation] = useState<'white' | 'black'>('white')
   const [source, setSource] = useState<ImportedGame | null>(null)
+  /** Whose mistakes count towards the learner's progress; null when we can't tell. */
+  const [learner, setLearner] = useState<Color | null>(null)
 
-  const start = useCallback((pgn: string, from: ImportedGame | null = null): boolean => {
+  const start = useCallback((pgn: string, from: ImportedGame | null = null, side: Color | null = null): boolean => {
     const parsed = parsePgn(pgn)
     if (!parsed) return false
     setSource(from)
+    setLearner(side ?? (from ? learnerSide(from, settings) : null))
     setGame(parsed)
     setEvals([])
     setIndex(0)
     setStatus('loading')
     return true
-  }, [])
+  }, [settings])
 
   // A game handed over from the Play screen is analysed straight away.
   const [handled, setHandled] = useState<string | undefined>(undefined)
   if (handedPgn && handled !== handedPgn) {
     setHandled(handedPgn)
-    start(handedPgn)
+    start(handedPgn, null, handed?.playerColor ?? null)
   }
 
   useEffect(() => {
@@ -154,6 +172,12 @@ export default function AnalysePage() {
   }, [game])
 
   const reports = useMemo(() => (game ? buildReports(game.moves, evals) : []), [game, evals])
+
+  // Once a game is fully analysed, its mistakes feed the study recommendations (once per game).
+  useEffect(() => {
+    if (status !== 'done' || !game || !learner) return
+    recordGameMistakes(gameKey(game.moves.map((m) => m.uci)), mistakeConcepts(reports, learner))
+  }, [status, game, learner, reports])
 
   if (!game) {
     return (

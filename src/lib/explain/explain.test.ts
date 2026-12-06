@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest'
-import { explainMove, type ExplainInput } from './explain'
+import type { MoveReport } from '../analysis/report'
+import { explainMove, mistakeConcepts, type ExplainInput } from './explain'
 import { renderMessage } from './render'
 
 const even = { cp: 0, mate: null }
@@ -49,5 +50,22 @@ describe('explainMove', () => {
   it('falls back to a plain statement when no feature applies', () => {
     const e = explainMove(input({ classification: 'mistake', fenBefore: '4k3/8/8/8/8/8/4P3/4K3 w - - 0 1', uci: 'e1d1', bestMove: 'e2e4' }))
     expect(e.short).toEqual({ key: 'explain.worse', params: { best: 'e4' } })
+  })
+})
+
+describe('mistakeConcepts', () => {
+  // White hangs a knight (critical), then Black makes a harmless move (not critical).
+  const hang = {
+    move: { color: 'w', uci: 'c3d5', fenBefore: '4k3/8/4p3/8/8/2N5/8/4K3 w - - 0 1' },
+    before: { evaluation: even, bestMove: 'c3e4', pv: [] },
+    after: { evaluation: { cp: -300, mate: null }, bestMove: 'e6d5', pv: ['e6d5'] },
+    classification: 'blunder',
+    critical: true,
+  } as unknown as MoveReport
+  const quiet = { ...hang, move: { ...hang.move, color: 'b' }, critical: false } as MoveReport
+
+  it('collects the concepts of one side’s critical moves only', () => {
+    expect(mistakeConcepts([hang, quiet], 'w')).toContain('hanging-piece')
+    expect(mistakeConcepts([hang, quiet], 'b')).toEqual([])
   })
 })
