@@ -79,7 +79,7 @@ _None._
 
 ## Interface text (my.json)
 
-### Draft Burmese to check (61)
+### Draft Burmese to check (68)
 
 | Key | English | Burmese |
 | --- | --- | --- |
@@ -144,8 +144,15 @@ _None._
 | `import.error.invalid-username` | That username doesn't look right. | ထိုအသုံးပြုသူအမည် မှန်ပုံ မရပါ။ |
 | `import.error.user-not-found` | We couldn't find that player. | ထိုကစားသမားကို ရှာမတွေ့ပါ။ |
 | `import.error.network` | Couldn't reach the chess site. Check your connection and try again. | စစ်တုရင် ဝဘ်ဆိုက်သို့ မချိတ်ဆက်နိုင်ပါ။ အင်တာနက်ကို စစ်ဆေးပြီး ထပ်မံ ကြိုးစားပါ။ |
+| `explain.develops` | This brings a new piece into the game. | ဤအကွက်သည် အရုပ်အသစ်တစ်ခုကို ကစားပွဲထဲသို့ ခေါ်ဆောင်လာသည်။ |
+| `explain.best` | The engine's top choice. | အင်ဂျင်၏ ပထမဆုံး ရွေးချယ်မှု ဖြစ်သည်။ |
+| `explain.detail.bestWas` | Better was {best}. | {best} က ပိုကောင်းသည်။ |
+| `explain.detail.line` | The engine expects: {line} | အင်ဂျင်က မျှော်လင့်ထားသည့် အကွက်များ: {line} |
+| `explain.moreDetail` | More detail | အသေးစိတ် |
+| `explain.lessDetail` | Less detail | အတိုချုပ် |
+| `explain.learnMore` | Learn about: | ဆက်လက် လေ့လာရန်: |
 
-### Missing Burmese (21)
+### Missing Burmese (47)
 
 | Key | English | Burmese |
 | --- | --- | --- |
@@ -160,7 +167,6 @@ _None._
 | `analyse.pasteHelp` | Most chess sites can export or copy a game as PGN. |  |
 | `analyse.progress` | Checking move {current} of {total}… |  |
 | `analyse.moves` | Moves |  |
-| `analyse.bestWas` | Engine's choice: {move} |  |
 | `board.first` | First move |  |
 | `board.previous` | Previous move |  |
 | `board.next` | Next move |  |
@@ -170,6 +176,33 @@ _None._
 | `import.noGames` | No standard games found. |  |
 | `import.error.game-not-found` | We couldn't find that game. Check the username is one of the two players and the game is from the last 3 months. |  |
 | `import.error.unsupported` | Only standard chess games can be analysed. |  |
+| `explain.allowsMate` | This lets your opponent give checkmate with {reply}. |  |
+| `explain.allowsBackRankMate` | Your king is trapped on its back rank: {reply} is checkmate. |  |
+| `explain.allowsForcedMate` | This allows your opponent a forced checkmate. |  |
+| `explain.hangsPiece` | Your {piece} on {square} can now be taken for free. |  |
+| `explain.allowsFork` | This allows a fork: {reply} attacks your {target1} and {target2} at once. |  |
+| `explain.allowsPin` | This allows {reply}, which pins your {pinned} to your {behind}. |  |
+| `explain.losesMaterial` | This loses material after {reply}. |  |
+| `explain.missedMate` | You missed checkmate: {best}. |  |
+| `explain.missedFork` | You missed a fork: {best} attacks the {target1} and the {target2} at once. |  |
+| `explain.missedFreePiece` | You missed a free {piece}: {best} wins it. |  |
+| `explain.missedPin` | You missed {best}, which pins the {pinned} to the {behind}. |  |
+| `explain.worse` | This makes your position clearly worse. {best} was better. |  |
+| `explain.inaccuracy` | A small slip. {best} was a little better. |  |
+| `explain.deliversMate` | Checkmate! The game is over. |  |
+| `explain.goodFork` | A fork! Your {piece} attacks the {target1} and the {target2} at once. |  |
+| `explain.winsPiece` | You win a {piece} for free. |  |
+| `explain.goodPin` | This pins the {pinned} to the {behind}, so it cannot move safely. |  |
+| `explain.threatensMate` | This threatens checkmate with {threat}. |  |
+| `explain.castles` | Castling tucks your king into safety and brings a rook into the game. |  |
+| `explain.check` | Check! Your opponent has to deal with the attack on the king. |  |
+| `explain.center` | This takes control of the center. |  |
+| `explain.good` | A solid move. |  |
+| `explain.detail.backRank` | The pawns in front of your king block its escape. Moving one of them earlier would have given the king a square to run to. |  |
+| `explain.detail.weakensShield` | Moving a pawn in front of your castled king leaves holes your opponent can use. |  |
+| `explain.detail.losesCastling` | Moving this piece gives up the right to castle, so your king may stay stuck in the center. |  |
+| `explain.detail.earlyQueen` | Bringing the queen out early lets your opponent attack it while developing their pieces. |  |
+| `explain.detail.alsoAttacked` | After that, your {piece} on {square} is under attack too. |  |
 
 ## Concept summaries (src/data/concepts)
 

@@ -212,9 +212,6 @@
   "analyse.moves": {
     "text": ""
   },
-  "analyse.bestWas": {
-    "text": ""
-  },
   "board.first": {
     "text": ""
   },
@@ -304,6 +301,115 @@
     "needsReview": true
   },
   "import.error.unsupported": {
+    "text": ""
+  },
+  "explain.allowsMate": {
+    "text": ""
+  },
+  "explain.allowsBackRankMate": {
+    "text": ""
+  },
+  "explain.allowsForcedMate": {
+    "text": ""
+  },
+  "explain.hangsPiece": {
+    "text": ""
+  },
+  "explain.allowsFork": {
+    "text": ""
+  },
+  "explain.allowsPin": {
+    "text": ""
+  },
+  "explain.losesMaterial": {
+    "text": ""
+  },
+  "explain.missedMate": {
+    "text": ""
+  },
+  "explain.missedFork": {
+    "text": ""
+  },
+  "explain.missedFreePiece": {
+    "text": ""
+  },
+  "explain.missedPin": {
+    "text": ""
+  },
+  "explain.worse": {
+    "text": ""
+  },
+  "explain.inaccuracy": {
+    "text": ""
+  },
+  "explain.deliversMate": {
+    "text": ""
+  },
+  "explain.goodFork": {
+    "text": ""
+  },
+  "explain.winsPiece": {
+    "text": ""
+  },
+  "explain.goodPin": {
+    "text": ""
+  },
+  "explain.threatensMate": {
+    "text": ""
+  },
+  "explain.castles": {
+    "text": ""
+  },
+  "explain.check": {
+    "text": ""
+  },
+  "explain.develops": {
+    "text": "ဤအကွက်သည် အရုပ်အသစ်တစ်ခုကို ကစားပွဲထဲသို့ ခေါ်ဆောင်လာသည်။",
+    "needsReview": true
+  },
+  "explain.center": {
+    "text": ""
+  },
+  "explain.best": {
+    "text": "အင်ဂျင်၏ ပထမဆုံး ရွေးချယ်မှု ဖြစ်သည်။",
+    "needsReview": true
+  },
+  "explain.good": {
+    "text": ""
+  },
+  "explain.detail.backRank": {
+    "text": ""
+  },
+  "explain.detail.weakensShield": {
+    "text": ""
+  },
+  "explain.detail.losesCastling": {
+    "text": ""
+  },
+  "explain.detail.earlyQueen": {
+    "text": ""
+  },
+  "explain.detail.bestWas": {
+    "text": "{best} က ပိုကောင်းသည်။",
+    "needsReview": true
+  },
+  "explain.detail.line": {
+    "text": "အင်ဂျင်က မျှော်လင့်ထားသည့် အကွက်များ: {line}",
+    "needsReview": true
+  },
+  "explain.moreDetail": {
+    "text": "အသေးစိတ်",
+    "needsReview": true
+  },
+  "explain.lessDetail": {
+    "text": "အတိုချုပ်",
+    "needsReview": true
+  },
+  "explain.learnMore": {
+    "text": "ဆက်လက် လေ့လာရန်:",
+    "needsReview": true
+  },
+  "explain.detail.alsoAttacked": {
     "text": ""
   }
 }
