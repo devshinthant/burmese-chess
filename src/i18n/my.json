@@ -146,5 +146,96 @@
   "concept.close": {
     "text": "ပိတ်ရန်",
     "needsReview": true
+  },
+  "nav.analyse": {
+    "text": "သုံးသပ်ရန်",
+    "needsReview": true
+  },
+  "nav.play": {
+    "text": "ကစားရန်",
+    "needsReview": true
+  },
+  "nav.lessons": {
+    "text": "သင်ခန်းစာများ",
+    "needsReview": true
+  },
+  "nav.graph": {
+    "text": "အသိပညာ ကွန်ရက်",
+    "needsReview": true
+  },
+  "analyse.pastePrompt": {
+    "text": "PGN ပုံစံဖြင့် ပွဲကို ကူးထည့်ပါ",
+    "needsReview": true
+  },
+  "analyse.pasteHelp": {
+    "text": ""
+  },
+  "analyse.loadSample": {
+    "text": "နမူနာပွဲ စမ်းကြည့်ရန်",
+    "needsReview": true
+  },
+  "analyse.start": {
+    "text": "သုံးသပ်ရန်",
+    "needsReview": true
+  },
+  "analyse.invalidPgn": {
+    "text": "မှန်ကန်သော ပွဲ ပုံစံ မဟုတ်ပါ။ စစ်ဆေးပြီး ထပ်မံ ကြိုးစားပါ။",
+    "needsReview": true
+  },
+  "analyse.another": {
+    "text": "နောက်ထပ်ပွဲ သုံးသပ်ရန်",
+    "needsReview": true
+  },
+  "analyse.loadingEngine": {
+    "text": "စစ်တုရင် အင်ဂျင်ကို ဖွင့်နေသည်…",
+    "needsReview": true
+  },
+  "analyse.progress": {
+    "text": ""
+  },
+  "analyse.done": {
+    "text": "သုံးသပ်ခြင်း ပြီးဆုံးပါပြီ",
+    "needsReview": true
+  },
+  "analyse.engineError": {
+    "text": "စစ်တုရင် အင်ဂျင် မစနိုင်ပါ။ စာမျက်နှာကို ပြန်ဖွင့်ပါ။",
+    "needsReview": true
+  },
+  "analyse.summary": {
+    "text": "အနှစ်ချုပ်",
+    "needsReview": true
+  },
+  "analyse.startPosition": {
+    "text": "စတင်နေရာ",
+    "needsReview": true
+  },
+  "analyse.moves": {
+    "text": ""
+  },
+  "analyse.bestWas": {
+    "text": ""
+  },
+  "board.first": {
+    "text": ""
+  },
+  "board.previous": {
+    "text": ""
+  },
+  "board.next": {
+    "text": ""
+  },
+  "board.last": {
+    "text": ""
+  },
+  "board.flip": {
+    "text": "ဘုတ်ကို လှည့်ရန်",
+    "needsReview": true
+  },
+  "settings.showNumbers": {
+    "text": "အင်ဂျင် ကိန်းဂဏန်းများ ပြရန်",
+    "needsReview": true
+  },
+  "settings.showNumbersHelp": {
+    "text": ""
   }
 }

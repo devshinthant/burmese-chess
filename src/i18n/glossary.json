@@ -234,5 +234,17 @@
   "pawn-structure": {
     "en": "Pawn structure",
     "my": ""
+  },
+  "white": {
+    "en": "White",
+    "my": ""
+  },
+  "black": {
+    "en": "Black",
+    "my": ""
+  },
+  "draw": {
+    "en": "Draw",
+    "my": ""
   }
 }

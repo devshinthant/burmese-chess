@@ -10,7 +10,7 @@ To approve a draft, edit it in `src/i18n/my.json` (or `glossary.json`), remove `
 
 _None._
 
-### Missing Burmese (59)
+### Missing Burmese (62)
 
 | Term | English | Burmese |
 | --- | --- | --- |
@@ -73,10 +73,13 @@ _None._
 | `double-check` | Double check |  |
 | `piece-activity` | Piece activity |  |
 | `pawn-structure` | Pawn structure |  |
+| `white` | White |  |
+| `black` | Black |  |
+| `draw` | Draw |  |
 
 ## Interface text (my.json)
 
-### Draft Burmese to check (31)
+### Draft Burmese to check (47)
 
 | Key | English | Burmese |
 | --- | --- | --- |
@@ -111,8 +114,24 @@ _None._
 | `concept.nothingYet` | Nothing builds on this yet. | ဤအယူအဆပေါ်တွင် ဆက်လက် တည်ဆောက်ထားသည့်အရာ မရှိသေးပါ။ |
 | `concept.lessonsComing` | Lessons for this idea arrive in phase {phase}. | ဤအယူအဆအတွက် သင်ခန်းစာများကို အဆင့် {phase} တွင် ရရှိမည်။ |
 | `concept.close` | Close | ပိတ်ရန် |
+| `nav.analyse` | Analyse | သုံးသပ်ရန် |
+| `nav.play` | Play | ကစားရန် |
+| `nav.lessons` | Lessons | သင်ခန်းစာများ |
+| `nav.graph` | Knowledge graph | အသိပညာ ကွန်ရက် |
+| `analyse.pastePrompt` | Paste a game in PGN format | PGN ပုံစံဖြင့် ပွဲကို ကူးထည့်ပါ |
+| `analyse.loadSample` | Try a sample game | နမူနာပွဲ စမ်းကြည့်ရန် |
+| `analyse.start` | Analyse | သုံးသပ်ရန် |
+| `analyse.invalidPgn` | This doesn't look like a valid game. Check the moves and try again. | မှန်ကန်သော ပွဲ ပုံစံ မဟုတ်ပါ။ စစ်ဆေးပြီး ထပ်မံ ကြိုးစားပါ။ |
+| `analyse.another` | Analyse another game | နောက်ထပ်ပွဲ သုံးသပ်ရန် |
+| `analyse.loadingEngine` | Loading the chess engine… | စစ်တုရင် အင်ဂျင်ကို ဖွင့်နေသည်… |
+| `analyse.done` | Analysis complete | သုံးသပ်ခြင်း ပြီးဆုံးပါပြီ |
+| `analyse.engineError` | The chess engine could not start. Please reload the page. | စစ်တုရင် အင်ဂျင် မစနိုင်ပါ။ စာမျက်နှာကို ပြန်ဖွင့်ပါ။ |
+| `analyse.summary` | Summary | အနှစ်ချုပ် |
+| `analyse.startPosition` | Start position | စတင်နေရာ |
+| `board.flip` | Flip board | ဘုတ်ကို လှည့်ရန် |
+| `settings.showNumbers` | Show engine numbers | အင်ဂျင် ကိန်းဂဏန်းများ ပြရန် |
 
-### Missing Burmese (8)
+### Missing Burmese (17)
 
 | Key | English | Burmese |
 | --- | --- | --- |
@@ -124,6 +143,15 @@ _None._
 | `category.tactics` | Tactics |  |
 | `category.strategy` | Strategy |  |
 | `category.phases` | Game phases |  |
+| `analyse.pasteHelp` | Most chess sites can export or copy a game as PGN. |  |
+| `analyse.progress` | Checking move {current} of {total}… |  |
+| `analyse.moves` | Moves |  |
+| `analyse.bestWas` | Engine's choice: {move} |  |
+| `board.first` | First move |  |
+| `board.previous` | Previous move |  |
+| `board.next` | Next move |  |
+| `board.last` | Last move |  |
+| `settings.showNumbersHelp` | Off for beginners: moves are labelled in words instead. |  |
 
 ## Concept summaries (src/data/concepts)
 

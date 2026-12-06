@@ -1,0 +1,269 @@
+import { useCallback, useEffect, useMemo, useState } from 'react'
+import { useLocation } from 'react-router'
+import { term } from '../i18n'
+import { useLang } from '../i18n/I18nProvider'
+import { Rendered, T } from '../i18n/T'
+import { SiteHeader } from '../components/SiteHeader'
+import { ARROW, Board, HIGHLIGHT } from '../components/board/Board'
+import { BoardNav } from '../components/board/BoardNav'
+import { EvalBar } from '../components/analysis/EvalBar'
+import { MoveClassDot, MoveClassLabel } from '../components/analysis/MoveClassLabel'
+import { MoveList } from '../components/analysis/MoveList'
+import { MoveInsight } from '../components/analysis/MoveInsight'
+import { analyseGame } from '../lib/analysis/analyseGame'
+import { parsePgn, positions, type ParsedGame } from '../lib/analysis/game'
+import { buildReports, countByClass, type PositionEval } from '../lib/analysis/report'
+import { SAMPLE_PGN } from '../lib/analysis/samples'
+import { getEngine } from '../lib/engine/engine'
+import { updateSettings, useSettings } from '../lib/settings'
+
+type Status = 'idle' | 'loading' | 'analysing' | 'done' | 'error'
+
+function PgnInput({ initial, onSubmit }: { initial: string; onSubmit: (pgn: string) => boolean }) {
+  const [text, setText] = useState(initial)
+  const [invalid, setInvalid] = useState(false)
+  const submit = (pgn: string) => setInvalid(!onSubmit(pgn))
+  return (
+    <form
+      className="rounded-2xl bg-white/80 p-5 shadow-sm ring-1 ring-gold-soft md:p-6"
+      onSubmit={(e) => {
+        e.preventDefault()
+        submit(text)
+      }}
+    >
+      <label htmlFor="pgn" className="text-lg font-bold text-ink">
+        <T k="analyse.pastePrompt" />
+      </label>
+      <p className="mt-1 text-sm text-ink-soft">
+        <T k="analyse.pasteHelp" />
+      </p>
+      <textarea
+        id="pgn"
+        value={text}
+        onChange={(e) => {
+          setText(e.target.value)
+          setInvalid(false)
+        }}
+        rows={7}
+        spellCheck={false}
+        placeholder="1. e4 e5 2. Nf3 Nc6 3. Bc4 …"
+        aria-invalid={invalid}
+        className="mt-3 w-full rounded-xl bg-paper p-3 font-mono text-sm ring-1 ring-gold-soft outline-none focus:ring-2 focus:ring-gold"
+      />
+      {invalid && (
+        <p role="alert" className="mt-2 text-sm font-bold text-lacquer">
+          <T k="analyse.invalidPgn" />
+        </p>
+      )}
+      <div className="mt-4 flex flex-wrap gap-3">
+        <button type="submit" className="min-h-12 rounded-full bg-lacquer px-6 font-bold text-paper hover:bg-lacquer-deep">
+          <T k="analyse.start" />
+        </button>
+        <button
+          type="button"
+          onClick={() => {
+            setText(SAMPLE_PGN)
+            submit(SAMPLE_PGN)
+          }}
+          className="min-h-12 rounded-full bg-paper px-6 text-ink ring-1 ring-gold-soft hover:bg-paper-deep"
+        >
+          <T k="analyse.loadSample" />
+        </button>
+      </div>
+    </form>
+  )
+}
+
+function Summary({ game, reports }: { game: ParsedGame; reports: ReturnType<typeof buildReports> }) {
+  const { lang } = useLang()
+  const sides = [
+    { color: 'w' as const, name: game.headers.White },
+    { color: 'b' as const, name: game.headers.Black },
+  ]
+  return (
+    <div className="grid grid-cols-2 gap-3">
+      {sides.map(({ color, name }) => {
+        const counts = countByClass(reports, color)
+        return (
+          <div key={color} className="rounded-xl bg-paper p-3 ring-1 ring-gold-soft">
+            <p className="flex items-center gap-2 font-bold text-ink">
+              <span className={`size-3 rounded-full ring-1 ring-ink ${color === 'w' ? 'bg-white' : 'bg-ink'}`} aria-hidden="true" />
+              <span className="truncate">{name && name !== '?' ? name : <Rendered t={term(color === 'w' ? 'white' : 'black', lang)} />}</span>
+            </p>
+            <ul className="mt-2 space-y-1 text-sm">
+              {(['inaccuracy', 'mistake', 'blunder'] as const).map((cls) => (
+                <li key={cls} className="flex items-center justify-between gap-2">
+                  <span className="flex items-center gap-2">
+                    <MoveClassDot cls={cls} />
+                    <Rendered t={term(cls, lang)} />
+                  </span>
+                  <span className="font-mono font-bold">{counts[cls]}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
+        )
+      })}
+    </div>
+  )
+}
+
+export default function AnalysePage() {
+  const location = useLocation()
+  const handedPgn = (location.state as { pgn?: string } | null)?.pgn
+  const { showNumbers } = useSettings()
+
+  const [game, setGame] = useState<ParsedGame | null>(null)
+  const [evals, setEvals] = useState<PositionEval[]>([])
+  const [status, setStatus] = useState<Status>('idle')
+  const [index, setIndex] = useState(0)
+  const [orientation, setOrientation] = useState<'white' | 'black'>('white')
+
+  const start = useCallback((pgn: string): boolean => {
+    const parsed = parsePgn(pgn)
+    if (!parsed) return false
+    setGame(parsed)
+    setEvals([])
+    setIndex(0)
+    setStatus('loading')
+    return true
+  }, [])
+
+  // A game handed over from the Play screen is analysed straight away.
+  const [handled, setHandled] = useState<string | undefined>(undefined)
+  if (handedPgn && handled !== handedPgn) {
+    setHandled(handedPgn)
+    start(handedPgn)
+  }
+
+  useEffect(() => {
+    if (!game) return
+    const controller = new AbortController()
+    analyseGame(getEngine(), game, (i, result) => {
+      setEvals((prev) => {
+        const next = prev.slice()
+        next[i] = result
+        return next
+      })
+      setStatus(i === game.moves.length ? 'done' : 'analysing')
+    }, { signal: controller.signal }).catch(() => setStatus('error'))
+    return () => controller.abort()
+  }, [game])
+
+  const reports = useMemo(() => (game ? buildReports(game.moves, evals) : []), [game, evals])
+
+  if (!game) {
+    return (
+      <div className="flex min-h-dvh flex-col">
+        <SiteHeader wide />
+        <main className="mx-auto w-full max-w-2xl flex-1 px-4 pb-10 sm:px-6">
+          <h1 className="mb-4 text-2xl font-bold text-ink md:text-3xl">
+            <T k="home.analyse.title" />
+          </h1>
+          <PgnInput initial="" onSubmit={start} />
+        </main>
+      </div>
+    )
+  }
+
+  const fens = positions(game)
+  const max = game.moves.length
+  const report = index > 0 ? reports[index - 1] : undefined
+  const move = index > 0 ? game.moves[index - 1] : undefined
+  const squareStyles = move ? { [move.from]: HIGHLIGHT.lastMove, [move.to]: HIGHLIGHT.lastMove } : {}
+  const showBest = report && report.before.bestMove && report.classification !== 'best' && report.classification !== 'good'
+  const arrows = showBest
+    ? [{ startSquare: report.before.bestMove!.slice(0, 2), endSquare: report.before.bestMove!.slice(2, 4), color: ARROW.best }]
+    : []
+  const analysed = Math.max(0, evals.filter(Boolean).length - 1)
+
+  return (
+    <div className="flex min-h-dvh flex-col">
+      <SiteHeader wide />
+      <main className="mx-auto w-full max-w-7xl flex-1 px-4 pb-10 sm:px-6 lg:px-8">
+        <div className="grid gap-6 lg:grid-cols-[minmax(0,34rem)_minmax(0,1fr)]">
+          <section>
+            {showNumbers && (
+              <div className="mb-3">
+                <EvalBar evaluation={evals[index]?.evaluation} />
+              </div>
+            )}
+            <Board id="analyse" fen={fens[index]!} orientation={orientation} squareStyles={squareStyles} arrows={arrows} />
+            <BoardNav index={index} max={max} onChange={setIndex} onFlip={() => setOrientation((o) => (o === 'white' ? 'black' : 'white'))} />
+          </section>
+
+          <section className="space-y-4">
+            <div className="rounded-2xl bg-white/80 p-4 shadow-sm ring-1 ring-gold-soft md:p-5">
+              {status === 'error' ? (
+                <p role="alert" className="font-bold text-lacquer">
+                  <T k="analyse.engineError" />
+                </p>
+              ) : status === 'done' ? (
+                <p className="font-bold text-jade">
+                  ✓ <T k="analyse.done" />
+                </p>
+              ) : (
+                <div>
+                  <p className="text-sm text-ink-soft" aria-live="polite">
+                    {status === 'loading' ? <T k="analyse.loadingEngine" /> : <T k="analyse.progress" params={{ current: analysed, total: max }} />}
+                  </p>
+                  <div className="mt-2 h-2 overflow-hidden rounded-full bg-paper-deep">
+                    <div className="h-full bg-gold transition-[width]" style={{ width: `${(analysed / max) * 100}%` }} />
+                  </div>
+                </div>
+              )}
+              <div className="mt-4">
+                <Summary game={game} reports={reports} />
+              </div>
+            </div>
+
+            <div className="rounded-2xl bg-white/80 p-4 shadow-sm ring-1 ring-gold-soft md:p-5" aria-live="polite">
+              {move ? (
+                <div>
+                  <div className="flex flex-wrap items-center gap-3">
+                    <span className="font-mono text-xl font-bold text-ink">
+                      {Math.floor(move.ply / 2) + 1}
+                      {move.color === 'w' ? '.' : '…'} {move.san}
+                    </span>
+                    {report && <MoveClassLabel cls={report.classification} />}
+                  </div>
+                  {report && <MoveInsight report={report} showNumbers={showNumbers} />}
+                </div>
+              ) : (
+                <p className="text-ink-soft">
+                  <T k="analyse.startPosition" />
+                </p>
+              )}
+            </div>
+
+            <div className="rounded-2xl bg-white/80 p-2 shadow-sm ring-1 ring-gold-soft">
+              <MoveList moves={game.moves} reports={reports} index={index} onSelect={setIndex} />
+            </div>
+
+            <div className="flex flex-wrap items-center justify-between gap-3">
+              <label className="flex min-h-11 cursor-pointer items-center gap-3 text-sm text-ink">
+                <input type="checkbox" checked={showNumbers} onChange={(e) => updateSettings({ showNumbers: e.target.checked })} className="size-5 accent-lacquer" />
+                <span>
+                  <T k="settings.showNumbers" />
+                  <span className="block text-ink-soft">
+                    <T k="settings.showNumbersHelp" />
+                  </span>
+                </span>
+              </label>
+              <button
+                type="button"
+                onClick={() => {
+                  setGame(null)
+                  setStatus('idle')
+                }}
+                className="min-h-11 rounded-full bg-paper px-5 text-ink ring-1 ring-gold-soft hover:bg-paper-deep"
+              >
+                <T k="analyse.another" />
+              </button>
+            </div>
+          </section>
+        </div>
+      </main>
+    </div>
+  )
+}
