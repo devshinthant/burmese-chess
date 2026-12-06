@@ -237,5 +237,73 @@
   },
   "settings.showNumbersHelp": {
     "text": ""
+  },
+  "import.linkTitle": {
+    "text": "ပွဲ လင့်ခ်ကို ကူးထည့်ပါ",
+    "needsReview": true
+  },
+  "import.linkHelp": {
+    "text": "Chess.com သို့မဟုတ် Lichess ရှိ ပြီးဆုံးသွားသော ပွဲ၏ လင့်ခ်ကို ကူးယူပါ။",
+    "needsReview": true
+  },
+  "import.usernameForLink": {
+    "text": "ကစားသမား တစ်ဦးဦး၏ Chess.com အသုံးပြုသူအမည်",
+    "needsReview": true
+  },
+  "import.usernameForLinkHelp": {
+    "text": ""
+  },
+  "import.recentTitle": {
+    "text": "သို့မဟုတ် မကြာသေးမီက ကစားခဲ့သော ပွဲတစ်ပွဲကို ရွေးပါ",
+    "needsReview": true
+  },
+  "import.username": {
+    "text": "အသုံးပြုသူအမည်",
+    "needsReview": true
+  },
+  "import.showGames": {
+    "text": "ပွဲများ ပြရန်",
+    "needsReview": true
+  },
+  "import.loading": {
+    "text": "ဖွင့်နေသည်…",
+    "needsReview": true
+  },
+  "import.noGames": {
+    "text": ""
+  },
+  "import.pgnTitle": {
+    "text": "PGN ကို ကူးထည့်ရန်",
+    "needsReview": true
+  },
+  "import.openSource": {
+    "text": "{site} တွင် ဖွင့်ရန်",
+    "needsReview": true
+  },
+  "import.error.notALink": {
+    "text": "Chess.com သို့မဟုတ် Lichess ပွဲ၏ လင့်ခ်ကို ကူးထည့်ပါ။",
+    "needsReview": true
+  },
+  "import.error.needUsername": {
+    "text": "ကစားသမား တစ်ဦး၏ Chess.com အသုံးပြုသူအမည်ကို ထည့်ပါ။",
+    "needsReview": true
+  },
+  "import.error.invalid-username": {
+    "text": "ထိုအသုံးပြုသူအမည် မှန်ပုံ မရပါ။",
+    "needsReview": true
+  },
+  "import.error.user-not-found": {
+    "text": "ထိုကစားသမားကို ရှာမတွေ့ပါ။",
+    "needsReview": true
+  },
+  "import.error.game-not-found": {
+    "text": ""
+  },
+  "import.error.network": {
+    "text": "စစ်တုရင် ဝဘ်ဆိုက်သို့ မချိတ်ဆက်နိုင်ပါ။ အင်တာနက်ကို စစ်ဆေးပြီး ထပ်မံ ကြိုးစားပါ။",
+    "needsReview": true
+  },
+  "import.error.unsupported": {
+    "text": ""
   }
 }

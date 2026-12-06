@@ -3,10 +3,14 @@ import { useSyncExternalStore } from 'react'
 export interface Settings {
   /** Beginner mode hides raw evaluation numbers (false = beginner). */
   showNumbers: boolean
+  /** Remembered on this device so games can be fetched without retyping. */
+  chessComUsername: string
+  lichessUsername: string
+  importSite: 'chess.com' | 'lichess'
 }
 
 const KEY = 'bcc.settings'
-const DEFAULTS: Settings = { showNumbers: false }
+const DEFAULTS: Settings = { showNumbers: false, chessComUsername: '', lichessUsername: '', importSite: 'chess.com' }
 const listeners = new Set<() => void>()
 
 function read(): Settings {

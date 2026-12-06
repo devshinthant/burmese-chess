@@ -79,7 +79,7 @@ _None._
 
 ## Interface text (my.json)
 
-### Draft Burmese to check (47)
+### Draft Burmese to check (61)
 
 | Key | English | Burmese |
 | --- | --- | --- |
@@ -130,8 +130,22 @@ _None._
 | `analyse.startPosition` | Start position | စတင်နေရာ |
 | `board.flip` | Flip board | ဘုတ်ကို လှည့်ရန် |
 | `settings.showNumbers` | Show engine numbers | အင်ဂျင် ကိန်းဂဏန်းများ ပြရန် |
+| `import.linkTitle` | Paste a game link | ပွဲ လင့်ခ်ကို ကူးထည့်ပါ |
+| `import.linkHelp` | Copy the link of a finished game on Chess.com or Lichess. | Chess.com သို့မဟုတ် Lichess ရှိ ပြီးဆုံးသွားသော ပွဲ၏ လင့်ခ်ကို ကူးယူပါ။ |
+| `import.usernameForLink` | Chess.com username of either player | ကစားသမား တစ်ဦးဦး၏ Chess.com အသုံးပြုသူအမည် |
+| `import.recentTitle` | Or pick one of your recent games | သို့မဟုတ် မကြာသေးမီက ကစားခဲ့သော ပွဲတစ်ပွဲကို ရွေးပါ |
+| `import.username` | Username | အသုံးပြုသူအမည် |
+| `import.showGames` | Show games | ပွဲများ ပြရန် |
+| `import.loading` | Loading… | ဖွင့်နေသည်… |
+| `import.pgnTitle` | Paste PGN instead | PGN ကို ကူးထည့်ရန် |
+| `import.openSource` | Open on {site} | {site} တွင် ဖွင့်ရန် |
+| `import.error.notALink` | Paste a link to a Chess.com or Lichess game. | Chess.com သို့မဟုတ် Lichess ပွဲ၏ လင့်ခ်ကို ကူးထည့်ပါ။ |
+| `import.error.needUsername` | Enter the Chess.com username of one of the players. | ကစားသမား တစ်ဦး၏ Chess.com အသုံးပြုသူအမည်ကို ထည့်ပါ။ |
+| `import.error.invalid-username` | That username doesn't look right. | ထိုအသုံးပြုသူအမည် မှန်ပုံ မရပါ။ |
+| `import.error.user-not-found` | We couldn't find that player. | ထိုကစားသမားကို ရှာမတွေ့ပါ။ |
+| `import.error.network` | Couldn't reach the chess site. Check your connection and try again. | စစ်တုရင် ဝဘ်ဆိုက်သို့ မချိတ်ဆက်နိုင်ပါ။ အင်တာနက်ကို စစ်ဆေးပြီး ထပ်မံ ကြိုးစားပါ။ |
 
-### Missing Burmese (17)
+### Missing Burmese (21)
 
 | Key | English | Burmese |
 | --- | --- | --- |
@@ -152,6 +166,10 @@ _None._
 | `board.next` | Next move |  |
 | `board.last` | Last move |  |
 | `settings.showNumbersHelp` | Off for beginners: moves are labelled in words instead. |  |
+| `import.usernameForLinkHelp` | Chess.com can't open a game from its link alone, so we look for it in this player's games from the last 3 months. |  |
+| `import.noGames` | No standard games found. |  |
+| `import.error.game-not-found` | We couldn't find that game. Check the username is one of the two players and the game is from the last 3 months. |  |
+| `import.error.unsupported` | Only standard chess games can be analysed. |  |
 
 ## Concept summaries (src/data/concepts)
 

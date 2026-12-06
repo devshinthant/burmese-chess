@@ -10,6 +10,8 @@ import { EvalBar } from '../components/analysis/EvalBar'
 import { MoveClassDot, MoveClassLabel } from '../components/analysis/MoveClassLabel'
 import { MoveList } from '../components/analysis/MoveList'
 import { MoveInsight } from '../components/analysis/MoveInsight'
+import { ImportPanel, SITE_LABEL } from '../components/analysis/ImportPanel'
+import type { ImportedGame } from '../lib/import/types'
 import { analyseGame } from '../lib/analysis/analyseGame'
 import { parsePgn, positions, type ParsedGame } from '../lib/analysis/game'
 import { buildReports, countByClass, type PositionEval } from '../lib/analysis/report'
@@ -25,7 +27,6 @@ function PgnInput({ initial, onSubmit }: { initial: string; onSubmit: (pgn: stri
   const submit = (pgn: string) => setInvalid(!onSubmit(pgn))
   return (
     <form
-      className="rounded-2xl bg-white/80 p-5 shadow-sm ring-1 ring-gold-soft md:p-6"
       onSubmit={(e) => {
         e.preventDefault()
         submit(text)
@@ -118,10 +119,12 @@ export default function AnalysePage() {
   const [status, setStatus] = useState<Status>('idle')
   const [index, setIndex] = useState(0)
   const [orientation, setOrientation] = useState<'white' | 'black'>('white')
+  const [source, setSource] = useState<ImportedGame | null>(null)
 
-  const start = useCallback((pgn: string): boolean => {
+  const start = useCallback((pgn: string, from: ImportedGame | null = null): boolean => {
     const parsed = parsePgn(pgn)
     if (!parsed) return false
+    setSource(from)
     setGame(parsed)
     setEvals([])
     setIndex(0)
@@ -160,7 +163,10 @@ export default function AnalysePage() {
           <h1 className="mb-4 text-2xl font-bold text-ink md:text-3xl">
             <T k="home.analyse.title" />
           </h1>
-          <PgnInput initial="" onSubmit={start} />
+          <ImportPanel
+            onGame={(g) => start(g.pgn, g)}
+            pgnInput={<PgnInput initial="" onSubmit={(pgn) => start(pgn)} />}
+          />
         </main>
       </div>
     )
@@ -215,6 +221,11 @@ export default function AnalysePage() {
               <div className="mt-4">
                 <Summary game={game} reports={reports} />
               </div>
+              {source && (
+                <a href={source.url} target="_blank" rel="noopener noreferrer" className="mt-3 inline-block text-sm font-bold text-lacquer underline underline-offset-4">
+                  <T k="import.openSource" params={{ site: SITE_LABEL[source.site] }} /> ↗
+                </a>
+              )}
             </div>
 
             <div className="rounded-2xl bg-white/80 p-4 shadow-sm ring-1 ring-gold-soft md:p-5" aria-live="polite">
