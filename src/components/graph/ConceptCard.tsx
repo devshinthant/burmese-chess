@@ -5,7 +5,8 @@ import { Rendered, T } from '../../i18n/T'
 import { CONCEPT_BY_ID, dependentsOf, localText, type Concept } from '../../lib/concepts'
 import { LESSON_BY_ID } from '../../lib/lessons'
 import { useProgress } from '../../lib/progress'
-import { CATEGORY_COLOR } from './KnowledgeGraph'
+import { CARD } from '../ui/card'
+import { CATEGORY_COLOR } from './colors'
 
 function ConceptChips({ ids, onPick }: { ids: string[]; onPick: (id: string) => void }) {
   const { lang } = useLang()
@@ -18,7 +19,7 @@ function ConceptChips({ ids, onPick }: { ids: string[]; onPick: (id: string) => 
             <button
               type="button"
               onClick={() => onPick(id)}
-              className="inline-flex min-h-10 items-center gap-2 rounded-full bg-paper px-3 text-sm ring-1 ring-gold-soft transition-colors hover:bg-gold-soft/50"
+              className="inline-flex h-8 items-center gap-2 rounded-md border border-border px-2.5 text-xs font-medium transition-colors hover:bg-muted"
             >
               <span className="size-2.5 rounded-full" style={{ background: CATEGORY_COLOR[c.category] }} aria-hidden="true" />
               <Rendered t={term(id as TermId, lang)} />
@@ -46,21 +47,21 @@ export function ConceptCard({
   const progress = useProgress()
 
   return (
-    <article className="rounded-2xl border-t-4 bg-white/80 p-5 shadow-sm ring-1 ring-gold-soft md:p-6" style={{ borderTopColor: CATEGORY_COLOR[concept.category] }}>
+    <article className={`${CARD} p-6`}>
       <div className="flex items-start justify-between gap-3">
         <div className="flex flex-wrap gap-2 text-sm">
-          <span className="inline-flex items-center gap-2 rounded-full bg-paper-deep px-3 py-0.5 ring-1 ring-gold-soft">
+          <span className="inline-flex items-center gap-1.5 rounded-md border border-border px-2 py-0.5 text-xs font-medium">
             <span className="size-2.5 rounded-full" style={{ background: CATEGORY_COLOR[concept.category] }} aria-hidden="true" />
             <T k={`category.${concept.category}`} />
           </span>
-          <span className="rounded-full bg-paper-deep px-3 py-0.5 ring-1 ring-gold-soft">
+          <span className="rounded-md bg-muted px-2 py-0.5 text-xs font-medium">
             <T k={`level.${concept.level}`} />
           </span>
         </div>
         <button
           type="button"
           onClick={onClose}
-          className="-mr-2 -mt-2 grid size-10 shrink-0 place-items-center rounded-full text-ink-soft hover:bg-paper-deep"
+          className="-mt-2 -mr-2 grid size-9 shrink-0 place-items-center rounded-md text-muted-foreground hover:bg-muted hover:text-foreground"
         >
           <span aria-hidden="true" className="text-xl leading-none">×</span>
           <span className="sr-only">
@@ -69,43 +70,43 @@ export function ConceptCard({
         </button>
       </div>
 
-      <h2 className="mt-3 text-2xl font-bold text-ink">
+      <h2 className="mt-4 text-xl font-semibold tracking-tight text-foreground">
         <Rendered t={name} />
       </h2>
       {/* Show the English term too, to help learners connect with English chess material. */}
       {name.lang === 'my' && (
-        <p lang="en" className="text-sm text-ink-soft">
+        <p lang="en" className="text-sm text-muted-foreground">
           {term(concept.id, 'en').text}
         </p>
       )}
 
-      <p className="mt-3 text-base text-ink">
+      <p className="mt-3 text-sm text-muted-foreground">
         <Rendered t={localText(concept.summary, lang)} />
       </p>
 
-      <h3 className="mt-5 mb-2 text-sm font-bold text-ink-soft">
+      <h3 className="mt-6 mb-2 text-xs font-semibold tracking-wide text-muted-foreground">
         <T k="concept.learnFirst" />
       </h3>
       {concept.prerequisites.length > 0 ? (
         <ConceptChips ids={concept.prerequisites} onPick={onPick} />
       ) : (
-        <p className="text-sm text-ink-soft">
+        <p className="text-sm text-muted-foreground">
           <T k="concept.startingPoint" />
         </p>
       )}
 
-      <h3 className="mt-5 mb-2 text-sm font-bold text-ink-soft">
+      <h3 className="mt-6 mb-2 text-xs font-semibold tracking-wide text-muted-foreground">
         <T k="concept.leadsTo" />
       </h3>
       {dependents.length > 0 ? (
         <ConceptChips ids={dependents} onPick={onPick} />
       ) : (
-        <p className="text-sm text-ink-soft">
+        <p className="text-sm text-muted-foreground">
           <T k="concept.nothingYet" />
         </p>
       )}
 
-      <h3 className="mt-5 mb-2 text-sm font-bold text-ink-soft">
+      <h3 className="mt-6 mb-2 text-xs font-semibold tracking-wide text-muted-foreground">
         <T k="concept.lessons" />
       </h3>
       {lessons.length > 0 ? (
@@ -114,15 +115,15 @@ export function ConceptCard({
             <li key={l.id}>
               <Link
                 to={`/lessons/${l.id}`}
-                className="flex min-h-11 items-center gap-2 rounded-xl bg-lacquer/5 px-4 font-bold text-lacquer ring-1 ring-lacquer/20 transition-colors hover:bg-lacquer/10"
+                className="flex h-10 items-center gap-2 rounded-md border border-border px-3 text-sm font-medium text-foreground transition-colors hover:bg-muted"
               >
-                {progress.lessons[l.id] ? '✓' : '▶'} <Rendered t={localText(l.title, lang)} />
+                <span className={progress.lessons[l.id] ? 'text-primary' : 'text-muted-foreground'} aria-hidden="true">{progress.lessons[l.id] ? '✓' : '▶'}</span> <Rendered t={localText(l.title, lang)} />
               </Link>
             </li>
           ))}
         </ul>
       ) : (
-        <p className="text-sm text-ink-soft">
+        <p className="text-sm text-muted-foreground">
           <T k="concept.noLessons" />
         </p>
       )}

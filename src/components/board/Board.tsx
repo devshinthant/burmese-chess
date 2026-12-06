@@ -5,18 +5,18 @@ import type { Arrow, PieceDropHandlerArgs, SquareHandlerArgs } from 'react-chess
 export type { Arrow }
 
 export const HIGHLIGHT = {
-  lastMove: { backgroundColor: 'rgba(192, 138, 36, 0.45)' },
-  selected: { backgroundColor: 'rgba(47, 111, 94, 0.45)' },
-  target: { background: 'radial-gradient(circle, rgba(42,26,20,0.28) 22%, transparent 24%)' },
-  capture: { background: 'radial-gradient(circle, transparent 58%, rgba(42,26,20,0.28) 60%)' },
-  danger: { backgroundColor: 'rgba(142, 31, 26, 0.45)' },
-  goal: { boxShadow: 'inset 0 0 0 4px rgba(192, 138, 36, 0.95)' },
+  lastMove: { backgroundColor: 'rgba(250, 204, 21, 0.42)' },
+  selected: { backgroundColor: 'rgba(15, 118, 110, 0.4)' },
+  target: { background: 'radial-gradient(circle, rgba(9,9,11,0.22) 22%, transparent 24%)' },
+  capture: { background: 'radial-gradient(circle, transparent 58%, rgba(9,9,11,0.22) 60%)' },
+  danger: { backgroundColor: 'rgba(220, 38, 38, 0.42)' },
+  goal: { boxShadow: 'inset 0 0 0 4px rgba(15, 118, 110, 0.9)' },
 } satisfies Record<string, CSSProperties>
 
 export const ARROW = {
-  best: 'rgba(47, 111, 94, 0.85)',
-  threat: 'rgba(142, 31, 26, 0.8)',
-  hint: 'rgba(192, 138, 36, 0.9)',
+  best: 'rgba(15, 118, 110, 0.85)',
+  threat: 'rgba(220, 38, 38, 0.8)',
+  hint: 'rgba(217, 119, 6, 0.9)',
 }
 
 interface Props {
@@ -31,10 +31,10 @@ interface Props {
   canDrag?: (pieceType: string) => boolean
 }
 
-/** The app's chessboard, in the lacquer palette. Fills its container's width. */
+/** The app's chessboard. Fills its container's width. */
 export function Board({ id, fen, orientation = 'white', arrows = [], squareStyles = {}, onMove, onSquareClick, canDrag }: Props) {
   return (
-    <div className="aspect-square w-full overflow-hidden rounded-xl shadow-[0_12px_28px_rgba(101,20,16,0.25)] ring-4 ring-lacquer-deep">
+    <div className="aspect-square w-full overflow-hidden rounded-lg border border-border shadow-sm">
       <Chessboard
         options={{
           id,
@@ -45,11 +45,11 @@ export function Board({ id, fen, orientation = 'white', arrows = [], squareStyle
           allowDrawingArrows: false,
           allowDragging: Boolean(onMove),
           animationDurationInMs: 180,
-          lightSquareStyle: { backgroundColor: '#f3e4c6' },
-          darkSquareStyle: { backgroundColor: '#b5654a' },
-          lightSquareNotationStyle: { color: '#b5654a', fontWeight: 700 },
-          darkSquareNotationStyle: { color: '#f3e4c6', fontWeight: 700 },
-          dropSquareStyle: { boxShadow: 'inset 0 0 0 4px rgba(192, 138, 36, 0.9)' },
+          lightSquareStyle: { backgroundColor: 'var(--color-square-light)' },
+          darkSquareStyle: { backgroundColor: 'var(--color-square-dark)' },
+          lightSquareNotationStyle: { color: 'var(--color-square-dark)', fontWeight: 600 },
+          darkSquareNotationStyle: { color: 'var(--color-square-light)', fontWeight: 600 },
+          dropSquareStyle: { boxShadow: 'inset 0 0 0 4px rgba(15, 118, 110, 0.8)' },
           canDragPiece: canDrag ? ({ piece }) => canDrag(piece.pieceType) : undefined,
           onPieceDrop: onMove
             ? ({ sourceSquare, targetSquare }: PieceDropHandlerArgs) => (targetSquare ? onMove(sourceSquare, targetSquare) : false)

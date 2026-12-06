@@ -13,7 +13,7 @@ export function ExplanationView({ explanation }: { explanation: Explanation }) {
   const { short, detailed, conceptIds } = explanation
   return (
     <div className="space-y-3">
-      <p className="text-lg text-ink">
+      <p className="text-base text-foreground">
         <Rendered t={renderMessage(short, lang)} />
       </p>
       {detailed.length > 0 && (
@@ -22,13 +22,13 @@ export function ExplanationView({ explanation }: { explanation: Explanation }) {
             type="button"
             aria-expanded={open}
             onClick={() => setOpen((o) => !o)}
-            className="inline-flex min-h-10 items-center gap-1 text-sm font-bold text-lacquer"
+            className="inline-flex h-9 items-center gap-1 text-sm font-medium text-primary hover:underline"
           >
             <span aria-hidden="true" className={`transition-transform ${open ? 'rotate-90' : ''}`}>›</span>
             {open ? <T k="explain.lessDetail" /> : <T k="explain.moreDetail" />}
           </button>
           {open && (
-            <ul className="mt-1 space-y-2 border-l-4 border-gold-soft pl-4 text-ink">
+            <ul className="mt-1 space-y-2 border-l-2 border-border pl-4 text-sm text-foreground">
               {detailed.map((m, i) => (
                 <li key={i}>
                   <Rendered t={renderMessage(m, lang)} />
@@ -40,11 +40,11 @@ export function ExplanationView({ explanation }: { explanation: Explanation }) {
       )}
       {conceptIds.length > 0 && (
         <div className="flex flex-wrap items-center gap-2 text-sm">
-          <span className="text-ink-soft">
+          <span className="text-muted-foreground">
             <T k="explain.learnMore" />
           </span>
           {conceptIds.map((id) => (
-            <Link key={id} to={`/graph?c=${id}`} className="inline-flex min-h-9 items-center rounded-full bg-paper px-3 ring-1 ring-gold-soft hover:bg-gold-soft/50">
+            <Link key={id} to={`/graph?c=${id}`} className="inline-flex h-8 items-center rounded-md border border-border px-2.5 text-xs font-medium hover:bg-muted">
               <Rendered t={term(id, lang)} />
             </Link>
           ))}

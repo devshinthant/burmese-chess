@@ -39,7 +39,7 @@ function Arrow({ from, to }: { from: string; to: string }) {
       y1={a.y}
       x2={a.x + (b.x - a.x) * k}
       y2={a.y + (b.y - a.y) * k}
-      stroke="var(--color-gold)"
+      stroke="var(--color-primary)"
       strokeWidth="5"
       strokeLinecap="round"
       markerEnd="url(#fork-head)"
@@ -54,12 +54,11 @@ export function ForkBoard({ className = '' }: { className?: string }) {
     <svg viewBox={`-8 -8 ${8 * SQ + 16} ${8 * SQ + 16}`} aria-hidden="true" className={className}>
       <defs>
         <marker id="fork-head" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="3" markerHeight="3" orient="auto">
-          <path d="M0 0 L10 5 L0 10 z" fill="var(--color-gold)" />
+          <path d="M0 0 L10 5 L0 10 z" fill="var(--color-primary)" />
         </marker>
       </defs>
-      <rect x="-8" y="-8" width={8 * SQ + 16} height={8 * SQ + 16} rx="14" fill="var(--color-lacquer-deep)" />
-      <rect x="-3" y="-3" width={8 * SQ + 6} height={8 * SQ + 6} rx="4" fill="none" stroke="var(--color-gold)" strokeWidth="1.5" />
-      {Array.from({ length: 64 }, (_, i) => {
+      <rect x="-8" y="-8" width={8 * SQ + 16} height={8 * SQ + 16} rx="12" fill="var(--color-background)" stroke="var(--color-border)" strokeWidth="1.5" />
+            {Array.from({ length: 64 }, (_, i) => {
         const f = i % 8
         const r = Math.floor(i / 8)
         return (
@@ -73,9 +72,9 @@ export function ForkBoard({ className = '' }: { className?: string }) {
           />
         )
       })}
-      <rect {...at('c7')} width={SQ} height={SQ} fill="var(--color-gold)" opacity="0.55" />
+      <rect {...at('c7')} width={SQ} height={SQ} fill="rgb(250, 204, 21)" opacity="0.45" />
       {['e8', 'a8'].map((s) => (
-        <circle key={s} cx={centre(s).x} cy={centre(s).y} r={SQ / 2 - 3} fill="none" stroke="var(--color-lacquer)" strokeWidth="3" />
+        <circle key={s} cx={centre(s).x} cy={centre(s).y} r={SQ / 2 - 3} fill="none" stroke="var(--color-destructive)" strokeWidth="2.5" />
       ))}
       <Arrow from="c7" to="e8" />
       <Arrow from="c7" to="a8" />
@@ -89,8 +88,8 @@ export function ForkBoard({ className = '' }: { className?: string }) {
             textAnchor="middle"
             fontSize="32"
             fontFamily="var(--font-chess)"
-            fill={p.white ? 'var(--color-paper)' : 'var(--color-ink)'}
-            stroke={p.white ? 'var(--color-ink)' : 'none'}
+            fill={p.white ? '#ffffff' : '#18181b'}
+            stroke={p.white ? '#18181b' : 'none'}
             strokeWidth="1.8"
             paintOrder="stroke"
           >

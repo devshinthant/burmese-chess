@@ -5,6 +5,9 @@ import { term, translate } from '../i18n'
 import { useLang } from '../i18n/I18nProvider'
 import { Rendered, T } from '../i18n/T'
 import { SiteHeader } from '../components/SiteHeader'
+import { LightbulbIcon } from '../components/icons'
+import { button } from '../components/ui/button'
+import { CARD } from '../components/ui/card'
 import { ExplanationView } from '../components/analysis/ExplanationView'
 import { ARROW, Board, HIGHLIGHT } from '../components/board/Board'
 import { PromotionPicker } from '../components/board/PromotionPicker'
@@ -31,15 +34,16 @@ function Setup({ onStart }: { onStart: (color: Color, level: Level, warn: boolea
   const [color, setColor] = useState<'w' | 'b' | 'random'>('w')
   const [level, setLevel] = useState<Level>(1)
   const [warn, setWarn] = useState(true)
-  const choice = (active: boolean) => `min-h-12 flex-1 rounded-xl px-3 ring-1 ring-gold-soft ${active ? 'bg-lacquer text-paper' : 'bg-paper text-ink hover:bg-paper-deep'}`
+  const choice = (active: boolean) =>
+    `h-10 flex-1 rounded-md px-3 text-sm font-medium transition-colors ${active ? 'bg-background text-foreground shadow-xs' : 'text-muted-foreground hover:text-foreground'}`
 
   return (
-    <div className="mx-auto max-w-xl space-y-5 rounded-2xl bg-white/80 p-5 shadow-sm ring-1 ring-gold-soft md:p-6">
+    <div className={`${CARD} mx-auto max-w-lg space-y-6 p-6`}>
       <fieldset>
-        <legend className="mb-2 font-bold text-ink">
+        <legend className="mb-2 text-sm font-semibold text-foreground">
           <T k="play.yourColor" />
         </legend>
-        <div className="flex gap-2">
+        <div className="flex gap-1 rounded-lg bg-muted p-1">
           <button type="button" className={choice(color === 'w')} onClick={() => setColor('w')}>
             <Rendered t={term('white', lang)} />
           </button>
@@ -52,7 +56,7 @@ function Setup({ onStart }: { onStart: (color: Color, level: Level, warn: boolea
         </div>
       </fieldset>
       <div>
-        <label htmlFor="level" className="font-bold text-ink">
+        <label htmlFor="level" className="text-sm font-semibold text-foreground">
           <T k="play.level" params={{ level }} />
         </label>
         <input
@@ -62,19 +66,19 @@ function Setup({ onStart }: { onStart: (color: Color, level: Level, warn: boolea
           max={LEVELS.length}
           value={level}
           onChange={(e) => setLevel(Number(e.target.value) as Level)}
-          className="mt-2 w-full accent-lacquer"
+          className="mt-3 w-full accent-primary"
         />
-        <p className="text-sm text-ink-soft">
+        <p className="mt-1 text-sm text-muted-foreground">
           <T k="play.levelHelp" />
         </p>
       </div>
       <label className="flex cursor-pointer items-start gap-3">
-        <input type="checkbox" checked={warn} onChange={(e) => setWarn(e.target.checked)} className="mt-1 size-5 accent-lacquer" />
+        <input type="checkbox" checked={warn} onChange={(e) => setWarn(e.target.checked)} className="mt-0.5 size-4 accent-primary" />
         <span>
-          <span className="font-bold text-ink">
+          <span className="text-sm font-semibold text-foreground">
             <T k="play.warnBlunders" />
           </span>
-          <span className="block text-sm text-ink-soft">
+          <span className="block text-sm text-muted-foreground">
             <T k="play.warnBlundersHelp" />
           </span>
         </span>
@@ -82,7 +86,7 @@ function Setup({ onStart }: { onStart: (color: Color, level: Level, warn: boolea
       <button
         type="button"
         onClick={() => onStart(color === 'random' ? (Math.random() < 0.5 ? 'w' : 'b') : color, level, warn)}
-        className="min-h-12 w-full rounded-full bg-lacquer font-bold text-paper hover:bg-lacquer-deep"
+        className={`${button({ size: 'lg' })} w-full`}
       >
         {translate('play.start', lang).text}
       </button>
@@ -224,13 +228,13 @@ export default function PlayPage() {
   const last = history[history.length - 1]
   const squareStyles = { ...(last ? { [last.from]: HIGHLIGHT.lastMove, [last.to]: HIGHLIGHT.lastMove } : {}), ...input.squareStyles }
   const arrows = hint?.revealed && hint.best ? [{ startSquare: hint.best.slice(0, 2), endSquare: hint.best.slice(2, 4), color: ARROW.hint }] : []
-  const btn = 'min-h-12 rounded-full px-5 ring-1 ring-gold-soft bg-paper text-ink hover:bg-paper-deep disabled:opacity-40'
+  const btn = button({ variant: 'outline' })
 
   return (
     <div className="flex min-h-dvh flex-col">
       <SiteHeader wide />
       <main className="mx-auto w-full max-w-7xl flex-1 px-4 pb-10 sm:px-6 lg:px-8">
-        <h1 className="mb-4 text-2xl font-bold text-ink md:text-3xl">
+        <h1 className="mb-6 text-2xl font-bold tracking-tight text-foreground md:text-3xl">
           <T k="play.title" />
         </h1>
         {phase === 'setup' ? (
@@ -252,17 +256,17 @@ export default function PlayPage() {
             </section>
 
             <section className="space-y-4">
-              <div className="rounded-2xl bg-white/80 p-4 shadow-sm ring-1 ring-gold-soft md:p-5" aria-live="polite">
+              <div className={`${CARD} p-5`} aria-live="polite">
                 {phase === 'over' && result ? (
                   <div className="space-y-3">
-                    <p className={`text-xl font-bold ${result === 'won' ? 'text-jade' : result === 'lost' ? 'text-lacquer' : 'text-ink'}`}>
+                    <p className={`text-lg font-semibold ${result === 'won' ? 'text-primary' : result === 'lost' ? 'text-destructive' : 'text-foreground'}`}>
                       <T k={result === 'won' ? 'play.won' : result === 'lost' ? 'play.lost' : 'play.drawn'} />
                     </p>
                     <div className="flex flex-wrap gap-3">
                       <button
                         type="button"
                         onClick={() => navigate('/analyse', { state: { pgn: chess.current.pgn(), playerColor: color } })}
-                        className="min-h-12 rounded-full bg-lacquer px-6 font-bold text-paper hover:bg-lacquer-deep"
+                        className={button()}
                       >
                         <T k="play.review" />
                       </button>
@@ -272,20 +276,20 @@ export default function PlayPage() {
                     </div>
                   </div>
                 ) : (
-                  <p className="font-bold text-ink">
+                  <p className="text-sm font-medium text-foreground">
                     <T k={status === 'engine' ? 'play.thinking' : status === 'checking' ? 'play.checking' : 'play.yourMove'} />
                   </p>
                 )}
               </div>
 
               {warning && (
-                <div role="alertdialog" aria-labelledby="warning-title" className="rounded-2xl border-l-8 border-lacquer bg-white p-4 shadow-md ring-1 ring-lacquer/30 md:p-5">
-                  <h2 id="warning-title" className="mb-2 text-lg font-bold text-lacquer">
+                <div role="alertdialog" aria-labelledby="warning-title" className="rounded-xl border border-destructive/40 bg-destructive-soft p-5">
+                  <h2 id="warning-title" className="mb-2 font-semibold text-destructive">
                     <T k="play.warning.title" />
                   </h2>
                   <ExplanationView explanation={warning} />
                   <div className="mt-4 flex flex-wrap gap-3">
-                    <button type="button" onClick={takeBack} className="min-h-12 rounded-full bg-lacquer px-6 font-bold text-paper hover:bg-lacquer-deep">
+                    <button type="button" onClick={takeBack} className={button()}>
                       <T k="play.warning.takeBack" />
                     </button>
                     <button
@@ -303,16 +307,17 @@ export default function PlayPage() {
               )}
 
               {phase === 'playing' && !warning && (
-                <div className="rounded-2xl bg-white/80 p-4 shadow-sm ring-1 ring-gold-soft md:p-5">
+                <div className={`${CARD} p-5`}>
                   {hint && (
                     <div className="mb-3 space-y-2">
-                      <p className="text-lg text-ink">
-                        💡 <Rendered t={renderMessage(hint.hint.idea, lang)} />
+                      <p className="flex gap-2 rounded-lg bg-muted px-4 py-3 text-sm text-foreground">
+                        <LightbulbIcon className="mt-0.5 size-4 shrink-0 text-warning" />
+                        <Rendered t={renderMessage(hint.hint.idea, lang)} />
                       </p>
                       {hint.hint.conceptIds.length > 0 && (
                         <div className="flex flex-wrap gap-2 text-sm">
                           {hint.hint.conceptIds.map((id) => (
-                            <Link key={id} to={`/graph?c=${id}`} className="inline-flex min-h-9 items-center rounded-full bg-paper px-3 ring-1 ring-gold-soft">
+                            <Link key={id} to={`/graph?c=${id}`} className="inline-flex h-8 items-center rounded-md border border-border px-2.5 text-xs font-medium hover:bg-muted">
                               <Rendered t={term(id, lang)} />
                             </Link>
                           ))}
@@ -342,10 +347,10 @@ export default function PlayPage() {
               )}
 
               {history.length > 0 && (
-                <ol className="flex flex-wrap gap-x-3 gap-y-1 rounded-2xl bg-white/60 p-4 font-mono text-sm text-ink ring-1 ring-gold-soft">
+                <ol className={`${CARD} flex flex-wrap gap-x-3 gap-y-1 p-4 font-mono text-sm text-foreground`}>
                   {history.map((m, i) => (
                     <li key={i}>
-                      {i % 2 === 0 && <span className="text-ink-soft">{i / 2 + 1}. </span>}
+                      {i % 2 === 0 && <span className="text-muted-foreground">{i / 2 + 1}. </span>}
                       {m.san}
                     </li>
                   ))}

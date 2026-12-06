@@ -1,6 +1,7 @@
 import { useEffect } from 'react'
 import { translate } from '../../i18n'
 import { useLang } from '../../i18n/I18nProvider'
+import { button } from '../ui/button'
 
 interface Props {
   index: number
@@ -27,7 +28,7 @@ export function BoardNav({ index, max, onChange, onFlip }: Props) {
     return () => window.removeEventListener('keydown', onKey)
   }, [index, max, onChange])
 
-  const btn = 'grid min-h-12 flex-1 place-items-center rounded-xl bg-white/80 text-lg text-ink ring-1 ring-gold-soft hover:bg-paper-deep disabled:opacity-40'
+  const btn = `${button({ variant: 'outline' })} flex-1 text-base`
   return (
     <div className="mt-3 flex gap-2">
       <button type="button" className={btn} disabled={index === 0} onClick={() => onChange(0)} aria-label={translate('board.first', lang).text}>⏮</button>

@@ -11,6 +11,11 @@ Source brief: `chess-project-brief.md` (Burmese Chess Coach). Build one phase at
 - **Git:** local only for now; no remote or Vercel project connected yet.
 - **Responsive for phone, tablet and desktop**, designed phone-first. Home: 1 column → 2 (`sm`) → 3 (`lg`), max width 5xl. Later screens (board + move list/coach panel) should sit side by side on desktop and stack on phones.
 - All dependencies pinned exactly (`.npmrc` `save-exact=true`).
+- **Design system (requested restyle):** shadcn-style. Neutral zinc surfaces, 1px borders, one accent colour (jade `#0f766e`; `#2dd4bf` in dark mode). Semantic tokens live in `src/index.css` (`background`, `foreground`, `muted`, `border`, `primary`…). Shared primitives in `src/components/ui/` (`button()`, `Card`/`CARD`, `Badge`, `Progress`). No shadcn/Radix dependency: plain Tailwind classes.
+- **Dark mode:** `.dark` on `<html>` overrides the same tokens. Follows the device until the user picks one in the header (`src/lib/theme.ts`; an inline script in `index.html` prevents a light flash).
+- **Burmese size:** `size-adjust: 86%` on the Myanmar `@font-face` scales Burmese glyphs to match Latin text without touching layout.
+- **Missing-translation marks** (dotted underline) show only in review mode: add `?review` to the URL (remembered), `?review=0` to turn off.
+- **3D knowledge graph:** own SVG renderer (`KnowledgeGraph3D.tsx`, `src/lib/graph/project.ts`) on the same force layout extended with z. No three.js, to keep the bundle small. 3D is the default; 2D stays available (`?view=2d`).
 
 ## Done
 
@@ -64,9 +69,14 @@ Source brief: `chess-project-brief.md` (Burmese Chess Coach). Build one phase at
 - Build checks: every lesson's concept exists and links back via `relatedLessons`, the start FEN is legal with the learner to move, and every scripted solution actually wins.
 - Concept cards link to their lessons, with ✓ when done. Lesson text is listed in `NEEDS_REVIEW.md` (Burmese empty).
 
-## Next: Phase 5 — Recommendations
-- Count mistakes by concept from analysed and played games; recommend concepts and lessons ("you keep missing forks") on the home page.
-- Progress colouring on the graph; concept examples with FENs on mini boards.
+### Phase 5: Recommendations (in progress)
+- Mistakes by concept are counted from analysed games (the learner's side only: from Play, or by matching the saved Chess.com/Lichess username) and from blunder warnings in Play. Each game counts once.
+- `recommend()` (tested): the concepts that keep coming up, with a lesson for each, then the next open lesson. Shown as "Study next" on the home page.
+- Graph marks concepts as learned (all lessons done) or needs practice (repeated mistakes), in 2D and 3D.
+
+## Next
+- Phase 5: concept examples with FENs on mini boards.
+- Phase 6: positional detectors and intermediate lessons. Phase 7: famous games.
 
 ## Commands
 - `pnpm dev` · `pnpm build` · `pnpm test` · `pnpm lint` · `pnpm typecheck` · `pnpm review:update`

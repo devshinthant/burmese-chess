@@ -1,9 +1,25 @@
 import { translate, type MessageKey, type Params, type Translation } from './index'
 import { useLang } from './I18nProvider'
 
-/** Renders a translation, marking English shown in place of missing Burmese. */
+/**
+ * Review mode marks English shown in place of missing Burmese. Turn it on with `?review`
+ * in the URL (remembered on this device) and off with `?review=0`.
+ */
+const REVIEW_KEY = 'bcc.review'
+function readReviewMode(): boolean {
+  try {
+    const param = new URLSearchParams(window.location.search).get('review')
+    if (param !== null) localStorage.setItem(REVIEW_KEY, param === '0' ? '' : '1')
+    return localStorage.getItem(REVIEW_KEY) === '1'
+  } catch {
+    return false
+  }
+}
+const REVIEW_MODE = typeof window !== 'undefined' && readReviewMode()
+
+/** Renders a translation; in review mode, marks English standing in for missing Burmese. */
 export function Rendered({ t }: { t: Translation }) {
-  if (!t.missing) return <span lang={t.lang}>{t.text}</span>
+  if (!t.missing || !REVIEW_MODE) return <span lang={t.lang}>{t.text}</span>
   return (
     <span
       lang={t.lang}

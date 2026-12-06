@@ -36,13 +36,13 @@ export function MoveList({ moves, reports, index, onSelect }: Props) {
         type="button"
         onClick={() => onSelect(m.ply + 1)}
         aria-current={active || undefined}
-        className={`flex min-h-10 items-center justify-between gap-1 rounded-lg px-2 text-left font-mono text-base ${
-          active ? 'bg-lacquer text-paper' : 'hover:bg-paper-deep'
+        className={`flex h-9 items-center justify-between gap-1 rounded-md px-2 text-left font-mono text-sm ${
+          active ? 'bg-primary text-primary-foreground' : 'hover:bg-muted'
         }`}
       >
         <span>{m.san}</span>
         {marked && (
-          <span className="rounded px-1 text-sm font-bold" style={{ color: active ? 'var(--color-gold-soft)' : MOVE_CLASS_COLOR[cls] }}>
+          <span className="rounded px-1 text-xs font-bold" style={{ color: active ? 'var(--color-primary-foreground)' : MOVE_CLASS_COLOR[cls] }}>
             {MOVE_CLASS_SYMBOL[cls]}
           </span>
         )}
@@ -59,7 +59,7 @@ export function MoveList({ moves, reports, index, onSelect }: Props) {
         const black = first.color === 'b' ? first : row[1]
         return (
           <li key={first.ply} className="contents">
-            <span className="self-center pr-1 text-right font-mono text-sm text-ink-soft">{number}.</span>
+            <span className="self-center pr-1 text-right font-mono text-xs text-muted-foreground">{number}.</span>
             {cell(white)}
             {cell(black)}
           </li>

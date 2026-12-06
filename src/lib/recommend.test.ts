@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest'
 import type { Lesson } from './lessons/types'
 import type { Progress } from './progress'
-import { gameKey, recommend } from './recommend'
+import { conceptMarks, gameKey, recommend } from './recommend'
 
 const lesson = (id: string, conceptId: string): Lesson =>
   ({ id, conceptId, next: [] }) as unknown as Lesson // only id, conceptId and next matter here
@@ -44,4 +44,17 @@ describe('recommend', () => {
 it('gameKey is stable and distinguishes games', () => {
   expect(gameKey(['e2e4', 'e7e5'])).toBe(gameKey(['e2e4', 'e7e5']))
   expect(gameKey(['e2e4', 'e7e5'])).not.toBe(gameKey(['d2d4', 'd7d5']))
+})
+
+describe('conceptMarks', () => {
+  const concepts = [
+    { id: 'fork', relatedLessons: ['b', 'd'] },
+    { id: 'pin', relatedLessons: ['c'] },
+    { id: 'outpost', relatedLessons: [] },
+  ]
+  it('marks concepts learned when all their lessons are done, weak when mistakes repeat', () => {
+    const marks = conceptMarks(progress({ pin: 3, outpost: 1 }, ['b', 'c']), concepts)
+    expect(Object.fromEntries(marks)).toEqual({ pin: 'weak' })
+    expect(Object.fromEntries(conceptMarks(progress({}, ['b', 'd']), concepts))).toEqual({ fork: 'learned' })
+  })
 })

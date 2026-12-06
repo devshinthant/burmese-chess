@@ -617,5 +617,29 @@
   "recommend.start": {
     "text": "စတင်ရန်",
     "needsReview": true
+  },
+  "graph.viewLabel": {
+    "text": ""
+  },
+  "graph.view2d": {
+    "text": "2D"
+  },
+  "graph.view3d": {
+    "text": "3D"
+  },
+  "graph.hint3d": {
+    "text": ""
+  },
+  "graph.learned": {
+    "text": ""
+  },
+  "graph.weak": {
+    "text": ""
+  },
+  "theme.toDark": {
+    "text": ""
+  },
+  "theme.toLight": {
+    "text": ""
   }
 }

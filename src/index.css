@@ -1,39 +1,94 @@
 @import 'tailwindcss';
-@import '@fontsource/noto-sans-myanmar/myanmar-400.css';
-@import '@fontsource/noto-sans-myanmar/myanmar-700.css';
+/* Self-hosted Noto Sans Myanmar (Myanmar subset from @fontsource), 400 and 700. */
+@font-face {
+  font-family: 'Noto Sans Myanmar';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('../node_modules/@fontsource/noto-sans-myanmar/files/noto-sans-myanmar-myanmar-400-normal.woff2') format('woff2');
+  /* Myanmar glyphs run large next to Latin at the same font size; scale them down to match. */
+  size-adjust: 86%;
+  /* Myanmar only, so Latin text keeps the system font. */
+  unicode-range: U+1000-109F, U+A9E0-A9FF, U+AA60-AA7F, U+200C-200D, U+25CC;
+}
+
+@font-face {
+  font-family: 'Noto Sans Myanmar';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('../node_modules/@fontsource/noto-sans-myanmar/files/noto-sans-myanmar-myanmar-700-normal.woff2') format('woff2');
+  /* Myanmar glyphs run large next to Latin at the same font size; scale them down to match. */
+  size-adjust: 86%;
+  /* Myanmar only, so Latin text keeps the system font. */
+  unicode-range: U+1000-109F, U+A9E0-A9FF, U+AA60-AA7F, U+200C-200D, U+25CC;
+}
 
 /*
- * Palette from Myanmar lacquerware and parabaik paper: cream ground,
- * lacquer red, gold leaf, dark brown ink.
- * Only weights 400 and 700 are loaded for Myanmar, so use font-normal / font-bold only.
+ * shadcn-style neutral palette (zinc) with one accent: jade, a Myanmar gem.
+ * Only weights 400 and 700 are loaded for Myanmar: font-medium renders Burmese at 400,
+ * font-semibold and font-bold at 700.
  */
 @theme {
-  --font-sans: 'Noto Sans Myanmar', ui-sans-serif, system-ui, sans-serif;
+  /* The Myanmar font covers only Myanmar code points, so Latin text falls through to the system font. */
+  --font-sans: 'Noto Sans Myanmar', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
   --font-chess: 'Apple Symbols', 'Segoe UI Symbol', 'Noto Sans Symbols 2', 'DejaVu Sans', serif;
 
-  --color-paper: #fbf6ec;
-  --color-paper-deep: #f3e8d2;
-  --color-ink: #2a1a14;
-  --color-ink-soft: #6b5446;
-  --color-lacquer: #8e1f1a;
-  --color-lacquer-deep: #651410;
-  --color-gold: #c08a24;
-  --color-gold-soft: #ead6a6;
-  /* Myanmar gems for the graph's groups: ruby (lacquer), jade, sapphire, gold. */
-  --color-jade: #2f6f5e;
-  --color-sapphire: #34508f;
-  --color-square-light: #f1e2c3;
-  --color-square-dark: #a3442f;
+  --color-background: #ffffff;
+  --color-foreground: #09090b;
+  --color-muted: #f4f4f5;
+  --color-muted-foreground: #71717a;
+  --color-border: #e4e4e7;
+  --color-primary: #0f766e;
+  --color-primary-hover: #115e59;
+  --color-primary-foreground: #ffffff;
+  --color-primary-soft: #f0fdfa;
+  --color-destructive: #dc2626;
+  --color-destructive-soft: #fef2f2;
+  --color-warning: #d97706;
+  --color-graph-line: #a1a1aa;
+
+  /* Graph groups. */
+  --color-chart-1: #0f766e;
+  --color-chart-2: #e76e50;
+  --color-chart-3: #3b6fb6;
+  --color-chart-4: #d4a72c;
+
+  --color-square-light: #eeeed2;
+  --color-square-dark: #7c9a8e;
 }
+
+/* Dark theme: the same tokens with dark values. `.dark` on <html> is set by src/lib/theme.ts. */
+.dark {
+  color-scheme: dark;
+  --color-background: #09090b;
+  --color-foreground: #fafafa;
+  --color-muted: #27272a;
+  --color-muted-foreground: #a1a1aa;
+  --color-border: #27272a;
+  --color-primary: #2dd4bf;
+  --color-primary-hover: #5eead4;
+  --color-primary-foreground: #042f2e;
+  --color-primary-soft: #0b2a27;
+  --color-destructive: #f87171;
+  --color-destructive-soft: #2a1314;
+  --color-warning: #fbbf24;
+  --color-graph-line: #52525b;
+  --color-chart-1: #2dd4bf;
+  --color-chart-3: #60a5fa;
+  --color-square-light: #d9dccb;
+  --color-square-dark: #6b8a7e;
+}
+
+@custom-variant dark (&:where(.dark, .dark *));
 
 html,
 body {
-  background-color: var(--color-paper);
-  color: var(--color-ink);
+  background-color: var(--color-background);
+  color: var(--color-foreground);
 }
 
 body {
-  background-image: radial-gradient(ellipse at top, #fffaf0 0%, transparent 60%);
   -webkit-tap-highlight-color: transparent;
 }
 
@@ -43,17 +98,9 @@ body {
  * whenever the UI is in Burmese; English keeps Tailwind's defaults.
  */
 html:lang(my) body {
-  line-height: 1.85;
+  line-height: 1.75;
 }
 
 html:lang(my) :is(h1, h2, h3) {
-  line-height: 1.55;
-}
-
-/* Gold waves on lacquer, after the acheik textile pattern. */
-.acheik {
-  background-color: var(--color-lacquer);
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='12' viewBox='0 0 28 12'%3E%3Cpath d='M0 6 Q7 0 14 6 T28 6' fill='none' stroke='%23c08a24' stroke-width='2'/%3E%3C/svg%3E");
-  background-repeat: repeat-x;
-  background-position: center;
+  line-height: 1.5;
 }

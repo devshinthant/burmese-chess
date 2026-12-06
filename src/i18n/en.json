@@ -174,5 +174,13 @@
   "recommend.nextLesson": "Next in the course",
   "recommend.practise": "Practise it",
   "recommend.readConcept": "Read about it",
-  "recommend.start": "Start"
+  "recommend.start": "Start",
+  "graph.viewLabel": "Graph view",
+  "graph.view2d": "2D",
+  "graph.view3d": "3D",
+  "graph.hint3d": "Drag to turn the graph. Pinch or scroll to zoom. Tap a dot to open it.",
+  "graph.learned": "Learned",
+  "graph.weak": "Needs practice",
+  "theme.toDark": "Switch to dark mode",
+  "theme.toLight": "Switch to light mode"
 }

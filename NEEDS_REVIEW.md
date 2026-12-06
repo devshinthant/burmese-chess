@@ -175,7 +175,7 @@ _None._
 | `concept.lessons` | Lessons | သင်ခန်းစာများ |
 | `recommend.start` | Start | စတင်ရန် |
 
-### Missing Burmese (85)
+### Missing Burmese (91)
 
 | Key | English | Burmese |
 | --- | --- | --- |
@@ -264,6 +264,12 @@ _None._
 | `recommend.nextLesson` | Next in the course |  |
 | `recommend.practise` | Practise it |  |
 | `recommend.readConcept` | Read about it |  |
+| `graph.viewLabel` | Graph view |  |
+| `graph.hint3d` | Drag to turn the graph. Pinch or scroll to zoom. Tap a dot to open it. |  |
+| `graph.learned` | Learned |  |
+| `graph.weak` | Needs practice |  |
+| `theme.toDark` | Switch to dark mode |  |
+| `theme.toLight` | Switch to light mode |  |
 
 ## Concept summaries (src/data/concepts)
 

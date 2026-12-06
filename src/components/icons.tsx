@@ -37,3 +37,29 @@ export function LessonsIcon({ className = '' }: { className?: string }) {
     </svg>
   )
 }
+
+export function LockIcon({ className = '' }: { className?: string }) {
+  return (
+    <svg {...base} className={className}>
+      <rect x="5" y="11" width="14" height="10" rx="2" />
+      <path d="M8 11V7a4 4 0 0 1 8 0v4" />
+    </svg>
+  )
+}
+
+export function CheckIcon({ className = '' }: { className?: string }) {
+  return (
+    <svg {...base} strokeWidth={2.4} className={className}>
+      <path d="M5 12.5l4.5 4.5L19 7.5" />
+    </svg>
+  )
+}
+
+export function LightbulbIcon({ className = '' }: { className?: string }) {
+  return (
+    <svg {...base} className={className}>
+      <path d="M9 18h6M10 21h4" />
+      <path d="M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2V16h5v-.1c0-.8.4-1.5 1-2A6 6 0 0 0 12 3z" />
+    </svg>
+  )
+}

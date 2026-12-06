@@ -7,6 +7,8 @@ import { fetchLichessGame, recentLichessGames } from '../../lib/import/lichess'
 import { parseGameLink } from '../../lib/import/links'
 import { ImportError, type ImportedGame, type Site } from '../../lib/import/types'
 import { updateSettings, useSettings } from '../../lib/settings'
+import { button } from '../ui/button'
+import { CARD } from '../ui/card'
 
 const SITE_LABEL: Record<Site, string> = { 'chess.com': 'Chess.com', lichess: 'Lichess' }
 
@@ -14,14 +16,15 @@ function errorKey(e: unknown): MessageKey {
   return `import.error.${e instanceof ImportError ? e.code : 'network'}`
 }
 
-const card = 'rounded-2xl bg-white/80 p-5 shadow-sm ring-1 ring-gold-soft md:p-6'
-const input = 'min-h-12 w-full rounded-xl bg-paper px-3 text-base ring-1 ring-gold-soft outline-none focus:ring-2 focus:ring-gold'
-const primary = 'min-h-12 shrink-0 rounded-full bg-lacquer px-6 font-bold text-paper hover:bg-lacquer-deep disabled:opacity-50'
+const card = `${CARD} p-6`
+const input =
+  'h-10 w-full rounded-md border border-border bg-background px-3 text-sm shadow-xs outline-none placeholder:text-muted-foreground focus-visible:ring-2 focus-visible:ring-primary/40'
+const primary = button()
 
 function ErrorText({ k }: { k: MessageKey | null }) {
   if (!k) return null
   return (
-    <p role="alert" className="mt-2 text-sm font-bold text-lacquer">
+    <p role="alert" className="mt-2 text-sm font-medium text-destructive">
       <T k={k} />
     </p>
   )
@@ -60,10 +63,10 @@ function LinkImport({ onGame }: { onGame: (g: ImportedGame) => void }) {
 
   return (
     <form className={card} onSubmit={submit}>
-      <label htmlFor="game-link" className="text-lg font-bold text-ink">
+      <label htmlFor="game-link" className="font-semibold text-foreground">
         <T k="import.linkTitle" />
       </label>
-      <p className="mt-1 text-sm text-ink-soft">
+      <p className="mt-1 text-sm text-muted-foreground">
         <T k="import.linkHelp" />
       </p>
       <input
@@ -80,7 +83,7 @@ function LinkImport({ onGame }: { onGame: (g: ImportedGame) => void }) {
       />
       {needsUsername && (
         <div className="mt-3">
-          <label htmlFor="link-username" className="text-sm font-bold text-ink">
+          <label htmlFor="link-username" className="text-sm font-medium text-foreground">
             <T k="import.usernameForLink" />
           </label>
           <input
@@ -92,7 +95,7 @@ function LinkImport({ onGame }: { onGame: (g: ImportedGame) => void }) {
             spellCheck={false}
             className={`${input} mt-1`}
           />
-          <p className="mt-1 text-sm text-ink-soft">
+          <p className="mt-1 text-sm text-muted-foreground">
             <T k="import.usernameForLinkHelp" />
           </p>
         </div>
@@ -144,17 +147,17 @@ function RecentGames({ onGame }: { onGame: (g: ImportedGame) => void }) {
 
   return (
     <div className={card}>
-      <h2 className="text-lg font-bold text-ink">
+      <h2 className="font-semibold text-foreground">
         <T k="import.recentTitle" />
       </h2>
-      <div role="group" className="mt-3 inline-flex rounded-full bg-paper-deep p-1 ring-1 ring-gold-soft">
+      <div role="group" className="mt-3 inline-flex h-10 items-center rounded-lg bg-muted p-1">
         {(['chess.com', 'lichess'] as const).map((s) => (
           <button
             key={s}
             type="button"
             aria-pressed={site === s}
             onClick={() => switchSite(s)}
-            className={`min-h-10 rounded-full px-4 text-sm ${site === s ? 'bg-lacquer text-paper' : 'text-ink-soft'}`}
+            className={`h-8 rounded-md px-3 text-sm font-medium ${site === s ? 'bg-background text-foreground shadow-xs' : 'text-muted-foreground hover:text-foreground'}`}
           >
             {SITE_LABEL[s]}
           </button>
@@ -177,35 +180,35 @@ function RecentGames({ onGame }: { onGame: (g: ImportedGame) => void }) {
       </form>
       <ErrorText k={error} />
       {games && games.length === 0 && (
-        <p className="mt-3 text-sm text-ink-soft">
+        <p className="mt-3 text-sm text-muted-foreground">
           <T k="import.noGames" />
         </p>
       )}
       {games && games.length > 0 && (
-        <ul className="mt-3 divide-y divide-gold-soft/70 overflow-hidden rounded-xl ring-1 ring-gold-soft">
+        <ul className="mt-3 divide-y divide-border overflow-hidden rounded-lg border border-border">
           {games.map((g) => {
             const iAmWhite = g.white.toLowerCase() === me
             const won = (iAmWhite && g.result === '1-0') || (!iAmWhite && g.result === '0-1')
             const lost = (iAmWhite && g.result === '0-1') || (!iAmWhite && g.result === '1-0')
             return (
               <li key={g.id}>
-                <button type="button" onClick={() => onGame(g)} className="flex min-h-14 w-full items-center gap-3 bg-paper/60 px-3 py-2 text-left hover:bg-paper-deep">
+                <button type="button" onClick={() => onGame(g)} className="flex min-h-14 w-full items-center gap-3 px-3 py-2 text-left hover:bg-muted/60">
                   <span
-                    className={`grid size-9 shrink-0 place-items-center rounded-full font-mono text-sm font-bold text-paper ${
-                      won ? 'bg-jade' : lost ? 'bg-lacquer' : 'bg-ink-soft'
+                    className={`grid size-8 shrink-0 place-items-center rounded-md border font-mono text-xs font-bold ${
+                      won ? 'border-primary/30 bg-primary-soft text-primary' : lost ? 'border-destructive/30 bg-destructive-soft text-destructive' : 'border-border bg-muted text-muted-foreground'
                     }`}
                   >
                     {g.result === '½-½' ? '½' : won ? '1' : '0'}
                   </span>
                   <span className="min-w-0 flex-1">
-                    <span className="block truncate font-bold text-ink" lang="en">
+                    <span className="block truncate text-sm font-medium text-foreground" lang="en">
                       {g.white} – {g.black}
                     </span>
-                    <span className="block text-sm text-ink-soft">
+                    <span className="block text-sm text-muted-foreground">
                       {date.format(g.date)} · <span lang="en">{g.speed}</span>
                     </span>
                   </span>
-                  <span aria-hidden="true" className="text-ink-soft">›</span>
+                  <span aria-hidden="true" className="text-muted-foreground">›</span>
                 </button>
               </li>
             )
@@ -222,7 +225,7 @@ export function ImportPanel({ onGame, pgnInput }: { onGame: (g: ImportedGame) =>
       <LinkImport onGame={onGame} />
       <RecentGames onGame={onGame} />
       <details className={`${card} group`}>
-        <summary className="cursor-pointer list-none text-lg font-bold text-ink">
+        <summary className="cursor-pointer list-none font-semibold text-foreground">
           <span className="mr-2 inline-block transition-transform group-open:rotate-90" aria-hidden="true">›</span>
           <T k="import.pgnTitle" />
         </summary>

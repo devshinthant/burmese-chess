@@ -5,6 +5,9 @@ import { term } from '../i18n'
 import { useLang } from '../i18n/I18nProvider'
 import { Rendered, T } from '../i18n/T'
 import { SiteHeader } from '../components/SiteHeader'
+import { CheckIcon, LightbulbIcon } from '../components/icons'
+import { button } from '../components/ui/button'
+import { CARD } from '../components/ui/card'
 import { ARROW, Board, HIGHLIGHT } from '../components/board/Board'
 import { PromotionPicker } from '../components/board/PromotionPicker'
 import { useMoveInput, type MoveRequest } from '../components/board/useMoveInput'
@@ -122,21 +125,21 @@ function LessonPlayer({ lesson }: { lesson: Lesson }) {
   const arrows = arrowMove ? [{ startSquare: arrowMove.slice(0, 2) as Square, endSquare: arrowMove.slice(2, 4) as Square, color: ARROW.hint }] : []
   const nextLesson = lesson.next.map((id) => LESSON_BY_ID.get(id)).find((l) => l)
 
-  const btn = 'min-h-12 rounded-full px-5 ring-1 ring-gold-soft bg-paper text-ink hover:bg-paper-deep disabled:opacity-40'
-  const primary = 'inline-flex min-h-12 items-center rounded-full bg-lacquer px-6 font-bold text-paper hover:bg-lacquer-deep'
+  const btn = button({ variant: 'outline' })
+  const primary = button()
 
   return (
     <div className="grid gap-4 lg:grid-cols-[minmax(0,34rem)_minmax(0,1fr)] lg:grid-rows-[auto_1fr] lg:gap-x-6">
       <section className="space-y-4 lg:col-start-2">
         <div>
-          <Link to={`/graph?c=${lesson.conceptId}`} className="text-sm font-bold text-jade underline-offset-4 hover:underline">
+          <Link to={`/graph?c=${lesson.conceptId}`} className="text-sm font-medium text-primary underline-offset-4 hover:underline">
             <Rendered t={term(lesson.conceptId, lang)} />
           </Link>
-          <h1 className="text-2xl font-bold text-ink md:text-3xl">
+          <h1 className="text-2xl font-bold tracking-tight text-foreground md:text-3xl">
             <Rendered t={localText(lesson.title, lang)} />
           </h1>
         </div>
-        <p className="rounded-2xl bg-white/80 p-4 text-lg text-ink shadow-sm ring-1 ring-gold-soft md:p-5">
+        <p className="text-base text-muted-foreground md:text-lg">
           <Rendered t={localText(lesson.instructions, lang)} />
         </p>
       </section>
@@ -158,9 +161,9 @@ function LessonPlayer({ lesson }: { lesson: Lesson }) {
       <section className="space-y-4 lg:col-start-2">
         <div aria-live="polite" className="space-y-4">
           {status === 'passed' ? (
-            <div className="space-y-3 rounded-2xl border-l-8 border-jade bg-white p-4 shadow-md md:p-5">
-              <p className="text-xl font-bold text-jade">
-                🎉 <T k="lesson.passed" />
+            <div className="space-y-4 rounded-xl border border-primary/30 bg-primary-soft p-5">
+              <p className="flex items-center gap-2 text-lg font-semibold text-primary">
+                <CheckIcon className="size-5" /> <T k="lesson.passed" />
               </p>
               <div className="flex flex-wrap gap-3">
                 {nextLesson && (
@@ -168,7 +171,7 @@ function LessonPlayer({ lesson }: { lesson: Lesson }) {
                     <T k="lesson.next" />: <Rendered t={localText(nextLesson.title, lang)} />
                   </Link>
                 )}
-                <Link to="/lessons" className={`${btn} inline-flex items-center`}>
+                <Link to="/lessons" className={btn}>
                   <T k="lesson.all" />
                 </Link>
                 <button type="button" className={btn} onClick={restart}>
@@ -178,14 +181,14 @@ function LessonPlayer({ lesson }: { lesson: Lesson }) {
             </div>
           ) : (
             <div
-              className={`rounded-2xl bg-white/80 p-4 shadow-sm ring-1 md:p-5 ${status === 'wrong' ? 'border-l-8 border-lacquer ring-lacquer/30' : 'ring-gold-soft'}`}
+              className={status === 'wrong' ? 'rounded-xl border border-destructive/40 bg-destructive-soft p-5' : `${CARD} p-5`}
             >
               {message && (
-                <p className={`mb-2 text-lg ${status === 'wrong' ? 'font-bold text-lacquer' : 'text-ink'}`}>
+                <p className={`mb-2 ${status === 'wrong' ? 'font-semibold text-destructive' : 'text-foreground'}`}>
                   <Rendered t={localText(message, lang)} />
                 </p>
               )}
-              <p className="text-ink-soft">
+              <p className="text-sm text-muted-foreground">
                 {status === 'opponent' ? <T k="lesson.opponentThinking" /> : status === 'player' ? <T k="lesson.yourMove" /> : null}
               </p>
               {status === 'wrong' && (
@@ -197,10 +200,11 @@ function LessonPlayer({ lesson }: { lesson: Lesson }) {
           )}
 
           {status !== 'passed' && (
-            <div className="space-y-3 rounded-2xl bg-white/60 p-4 ring-1 ring-gold-soft md:p-5">
+            <div className="space-y-3">
               {lesson.hints.slice(0, hintsShown).map((h, i) => (
-                <p key={i} className="text-ink">
-                  💡 <Rendered t={localText(h, lang)} />
+                <p key={i} className="flex gap-2 rounded-lg bg-muted px-4 py-3 text-sm text-foreground">
+                  <LightbulbIcon className="mt-0.5 size-4 shrink-0 text-warning" />
+                  <Rendered t={localText(h, lang)} />
                 </p>
               ))}
               <div className="flex flex-wrap gap-2">
@@ -232,14 +236,14 @@ export default function LessonPage() {
     <div className="flex min-h-dvh flex-col">
       <SiteHeader wide />
       <main className="mx-auto w-full max-w-7xl flex-1 px-4 pb-10 sm:px-6 lg:px-8">
-        <Link to="/lessons" className="mb-3 inline-flex min-h-10 items-center text-ink-soft hover:text-lacquer">
+        <Link to="/lessons" className="mb-4 inline-flex h-9 items-center gap-1 text-sm text-muted-foreground hover:text-foreground">
           ← <T k="lesson.all" />
         </Link>
         {lesson ? (
           // Keyed so moving to the next lesson starts with fresh state.
           <LessonPlayer key={lesson.id} lesson={lesson} />
         ) : (
-          <p className="text-lg text-ink">
+          <p className="text-lg text-foreground">
             <T k="lesson.notFound" />
           </p>
         )}

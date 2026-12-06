@@ -1,27 +1,7 @@
-import { useCallback, useEffect, useImperativeHandle, useMemo, useRef, useState, type Ref } from 'react'
-import type { Category, Concept } from '../../lib/concepts'
+import { useCallback, useEffect, useImperativeHandle, useMemo, useRef, useState } from 'react'
 import { FORCES, initialNodes, nextAlpha, settle, tick, type SimLink, type SimNode } from '../../lib/graph/forceLayout'
-
-export const CATEGORY_COLOR: Record<Category, string> = {
-  rules: 'var(--color-gold)',
-  tactics: 'var(--color-lacquer)',
-  strategy: 'var(--color-jade)',
-  phases: 'var(--color-sapphire)',
-}
-
-export interface GraphHandle {
-  focus: (id: string) => void
-  zoomBy: (factor: number) => void
-  fit: () => void
-}
-
-interface Props {
-  concepts: Concept[]
-  labelOf: (c: Concept) => string
-  selectedId: string | null
-  onSelect: (id: string | null) => void
-  ref?: Ref<GraphHandle>
-}
+import { CATEGORY_COLOR, MARK_COLOR } from './colors'
+import type { GraphProps } from './types'
 
 interface View {
   x: number
@@ -41,7 +21,7 @@ type Gesture =
   | null
 
 /** Obsidian-style force-directed view of the concept graph. */
-export function KnowledgeGraph({ concepts, labelOf, selectedId, onSelect, ref }: Props) {
+export function KnowledgeGraph({ concepts, labelOf, selectedId, onSelect, marks, ref }: GraphProps) {
   const index = useMemo(() => new Map(concepts.map((c, i) => [c.id as string, i])), [concepts])
 
   const links = useMemo<SimLink[]>(
@@ -297,8 +277,8 @@ export function KnowledgeGraph({ concepts, labelOf, selectedId, onSelect, ref }:
       >
         <defs>
           {[
-            ['kg-arrow', 'var(--color-ink-soft)'],
-            ['kg-arrow-on', 'var(--color-lacquer)'],
+            ['kg-arrow', 'var(--color-graph-line)'],
+            ['kg-arrow-on', 'var(--color-primary)'],
           ].map(([id, fill]) => (
             <marker
               key={id}
@@ -329,7 +309,7 @@ export function KnowledgeGraph({ concepts, labelOf, selectedId, onSelect, ref }:
                 y1={s.y}
                 x2={t.x - ((t.x - s.x) / d) * r}
                 y2={t.y - ((t.y - s.y) / d) * r}
-                stroke={on ? 'var(--color-lacquer)' : 'var(--color-ink-soft)'}
+                stroke={on ? 'var(--color-primary)' : 'var(--color-graph-line)'}
                 opacity={lit === null ? 0.4 : on ? 0.95 : 0.08}
                 strokeWidth={(on ? 2 : 1.2) / view.k}
                 markerEnd={on ? 'url(#kg-arrow-on)' : 'url(#kg-arrow)'}
@@ -353,17 +333,26 @@ export function KnowledgeGraph({ concepts, labelOf, selectedId, onSelect, ref }:
               >
                 {/* A larger invisible circle makes small nodes easy to tap. */}
                 <circle r={Math.max(r, 16 / view.k)} fill="transparent" />
-                {isSelected && <circle r={r + 5} fill="none" stroke="var(--color-gold)" strokeWidth={3 / view.k} />}
-                <circle r={r} fill={CATEGORY_COLOR[c.category]} stroke="var(--color-paper)" strokeWidth={1.5} />
-                {c.level === 'intermediate' && <circle r={r * 0.42} fill="var(--color-paper)" />}
+                {isSelected && <circle r={r + 6} fill="none" stroke="var(--color-foreground)" strokeWidth={2 / view.k} />}
+                {marks?.get(c.id) && (
+                  <circle
+                    r={r + 3}
+                    fill="none"
+                    stroke={MARK_COLOR[marks.get(c.id)!]}
+                    strokeWidth={2 / view.k}
+                    strokeDasharray={marks.get(c.id) === 'weak' ? '3 2' : undefined}
+                  />
+                )}
+                <circle r={r} fill={CATEGORY_COLOR[c.category]} stroke="var(--color-background)" strokeWidth={1.5} />
+                {c.level === 'intermediate' && <circle r={r * 0.42} fill="var(--color-background)" />}
                 {(showAllLabels || (lit !== null && lit.has(i))) && (
                   <text
                     y={r + labelSize * 1.25}
                     textAnchor="middle"
                     fontSize={labelSize}
                     fontWeight={isSelected || i === focus ? 700 : 400}
-                    fill="var(--color-ink)"
-                    stroke="var(--color-paper)"
+                    fill="var(--color-foreground)"
+                    stroke="var(--color-background)"
                     strokeWidth={3 / view.k}
                     paintOrder="stroke"
                   >

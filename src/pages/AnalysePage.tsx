@@ -5,6 +5,9 @@ import { term } from '../i18n'
 import { useLang } from '../i18n/I18nProvider'
 import { Rendered, T } from '../i18n/T'
 import { SiteHeader } from '../components/SiteHeader'
+import { button } from '../components/ui/button'
+import { CARD } from '../components/ui/card'
+import { Progress } from '../components/ui/progress'
 import { ARROW, Board, HIGHLIGHT } from '../components/board/Board'
 import { BoardNav } from '../components/board/BoardNav'
 import { EvalBar } from '../components/analysis/EvalBar'
@@ -36,10 +39,10 @@ function PgnInput({ initial, onSubmit }: { initial: string; onSubmit: (pgn: stri
         submit(text)
       }}
     >
-      <label htmlFor="pgn" className="text-lg font-bold text-ink">
+      <label htmlFor="pgn" className="font-semibold text-foreground">
         <T k="analyse.pastePrompt" />
       </label>
-      <p className="mt-1 text-sm text-ink-soft">
+      <p className="mt-1 text-sm text-muted-foreground">
         <T k="analyse.pasteHelp" />
       </p>
       <textarea
@@ -53,15 +56,15 @@ function PgnInput({ initial, onSubmit }: { initial: string; onSubmit: (pgn: stri
         spellCheck={false}
         placeholder="1. e4 e5 2. Nf3 Nc6 3. Bc4 …"
         aria-invalid={invalid}
-        className="mt-3 w-full rounded-xl bg-paper p-3 font-mono text-sm ring-1 ring-gold-soft outline-none focus:ring-2 focus:ring-gold"
+        className="mt-3 w-full rounded-md border border-border bg-background p-3 font-mono text-sm shadow-xs outline-none focus-visible:ring-2 focus-visible:ring-primary/40"
       />
       {invalid && (
-        <p role="alert" className="mt-2 text-sm font-bold text-lacquer">
+        <p role="alert" className="mt-2 text-sm font-medium text-destructive">
           <T k="analyse.invalidPgn" />
         </p>
       )}
       <div className="mt-4 flex flex-wrap gap-3">
-        <button type="submit" className="min-h-12 rounded-full bg-lacquer px-6 font-bold text-paper hover:bg-lacquer-deep">
+        <button type="submit" className={button()}>
           <T k="analyse.start" />
         </button>
         <button
@@ -70,7 +73,7 @@ function PgnInput({ initial, onSubmit }: { initial: string; onSubmit: (pgn: stri
             setText(SAMPLE_PGN)
             submit(SAMPLE_PGN)
           }}
-          className="min-h-12 rounded-full bg-paper px-6 text-ink ring-1 ring-gold-soft hover:bg-paper-deep"
+          className={button({ variant: 'outline' })}
         >
           <T k="analyse.loadSample" />
         </button>
@@ -90,9 +93,9 @@ function Summary({ game, reports }: { game: ParsedGame; reports: ReturnType<type
       {sides.map(({ color, name }) => {
         const counts = countByClass(reports, color)
         return (
-          <div key={color} className="rounded-xl bg-paper p-3 ring-1 ring-gold-soft">
-            <p className="flex items-center gap-2 font-bold text-ink">
-              <span className={`size-3 rounded-full ring-1 ring-ink ${color === 'w' ? 'bg-white' : 'bg-ink'}`} aria-hidden="true" />
+          <div key={color} className="rounded-lg border border-border p-3">
+            <p className="flex items-center gap-2 text-sm font-semibold text-foreground">
+              <span className={`size-3 rounded-full ring-1 ring-zinc-400 ${color === 'w' ? 'bg-white' : 'bg-zinc-900'}`} aria-hidden="true" />
               <span className="truncate">{name && name !== '?' ? name : <Rendered t={term(color === 'w' ? 'white' : 'black', lang)} />}</span>
             </p>
             <ul className="mt-2 space-y-1 text-sm">
@@ -102,7 +105,7 @@ function Summary({ game, reports }: { game: ParsedGame; reports: ReturnType<type
                     <MoveClassDot cls={cls} />
                     <Rendered t={term(cls, lang)} />
                   </span>
-                  <span className="font-mono font-bold">{counts[cls]}</span>
+                  <span className="font-mono font-semibold tabular-nums">{counts[cls]}</span>
                 </li>
               ))}
             </ul>
@@ -184,7 +187,7 @@ export default function AnalysePage() {
       <div className="flex min-h-dvh flex-col">
         <SiteHeader wide />
         <main className="mx-auto w-full max-w-2xl flex-1 px-4 pb-10 sm:px-6">
-          <h1 className="mb-4 text-2xl font-bold text-ink md:text-3xl">
+          <h1 className="mb-6 text-2xl font-bold tracking-tight text-foreground md:text-3xl">
             <T k="home.analyse.title" />
           </h1>
           <ImportPanel
@@ -223,40 +226,38 @@ export default function AnalysePage() {
           </section>
 
           <section className="space-y-4">
-            <div className="rounded-2xl bg-white/80 p-4 shadow-sm ring-1 ring-gold-soft md:p-5">
+            <div className={`${CARD} p-5`}>
               {status === 'error' ? (
-                <p role="alert" className="font-bold text-lacquer">
+                <p role="alert" className="font-medium text-destructive">
                   <T k="analyse.engineError" />
                 </p>
               ) : status === 'done' ? (
-                <p className="font-bold text-jade">
+                <p className="text-sm font-semibold text-primary">
                   ✓ <T k="analyse.done" />
                 </p>
               ) : (
                 <div>
-                  <p className="text-sm text-ink-soft" aria-live="polite">
+                  <p className="text-sm text-muted-foreground" aria-live="polite">
                     {status === 'loading' ? <T k="analyse.loadingEngine" /> : <T k="analyse.progress" params={{ current: analysed, total: max }} />}
                   </p>
-                  <div className="mt-2 h-2 overflow-hidden rounded-full bg-paper-deep">
-                    <div className="h-full bg-gold transition-[width]" style={{ width: `${(analysed / max) * 100}%` }} />
-                  </div>
+                  <Progress value={analysed / max} className="mt-2" />
                 </div>
               )}
               <div className="mt-4">
                 <Summary game={game} reports={reports} />
               </div>
               {source && (
-                <a href={source.url} target="_blank" rel="noopener noreferrer" className="mt-3 inline-block text-sm font-bold text-lacquer underline underline-offset-4">
+                <a href={source.url} target="_blank" rel="noopener noreferrer" className="mt-3 inline-block text-sm font-medium text-primary underline-offset-4 hover:underline">
                   <T k="import.openSource" params={{ site: SITE_LABEL[source.site] }} /> ↗
                 </a>
               )}
             </div>
 
-            <div className="rounded-2xl bg-white/80 p-4 shadow-sm ring-1 ring-gold-soft md:p-5" aria-live="polite">
+            <div className={`${CARD} p-5`} aria-live="polite">
               {move ? (
                 <div>
                   <div className="flex flex-wrap items-center gap-3">
-                    <span className="font-mono text-xl font-bold text-ink">
+                    <span className="font-mono text-lg font-semibold text-foreground">
                       {Math.floor(move.ply / 2) + 1}
                       {move.color === 'w' ? '.' : '…'} {move.san}
                     </span>
@@ -265,22 +266,22 @@ export default function AnalysePage() {
                   {report && <MoveInsight report={report} showNumbers={showNumbers} />}
                 </div>
               ) : (
-                <p className="text-ink-soft">
+                <p className="text-muted-foreground">
                   <T k="analyse.startPosition" />
                 </p>
               )}
             </div>
 
-            <div className="rounded-2xl bg-white/80 p-2 shadow-sm ring-1 ring-gold-soft">
+            <div className={`${CARD} p-1`}>
               <MoveList moves={game.moves} reports={reports} index={index} onSelect={setIndex} />
             </div>
 
             <div className="flex flex-wrap items-center justify-between gap-3">
-              <label className="flex min-h-11 cursor-pointer items-center gap-3 text-sm text-ink">
-                <input type="checkbox" checked={showNumbers} onChange={(e) => updateSettings({ showNumbers: e.target.checked })} className="size-5 accent-lacquer" />
+              <label className="flex min-h-11 cursor-pointer items-center gap-3 text-sm text-foreground">
+                <input type="checkbox" checked={showNumbers} onChange={(e) => updateSettings({ showNumbers: e.target.checked })} className="size-4 accent-primary" />
                 <span>
                   <T k="settings.showNumbers" />
-                  <span className="block text-ink-soft">
+                  <span className="block text-muted-foreground">
                     <T k="settings.showNumbersHelp" />
                   </span>
                 </span>
@@ -291,7 +292,7 @@ export default function AnalysePage() {
                   setGame(null)
                   setStatus('idle')
                 }}
-                className="min-h-11 rounded-full bg-paper px-5 text-ink ring-1 ring-gold-soft hover:bg-paper-deep"
+                className={button({ variant: 'outline' })}
               >
                 <T k="analyse.another" />
               </button>

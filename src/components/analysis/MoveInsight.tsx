@@ -11,7 +11,7 @@ export function MoveInsight({ report, showNumbers }: { report: MoveReport; showN
     <div className="mt-3 space-y-2">
       <ExplanationView explanation={explanation} />
       {showNumbers && (
-        <p className="font-mono text-sm text-ink-soft">
+        <p className="font-mono text-sm text-muted-foreground">
           {formatEvaluation(report.before.evaluation)} → {formatEvaluation(report.after.evaluation)}
         </p>
       )}

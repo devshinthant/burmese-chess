@@ -35,3 +35,18 @@ export function gameKey(moves: string[]): string {
   for (const ch of moves.join(' ')) h = ((h * 33) ^ ch.charCodeAt(0)) >>> 0
   return `${moves.length}:${h.toString(36)}`
 }
+
+export type ConceptMark = 'learned' | 'weak'
+
+/**
+ * Progress shown on the graph: "weak" once a concept keeps coming up in mistakes, else "learned"
+ * once every lesson for it is done.
+ */
+export function conceptMarks(progress: Progress, concepts: { id: string; relatedLessons: string[] }[]): Map<string, ConceptMark> {
+  const marks = new Map<string, ConceptMark>()
+  for (const c of concepts) {
+    if ((progress.mistakes[c.id] ?? 0) >= WEAKNESS_THRESHOLD) marks.set(c.id, 'weak')
+    else if (c.relatedLessons.length > 0 && c.relatedLessons.every((l) => progress.lessons[l])) marks.set(c.id, 'learned')
+  }
+  return marks
+}
