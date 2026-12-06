@@ -30,33 +30,34 @@ function LanguageSwitch() {
 
 export default function App() {
   return (
-    <div className="mx-auto min-h-dvh max-w-md bg-stone-950 px-4 pb-10 text-stone-100">
-      <header className="flex items-center justify-between gap-3 py-4">
-        <h1 className="text-lg font-bold">
-          <T k="app.title" />
-        </h1>
-        <LanguageSwitch />
-      </header>
-      <p className="mb-6 text-stone-300">
-        <T k="app.tagline" />
-      </p>
-      <ul className="space-y-3">
-        {SECTIONS.map((s) => (
-          <li key={s.id} className="rounded-2xl bg-stone-900 p-4 ring-1 ring-stone-800">
-            <div className="flex items-start justify-between gap-3">
-              <h2 className="font-bold">
+    <div className="min-h-dvh text-stone-100">
+      {/* Phone: single column. Tablet and desktop: wider container, cards in a grid. */}
+      <div className="mx-auto max-w-5xl px-4 pb-10 sm:px-6 lg:px-8">
+        <header className="flex items-center justify-between gap-3 py-4 md:py-6">
+          <h1 className="text-lg font-bold md:text-2xl">
+            <T k="app.title" />
+          </h1>
+          <LanguageSwitch />
+        </header>
+        <p className="mb-6 text-stone-300 md:mb-10 md:text-lg">
+          <T k="app.tagline" />
+        </p>
+        <ul className="grid gap-3 sm:grid-cols-2 md:gap-4 lg:grid-cols-3">
+          {SECTIONS.map((s) => (
+            <li key={s.id} className="flex flex-col gap-2 rounded-2xl bg-stone-900 p-4 ring-1 ring-stone-800 md:p-6">
+              <h2 className="font-bold md:text-lg">
                 <T k={s.title} />
               </h2>
-              <span className="shrink-0 rounded-full bg-stone-800 px-2 py-0.5 text-xs text-stone-400">
+              <p className="text-sm text-stone-400 md:text-base">
+                <T k={s.description} />
+              </p>
+              <span className="mt-auto self-start rounded-full bg-stone-800 px-2 py-0.5 text-xs text-stone-400">
                 <T k="common.comingSoon" params={{ phase: s.phase }} />
               </span>
-            </div>
-            <p className="mt-1 text-sm text-stone-400">
-              <T k={s.description} />
-            </p>
-          </li>
-        ))}
-      </ul>
+            </li>
+          ))}
+        </ul>
+      </div>
     </div>
   )
 }
