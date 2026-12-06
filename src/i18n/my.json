@@ -411,5 +411,134 @@
   },
   "explain.detail.alsoAttacked": {
     "text": ""
+  },
+  "play.title": {
+    "text": "ကွန်ပျူတာနှင့် ကစားရန်",
+    "needsReview": true
+  },
+  "play.yourColor": {
+    "text": "သင့်အရောင်",
+    "needsReview": true
+  },
+  "play.random": {
+    "text": "ကျပန်း",
+    "needsReview": true
+  },
+  "play.level": {
+    "text": "အဆင့် {level}",
+    "needsReview": true
+  },
+  "play.levelHelp": {
+    "text": ""
+  },
+  "play.warnBlunders": {
+    "text": ""
+  },
+  "play.warnBlundersHelp": {
+    "text": ""
+  },
+  "play.start": {
+    "text": "ပွဲ စတင်ရန်",
+    "needsReview": true
+  },
+  "play.yourMove": {
+    "text": "သင့်အလှည့်",
+    "needsReview": true
+  },
+  "play.thinking": {
+    "text": "ကွန်ပျူတာ စဉ်းစားနေသည်…",
+    "needsReview": true
+  },
+  "play.checking": {
+    "text": ""
+  },
+  "play.hint": {
+    "text": "အရိပ်အမြွက်",
+    "needsReview": true
+  },
+  "play.showMove": {
+    "text": ""
+  },
+  "play.takeback": {
+    "text": "နောက်ပြန်ရန်",
+    "needsReview": true
+  },
+  "play.resign": {
+    "text": ""
+  },
+  "play.newGame": {
+    "text": "ပွဲသစ်",
+    "needsReview": true
+  },
+  "play.review": {
+    "text": "ဤပွဲကို ပြန်လည်သုံးသပ်ရန်",
+    "needsReview": true
+  },
+  "play.won": {
+    "text": "သင် နိုင်ပါပြီ။ ကောင်းကောင်း ကစားခဲ့သည်။",
+    "needsReview": true
+  },
+  "play.lost": {
+    "text": ""
+  },
+  "play.drawn": {
+    "text": ""
+  },
+  "play.you": {
+    "text": "သင်",
+    "needsReview": true
+  },
+  "play.computer": {
+    "text": "ကွန်ပျူတာ (အဆင့် {level})",
+    "needsReview": true
+  },
+  "play.warning.title": {
+    "text": ""
+  },
+  "play.warning.takeBack": {
+    "text": "နောက်ပြန်ယူရန်",
+    "needsReview": true
+  },
+  "play.warning.playAnyway": {
+    "text": ""
+  },
+  "play.promote": {
+    "text": ""
+  },
+  "hint.mate": {
+    "text": ""
+  },
+  "hint.underAttack": {
+    "text": ""
+  },
+  "hint.fork": {
+    "text": ""
+  },
+  "hint.freePiece": {
+    "text": ""
+  },
+  "hint.pin": {
+    "text": ""
+  },
+  "hint.threat": {
+    "text": ""
+  },
+  "hint.castle": {
+    "text": ""
+  },
+  "hint.check": {
+    "text": ""
+  },
+  "hint.develop": {
+    "text": ""
+  },
+  "hint.center": {
+    "text": ""
+  },
+  "hint.capture": {
+    "text": ""
+  },
+  "hint.general": {
+    "text": ""
   }
 }

@@ -11,11 +11,13 @@ const SECTIONS: {
   id: string
   title: MessageKey
   description: MessageKey
+  /** Route once the section exists; until then a "coming in phase N" badge shows. */
+  to?: string
   phase: number
   Icon: ComponentType<{ className?: string }>
 }[] = [
-  { id: 'analyse', title: 'home.analyse.title', description: 'home.analyse.description', phase: 1, Icon: AnalyseIcon },
-  { id: 'play', title: 'home.play.title', description: 'home.play.description', phase: 3, Icon: PlayIcon },
+  { id: 'analyse', title: 'home.analyse.title', description: 'home.analyse.description', to: '/analyse', phase: 1, Icon: AnalyseIcon },
+  { id: 'play', title: 'home.play.title', description: 'home.play.description', to: '/play', phase: 3, Icon: PlayIcon },
   { id: 'lessons', title: 'home.lessons.title', description: 'home.lessons.description', phase: 4, Icon: LessonsIcon },
 ]
 
@@ -51,25 +53,42 @@ export default function HomePage() {
             <T k="home.features.heading" />
           </h2>
           <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-            {SECTIONS.map(({ id, title, description, phase, Icon }) => (
-              <li
-                key={id}
-                className="flex flex-col gap-3 rounded-2xl border-t-4 border-lacquer bg-white/70 p-5 shadow-sm ring-1 ring-gold-soft md:p-6"
-              >
-                <span className="grid size-12 place-items-center rounded-full bg-gold-soft/60 text-lacquer">
-                  <Icon className="size-6" />
-                </span>
-                <h3 className="text-lg font-bold text-ink">
-                  <T k={title} />
-                </h3>
-                <p className="text-base text-ink-soft">
-                  <T k={description} />
-                </p>
-                <span className="mt-auto self-start rounded-full bg-paper-deep px-3 py-1 text-sm text-ink-soft ring-1 ring-gold-soft">
-                  <T k="common.comingSoon" params={{ phase }} />
-                </span>
-              </li>
-            ))}
+            {SECTIONS.map(({ id, title, description, to, phase, Icon }) => {
+              const body = (
+                <>
+                  <span className="grid size-12 place-items-center rounded-full bg-gold-soft/60 text-lacquer">
+                    <Icon className="size-6" />
+                  </span>
+                  <h3 className="text-lg font-bold text-ink">
+                    <T k={title} />
+                  </h3>
+                  <p className="text-base text-ink-soft">
+                    <T k={description} />
+                  </p>
+                  {to ? (
+                    <span className="mt-auto self-start font-bold text-lacquer" aria-hidden="true">
+                      →
+                    </span>
+                  ) : (
+                    <span className="mt-auto self-start rounded-full bg-paper-deep px-3 py-1 text-sm text-ink-soft ring-1 ring-gold-soft">
+                      <T k="common.comingSoon" params={{ phase }} />
+                    </span>
+                  )}
+                </>
+              )
+              const card = 'flex h-full flex-col gap-3 rounded-2xl border-t-4 border-lacquer bg-white/70 p-5 shadow-sm ring-1 ring-gold-soft md:p-6'
+              return (
+                <li key={id}>
+                  {to ? (
+                    <Link to={to} className={`${card} transition hover:-translate-y-0.5 hover:shadow-md focus-visible:outline-2 focus-visible:outline-lacquer`}>
+                      {body}
+                    </Link>
+                  ) : (
+                    <div className={card}>{body}</div>
+                  )}
+                </li>
+              )
+            })}
           </ul>
         </section>
       </main>

@@ -36,11 +36,28 @@ Source brief: `chess-project-brief.md` (Burmese Chess Coach). Build one phase at
 - Lazy-loaded route (~9 KB gzip). `react-router` added (pinned, MIT) and `vercel.json` SPA rewrite.
 - Still to do for Phase 5: progress colouring on the graph and study recommendations (needs Phase 4 progress data), concept examples with FENs (needs chess.js to validate them).
 
-## Next: Phase 1 — Paste a game
-- Add `chess.js`, `react-chessboard`, `stockfish` (pinned; check Stockfish lite download size).
-- Engine wrapper (Web Worker, queue, `analyse(fen, depth)`), per-position cache.
-- PGN input, board, move list and navigation.
-- Move classification by centipawn loss (defaults 50/100/300, configurable), beginner labels instead of numbers.
+### Phase 1: Analyse a game
+- Stockfish 19 lite single-threaded, vendored in `public/engine/` (sha512 checked against npm), run as a Web Worker over UCI (`src/lib/engine/`). Downloaded only on Analyse/Play.
+- PGN parsing, move list, board navigation (buttons and arrow keys), evaluation bar, per-position cache, depth 12.
+- Move classes by centipawn loss (50/100/300, evaluations capped at ±1000). Beginner mode (default) hides numbers.
+
+### Import from links (requested)
+- Paste a Chess.com or Lichess game link, or pick from a username's recent games. Pasting PGN still works (folded away).
+- Chess.com has no game-by-id API: the app searches the player's last 3 monthly archives for the game, so the username must be one of the two players.
+
+### Phase 2: Explanations
+- Detectors (`src/lib/detectors/`): capture, check, checkmate (incl. back rank), mate threat, hanging piece, fork, pin, castling and losing castling rights, pawn shield, development, centre control, early queen. 20 tests.
+- `explainMove()` builds short and detailed explanations from the played move, the engine's best move and its refutation. Every sentence is an i18n template; concept links go to the graph.
+
+### Phase 3: Play the computer
+- `/play`: choose colour and level 1–8 (Stockfish skill 0–20, depth 1–13), tap or drag moves, promotion picker.
+- Two-step hints: first the idea (from detectors on the engine's best move), then the move arrow.
+- Optional blunder warning: checks each move at depth 10 and, if it loses ≥300 cp, explains why and offers take back or play anyway.
+- Takeback, resign, result banner, "Review this game" opens the analysis with player names and result.
+- `src/lib/progress.ts`: local progress store (mistake counts by concept, completed lessons) for Phases 4–5.
+
+## Next: Phase 4 — Lessons
+- Lesson schema, generic lesson player, success checks (unit-tested), 10 beginner lessons with validated solutions, progress saved locally.
 
 ## Commands
 - `pnpm dev` · `pnpm build` · `pnpm test` · `pnpm lint` · `pnpm typecheck` · `pnpm review:update`

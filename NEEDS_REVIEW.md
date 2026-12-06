@@ -79,7 +79,7 @@ _None._
 
 ## Interface text (my.json)
 
-### Draft Burmese to check (68)
+### Draft Burmese to check (83)
 
 | Key | English | Burmese |
 | --- | --- | --- |
@@ -151,12 +151,27 @@ _None._
 | `explain.moreDetail` | More detail | အသေးစိတ် |
 | `explain.lessDetail` | Less detail | အတိုချုပ် |
 | `explain.learnMore` | Learn about: | ဆက်လက် လေ့လာရန်: |
+| `play.title` | Play against the computer | ကွန်ပျူတာနှင့် ကစားရန် |
+| `play.yourColor` | Your colour | သင့်အရောင် |
+| `play.random` | Random | ကျပန်း |
+| `play.level` | Level {level} | အဆင့် {level} |
+| `play.start` | Start game | ပွဲ စတင်ရန် |
+| `play.yourMove` | Your move | သင့်အလှည့် |
+| `play.thinking` | The computer is thinking… | ကွန်ပျူတာ စဉ်းစားနေသည်… |
+| `play.hint` | Hint | အရိပ်အမြွက် |
+| `play.takeback` | Take back | နောက်ပြန်ရန် |
+| `play.newGame` | New game | ပွဲသစ် |
+| `play.review` | Review this game | ဤပွဲကို ပြန်လည်သုံးသပ်ရန် |
+| `play.won` | You won! Well played. | သင် နိုင်ပါပြီ။ ကောင်းကောင်း ကစားခဲ့သည်။ |
+| `play.you` | You | သင် |
+| `play.computer` | Computer (level {level}) | ကွန်ပျူတာ (အဆင့် {level}) |
+| `play.warning.takeBack` | Take it back | နောက်ပြန်ယူရန် |
 
-### Missing Burmese (47)
+### Missing Burmese (70)
 
 | Key | English | Burmese |
 | --- | --- | --- |
-| `home.analyse.description` | Paste a PGN and see why each move was good or bad. |  |
+| `home.analyse.description` | Paste a Chess.com or Lichess link and see why each move was good or bad. |  |
 | `home.play.title` | Play the AI |  |
 | `home.play.description` | Play at your level, with hints and takebacks. |  |
 | `home.lessons.description` | Learn tactics and strategy by playing short games. |  |
@@ -203,6 +218,29 @@ _None._
 | `explain.detail.losesCastling` | Moving this piece gives up the right to castle, so your king may stay stuck in the center. |  |
 | `explain.detail.earlyQueen` | Bringing the queen out early lets your opponent attack it while developing their pieces. |  |
 | `explain.detail.alsoAttacked` | After that, your {piece} on {square} is under attack too. |  |
+| `play.levelHelp` | Level 1 is for complete beginners. Level 8 is very strong. |  |
+| `play.warnBlunders` | Warn me before a blunder |  |
+| `play.warnBlundersHelp` | Before your move is played, the coach checks it and lets you take it back. |  |
+| `play.checking` | Checking your move… |  |
+| `play.showMove` | Show the move |  |
+| `play.resign` | Resign |  |
+| `play.lost` | You lost this one. Review it to see what happened. |  |
+| `play.drawn` | The game is a draw. |  |
+| `play.warning.title` | Careful: this looks like a blunder |  |
+| `play.warning.playAnyway` | Play it anyway |  |
+| `play.promote` | Promote to: |  |
+| `hint.mate` | There is a checkmate in one move. Can you find it? |  |
+| `hint.underAttack` | Your {piece} on {square} is under attack. Keep it safe. |  |
+| `hint.fork` | Look for a move that attacks two pieces at once. |  |
+| `hint.freePiece` | One of your opponent's pieces is undefended. Can you win it? |  |
+| `hint.pin` | Look for a pin: attack a piece that has a more valuable one behind it. |  |
+| `hint.threat` | Look for a move that threatens checkmate. |  |
+| `hint.castle` | Think about getting your king to safety. |  |
+| `hint.check` | Look for a useful check. |  |
+| `hint.develop` | Bring another piece into the game. |  |
+| `hint.center` | Fight for the center squares. |  |
+| `hint.capture` | Look at the captures available. |  |
+| `hint.general` | Look at checks, captures and threats first, then improve your worst piece. |  |
 
 ## Concept summaries (src/data/concepts)
 

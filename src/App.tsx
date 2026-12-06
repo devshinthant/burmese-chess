@@ -5,6 +5,7 @@ import HomePage from './pages/HomePage'
 // The graph page brings the concept data and layout code; load it only when visited.
 const GraphPage = lazy(() => import('./pages/GraphPage'))
 const AnalysePage = lazy(() => import('./pages/AnalysePage'))
+const PlayPage = lazy(() => import('./pages/PlayPage'))
 
 export default function App() {
   return (
@@ -13,7 +14,8 @@ export default function App() {
         <Route path="/" element={<HomePage />} />
         <Route path="/graph" element={<GraphPage />} />
         <Route path="/analyse" element={<AnalysePage />} />
-        <Route path="*" element={<HomePage />} />
+        <Route path="/play" element={<PlayPage />} />
+        <Route path="*"element={<HomePage />} />
       </Routes>
     </Suspense>
   )
