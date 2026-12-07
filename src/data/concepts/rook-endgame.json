@@ -1,0 +1,15 @@
+{
+  "id": "rook-endgame",
+  "level": "intermediate",
+  "category": "phases",
+  "summary": {
+    "en": "The most common endgame: rooks and pawns only. Keep your rook active, ideally behind passed pawns.",
+    "my": "အဖြစ်အများဆုံး Endgame ဖြစ်သည်- Rook နှင့် Pawn များသာ ကျန်သည်။ သင့် Rook ကို တက်ကြွစွာ ထားပါ၊ အကောင်းဆုံးမှာ Passed pawn များ၏ နောက်တွင် ဖြစ်သည်။",
+    "needsReview": true
+  },
+  "prerequisites": [
+    "endgame"
+  ],
+  "relatedLessons": [],
+  "examples": []
+}

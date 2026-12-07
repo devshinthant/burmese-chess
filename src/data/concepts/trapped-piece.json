@@ -1,0 +1,15 @@
+{
+  "id": "trapped-piece",
+  "level": "beginner",
+  "category": "tactics",
+  "summary": {
+    "en": "A piece that is attacked and has no safe square to go to. Bishops and knights near the edge are easy to trap.",
+    "my": "တိုက်ခိုက်ခံနေရပြီး ဘေးကင်းသော Square သို့ မသွားနိုင်တော့သော အရုပ် ဖြစ်သည်။ အစွန်းနားရှိ Bishop နှင့် Knight များကို ပိတ်မိအောင် လုပ်ရ လွယ်သည်။",
+    "needsReview": true
+  },
+  "prerequisites": [
+    "threat"
+  ],
+  "relatedLessons": [],
+  "examples": []
+}

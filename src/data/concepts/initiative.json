@@ -1,0 +1,15 @@
+{
+  "id": "initiative",
+  "level": "intermediate",
+  "category": "strategy",
+  "summary": {
+    "en": "Making threats the opponent must keep answering, so you decide what happens next.",
+    "my": "ပြိုင်ဘက်က ဆက်တိုက် ဖြေရှင်းနေရသော ခြိမ်းခြောက်မှုများ ပြုလုပ်ခြင်း ဖြစ်ပြီး နောက်ဘာဖြစ်မည်ကို သင်က ဆုံးဖြတ်သည်။",
+    "needsReview": true
+  },
+  "prerequisites": [
+    "tempo"
+  ],
+  "relatedLessons": [],
+  "examples": []
+}

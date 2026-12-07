@@ -1,0 +1,15 @@
+{
+  "id": "queens-gambit",
+  "level": "beginner",
+  "category": "phases",
+  "summary": {
+    "en": "1.d4 d5 2.c4. White offers the c-pawn to pull Black's d-pawn away from the centre.",
+    "my": "1.d4 d5 2.c4။ အဖြူက အမည်း၏ d Pawn ကို အလယ်မှ ဆွဲထုတ်ရန် c Pawn ကို ပေးသည်။",
+    "needsReview": true
+  },
+  "prerequisites": [
+    "gambit"
+  ],
+  "relatedLessons": [],
+  "examples": []
+}

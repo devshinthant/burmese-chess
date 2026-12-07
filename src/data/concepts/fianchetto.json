@@ -1,0 +1,15 @@
+{
+  "id": "fianchetto",
+  "level": "beginner",
+  "category": "strategy",
+  "summary": {
+    "en": "Developing a bishop to b2 or g2 (b7 or g7 for Black) after moving the pawn in front of it, so it controls the long diagonal.",
+    "my": "ရှေ့ရှိ Pawn ကို ရွှေ့ပြီးနောက် Bishop ကို b2 သို့မဟုတ် g2 (အမည်းအတွက် b7 သို့မဟုတ် g7) သို့ ထုတ်ခြင်း ဖြစ်ပြီး ၎င်းက ရှည်လျားသော Diagonal ကို ထိန်းချုပ်သည်။",
+    "needsReview": true
+  },
+  "prerequisites": [
+    "development"
+  ],
+  "relatedLessons": [],
+  "examples": []
+}

@@ -1,0 +1,15 @@
+{
+  "id": "opposition",
+  "level": "intermediate",
+  "category": "phases",
+  "summary": {
+    "en": "Two kings facing each other with one square between them. The side not to move holds the opposition and can make the other king give way.",
+    "my": "King နှစ်ခု ကြားတွင် Square တစ်ကွက်ခြား၍ မျက်နှာချင်းဆိုင် ရပ်ခြင်း ဖြစ်သည်။ ရွှေ့ရန် မလိုသောဘက်က Opposition ကို ရယူထားပြီး အခြား King ကို လမ်းဖယ်ပေးစေနိုင်သည်။",
+    "needsReview": true
+  },
+  "prerequisites": [
+    "king-activity"
+  ],
+  "relatedLessons": [],
+  "examples": []
+}

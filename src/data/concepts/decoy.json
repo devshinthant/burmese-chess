@@ -1,0 +1,15 @@
+{
+  "id": "decoy",
+  "level": "intermediate",
+  "category": "tactics",
+  "summary": {
+    "en": "Luring an enemy piece, often the king or queen, onto a bad square, usually with a sacrifice, where it can be forked, pinned or mated.",
+    "my": "ပြိုင်ဘက် အရုပ် (များသောအားဖြင့် King သို့မဟုတ် Queen) ကို ဆိုးသော Square ပေါ်သို့ ဆွဲခေါ်ခြင်း ဖြစ်ပြီး များသောအားဖြင့် အရုပ် စွန့်၍ လုပ်သည်။ ထိုနေရာတွင် Fork, Pin သို့မဟုတ် Checkmate ခံရနိုင်သည်။",
+    "needsReview": true
+  },
+  "prerequisites": [
+    "tactic"
+  ],
+  "relatedLessons": [],
+  "examples": []
+}

@@ -1,0 +1,15 @@
+{
+  "id": "tempo",
+  "level": "beginner",
+  "category": "strategy",
+  "summary": {
+    "en": "A single move as a unit of time. Gaining a tempo, for example by developing with a threat, makes the opponent lose time answering it.",
+    "my": "အချိန်၏ ယူနစ်အဖြစ် Move တစ်ကွက် ဖြစ်သည်။ ခြိမ်းခြောက်မှုဖြင့် အရုပ်ထုတ်ခြင်းကဲ့သို့ Tempo ရယူလျှင် ပြိုင်ဘက်က ၎င်းကို ဖြေရှင်းရင်း အချိန် ဆုံးရှုံးသည်။",
+    "needsReview": true
+  },
+  "prerequisites": [
+    "development"
+  ],
+  "relatedLessons": [],
+  "examples": []
+}

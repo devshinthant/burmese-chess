@@ -1,0 +1,15 @@
+{
+  "id": "zwischenzug",
+  "level": "intermediate",
+  "category": "tactics",
+  "summary": {
+    "en": "An in-between move: instead of the expected reply, such as recapturing, first play a stronger threat or check, then come back to it.",
+    "my": "ကြားဖြတ် Move ဖြစ်သည်- ပြန်စားခြင်းကဲ့သို့ မျှော်လင့်ထားသော Move အစား ပိုအားကောင်းသော ခြိမ်းခြောက်မှု သို့မဟုတ် Check ကို အရင် ကစားပြီးမှ ပြန်လာခြင်း ဖြစ်သည်။",
+    "needsReview": true
+  },
+  "prerequisites": [
+    "threat"
+  ],
+  "relatedLessons": [],
+  "examples": []
+}

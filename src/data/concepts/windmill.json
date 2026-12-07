@@ -1,0 +1,15 @@
+{
+  "id": "windmill",
+  "level": "intermediate",
+  "category": "tactics",
+  "summary": {
+    "en": "A repeating discovered check: one piece keeps checking and stepping back, and each time the other piece grabs material.",
+    "my": "ထပ်ခါထပ်ခါ Discovered check ပေးခြင်း ဖြစ်သည်- အရုပ်တစ်ခုက Check ပေးလိုက် ပြန်ဆုတ်လိုက် လုပ်နေပြီး တစ်ကြိမ်တိုင်း အခြား အရုပ်က အရုပ်များ စားယူသည်။",
+    "needsReview": true
+  },
+  "prerequisites": [
+    "discovered-attack"
+  ],
+  "relatedLessons": [],
+  "examples": []
+}

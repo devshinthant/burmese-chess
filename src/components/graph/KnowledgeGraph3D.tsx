@@ -69,7 +69,7 @@ export function KnowledgeGraph3D({ concepts, labelOf, selectedId, onSelect, mark
 
   // Room for the nearest node at its largest perspective scale.
   const fitZoom = useCallback(
-    () => (size.w && size.h ? (Math.min(size.w, size.h) / 2 / (extent * (focal / (focal - extent)))) * 1.3 : 1),
+    () => (size.w && size.h ? (Math.min(size.w, size.h) / 2 / (extent * (focal / (focal - extent)))) * 1.15 : 1),
     [size, extent, focal],
   )
 
@@ -222,7 +222,7 @@ export function KnowledgeGraph3D({ concepts, labelOf, selectedId, onSelect, mark
   const cx = size.w / 2
   const cy = size.h / 2
   const zoomFactor = Math.min(1.8, Math.max(0.7, cam.zoom / fitZoom()))
-  const radius = (i: number) => (8 + 3 * Math.sqrt(neighbours[i]!.size)) * projected[i]!.scale * zoomFactor
+  const radius = (i: number) => (5 + 2.2 * Math.sqrt(neighbours[i]!.size)) * projected[i]!.scale * zoomFactor
 
   const selected = selectedId === null ? null : (index.get(selectedId) ?? null)
   const focus = hovered ?? selected
@@ -266,8 +266,8 @@ export function KnowledgeGraph3D({ concepts, labelOf, selectedId, onSelect, mark
                 x2={t.x}
                 y2={t.y}
                 stroke={on ? 'var(--color-primary)' : 'var(--color-graph-line)'}
-                strokeWidth={on ? 3 : 2 * ((s.scale + t.scale) / 2)}
-                opacity={lit === null ? 0.85 - depth * 0.45 : on ? 1 : 0.08}
+                strokeWidth={on ? 2 : 1.2 * ((s.scale + t.scale) / 2)}
+                opacity={lit === null ? 0.55 - depth * 0.4 : on ? 0.95 : 0.06}
               />
             )
           })}
@@ -279,8 +279,8 @@ export function KnowledgeGraph3D({ concepts, labelOf, selectedId, onSelect, mark
             const dim = lit !== null && !lit.has(i)
             const isSelected = i === selected
             const mark = marks?.get(c.id)
-            const showLabel = lit !== null ? lit.has(i) : depth < 0.6 && zoomFactor > 0.8
-            const fontSize = Math.min(17, Math.max(12, 14 * p.scale))
+            const showLabel = lit !== null ? lit.has(i) : depth < 0.3 && zoomFactor > 0.8
+            const fontSize = Math.min(15, Math.max(10, 12 * p.scale))
             return (
               <g
                 key={c.id}

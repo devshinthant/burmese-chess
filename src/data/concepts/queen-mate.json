@@ -1,0 +1,15 @@
+{
+  "id": "queen-mate",
+  "level": "beginner",
+  "category": "phases",
+  "summary": {
+    "en": "Checkmating a lone king with king and queen: push it to the edge with the queen, bring your king close, then mate. Watch out for stalemate.",
+    "my": "King နှင့် Queen ဖြင့် တစ်ကောင်တည်း ကျန်သော King ကို Checkmate ပေးခြင်း ဖြစ်သည်- Queen ဖြင့် အစွန်းသို့ တွန်းပို့ပါ၊ သင့် King ကို နီးကပ်စွာ ခေါ်လာပြီးမှ Checkmate ပေးပါ။ Stalemate ကို သတိထားပါ။",
+    "needsReview": true
+  },
+  "prerequisites": [
+    "checkmate"
+  ],
+  "relatedLessons": [],
+  "examples": []
+}

@@ -1,0 +1,15 @@
+{
+  "id": "gambit",
+  "level": "beginner",
+  "category": "phases",
+  "summary": {
+    "en": "Offering a pawn, or sometimes a piece, early in the opening to gain time or open lines for an attack.",
+    "my": "အချိန်ရရန် သို့မဟုတ် တိုက်ခိုက်ရန် လမ်းကြောင်းများ ဖွင့်ရန် Opening အစောပိုင်းတွင် Pawn (တစ်ခါတစ်ရံ အရုပ်) ကို စွန့်ပေးခြင်း ဖြစ်သည်။",
+    "needsReview": true
+  },
+  "prerequisites": [
+    "opening"
+  ],
+  "relatedLessons": [],
+  "examples": []
+}

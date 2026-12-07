@@ -1,0 +1,15 @@
+{
+  "id": "italian-game",
+  "level": "beginner",
+  "category": "phases",
+  "summary": {
+    "en": "1.e4 e5 2.Nf3 Nc6 3.Bc4. White develops quickly and aims the bishop at f7, Black's weakest point.",
+    "my": "1.e4 e5 2.Nf3 Nc6 3.Bc4။ အဖြူက လျင်မြန်စွာ အရုပ်ထုတ်ပြီး Bishop ကို အမည်း၏ အားအနည်းဆုံး နေရာ f7 သို့ ချိန်ထားသည်။",
+    "needsReview": true
+  },
+  "prerequisites": [
+    "opening"
+  ],
+  "relatedLessons": [],
+  "examples": []
+}

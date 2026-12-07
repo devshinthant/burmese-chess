@@ -146,7 +146,7 @@ function Setup({ onStart }: { onStart: (color: Color, level: Level, warn: boolea
             </span>
           </span>
           <span className={`relative h-6 w-11 shrink-0 rounded-full transition-colors ${warn ? 'bg-primary' : 'bg-muted-foreground/40'}`} aria-hidden="true">
-            <span className={`absolute top-0.5 left-0.5 size-5 rounded-full bg-white shadow-sm transition-transform ${warn ? 'translate-x-5' : ''}`} />
+            <span className={`absolute top-0.5 size-5 rounded-full bg-white shadow-sm transition-[left] ${warn ? 'left-5.5' : 'left-0.5'}`} />
           </span>
         </button>
 

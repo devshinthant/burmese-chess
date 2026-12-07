@@ -1,0 +1,15 @@
+{
+  "id": "king-activity",
+  "level": "intermediate",
+  "category": "phases",
+  "summary": {
+    "en": "In the endgame the king becomes a strong piece. Bring it to the centre and toward the pawns.",
+    "my": "Endgame တွင် King သည် အားကောင်းသော အရုပ် ဖြစ်လာသည်။ ၎င်းကို အလယ်နှင့် Pawn များဆီသို့ ခေါ်လာပါ။",
+    "needsReview": true
+  },
+  "prerequisites": [
+    "endgame"
+  ],
+  "relatedLessons": [],
+  "examples": []
+}

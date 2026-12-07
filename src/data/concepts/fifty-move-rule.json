@@ -1,0 +1,15 @@
+{
+  "id": "fifty-move-rule",
+  "level": "intermediate",
+  "category": "rules",
+  "summary": {
+    "en": "If fifty moves by each side pass with no capture and no pawn move, a draw can be claimed. Make progress before the count runs out.",
+    "my": "ဘက်တစ်ဖက်စီ Move ငါးဆယ်စီအတွင်း စားခြင်းနှင့် Pawn ရွှေ့ခြင်း မရှိလျှင် သရေ တောင်းဆိုနိုင်သည်။ အရေအတွက် မပြည့်မီ တိုးတက်မှု ရှိအောင် ကစားပါ။",
+    "needsReview": true
+  },
+  "prerequisites": [
+    "stalemate"
+  ],
+  "relatedLessons": [],
+  "examples": []
+}

@@ -1,0 +1,15 @@
+{
+  "id": "sicilian-defense",
+  "level": "intermediate",
+  "category": "phases",
+  "summary": {
+    "en": "1.e4 c5. Black fights for the centre from the side, leading to sharp, unbalanced games.",
+    "my": "1.e4 c5။ အမည်းက အလယ်အတွက် ဘေးမှ ယှဉ်ပြိုင်ပြီး ပြင်းထန်ကာ မညီမျှသော ပွဲများ ဖြစ်စေသည်။",
+    "needsReview": true
+  },
+  "prerequisites": [
+    "opening"
+  ],
+  "relatedLessons": [],
+  "examples": []
+}

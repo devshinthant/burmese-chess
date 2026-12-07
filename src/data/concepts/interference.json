@@ -1,0 +1,15 @@
+{
+  "id": "interference",
+  "level": "intermediate",
+  "category": "tactics",
+  "summary": {
+    "en": "Placing a piece on the line between an enemy piece and what it defends, cutting the connection.",
+    "my": "ပြိုင်ဘက် အရုပ်နှင့် ၎င်း ကာကွယ်နေသည့်အရာ ကြားရှိ တန်းပေါ်တွင် အရုပ်တစ်ခု ထားပြီး ဆက်သွယ်မှုကို ဖြတ်တောက်ခြင်း ဖြစ်သည်။",
+    "needsReview": true
+  },
+  "prerequisites": [
+    "deflection"
+  ],
+  "relatedLessons": [],
+  "examples": []
+}

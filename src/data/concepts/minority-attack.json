@@ -1,0 +1,15 @@
+{
+  "id": "minority-attack",
+  "level": "intermediate",
+  "category": "strategy",
+  "summary": {
+    "en": "Advancing fewer pawns against the opponent's pawn majority to break it up and leave weak pawns behind.",
+    "my": "ပြိုင်ဘက်၏ Pawn majority ကို ဖြိုခွဲပြီး အားနည်းသော Pawn များ ကျန်ခဲ့စေရန် ပိုနည်းသော Pawn များဖြင့် ရှေ့တိုး တိုက်ခြင်း ဖြစ်သည်။",
+    "needsReview": true
+  },
+  "prerequisites": [
+    "pawn-majority"
+  ],
+  "relatedLessons": [],
+  "examples": []
+}

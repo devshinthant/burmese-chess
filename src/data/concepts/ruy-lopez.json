@@ -1,0 +1,15 @@
+{
+  "id": "ruy-lopez",
+  "level": "intermediate",
+  "category": "phases",
+  "summary": {
+    "en": "1.e4 e5 2.Nf3 Nc6 3.Bb5. White pressures the knight that defends e5. One of the oldest and most played openings.",
+    "my": "1.e4 e5 2.Nf3 Nc6 3.Bb5။ အဖြူက e5 ကို ကာကွယ်နေသော Knight ကို ဖိအားပေးသည်။ အဟောင်းဆုံးနှင့် အကစားအများဆုံး Opening များထဲမှ တစ်ခု ဖြစ်သည်။",
+    "needsReview": true
+  },
+  "prerequisites": [
+    "opening"
+  ],
+  "relatedLessons": [],
+  "examples": []
+}

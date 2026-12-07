@@ -1,0 +1,15 @@
+{
+  "id": "ladder-mate",
+  "level": "beginner",
+  "category": "phases",
+  "summary": {
+    "en": "Two rooks, or a rook and queen, take turns checking the king rank by rank until it is mated on the edge.",
+    "my": "Rook နှစ်ခု (သို့မဟုတ် Rook နှင့် Queen) က Rank တစ်ခုပြီး တစ်ခု အလှည့်ကျ Check ပေး၍ King ကို အစွန်းတွင် Checkmate ပေးခြင်း ဖြစ်သည်။",
+    "needsReview": true
+  },
+  "prerequisites": [
+    "checkmate"
+  ],
+  "relatedLessons": [],
+  "examples": []
+}

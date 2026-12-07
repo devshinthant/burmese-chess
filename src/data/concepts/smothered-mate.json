@@ -1,0 +1,15 @@
+{
+  "id": "smothered-mate",
+  "level": "intermediate",
+  "category": "tactics",
+  "summary": {
+    "en": "A knight checkmates a king that is completely surrounded by its own pieces, so it has no square to escape to.",
+    "my": "ကိုယ်ပိုင် အရုပ်များက လုံးဝ ဝိုင်းထားသဖြင့် ပြေးစရာ Square မရှိသော King ကို Knight က Checkmate ပေးခြင်း ဖြစ်သည်။",
+    "needsReview": true
+  },
+  "prerequisites": [
+    "checkmate"
+  ],
+  "relatedLessons": [],
+  "examples": []
+}

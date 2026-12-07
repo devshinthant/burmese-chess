@@ -1,0 +1,15 @@
+{
+  "id": "x-ray",
+  "level": "intermediate",
+  "category": "tactics",
+  "summary": {
+    "en": "A rook, bishop or queen acts through an enemy piece on the same line: once that piece moves or is taken, the attack or defence behind it comes alive.",
+    "my": "Rook, Bishop သို့မဟုတ် Queen သည် တန်းတစ်ခုတည်းပေါ်ရှိ ပြိုင်ဘက် အရုပ်ကို ဖောက်၍ အကျိုးသက်ရောက်ခြင်း ဖြစ်သည်- ထိုအရုပ် ရွှေ့သွား သို့မဟုတ် စားခံရသည်နှင့် နောက်ရှိ တိုက်ခိုက်မှု သို့မဟုတ် ကာကွယ်မှု အသက်ဝင်လာသည်။",
+    "needsReview": true
+  },
+  "prerequisites": [
+    "skewer"
+  ],
+  "relatedLessons": [],
+  "examples": []
+}

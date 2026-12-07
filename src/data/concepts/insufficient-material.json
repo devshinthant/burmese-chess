@@ -1,0 +1,15 @@
+{
+  "id": "insufficient-material",
+  "level": "intermediate",
+  "category": "rules",
+  "summary": {
+    "en": "When neither side has enough pieces left to checkmate, such as king against king, or king and bishop against king, the game is a draw.",
+    "my": "King နှင့် King သာ ကျန်ခြင်း၊ သို့မဟုတ် King နှင့် Bishop နှင့် King ကဲ့သို့ ဘက်နှစ်ဖက်လုံး Checkmate ပေးရန် အရုပ် မလုံလောက်တော့လျှင် ပွဲ သရေ ကျသည်။",
+    "needsReview": true
+  },
+  "prerequisites": [
+    "stalemate"
+  ],
+  "relatedLessons": [],
+  "examples": []
+}

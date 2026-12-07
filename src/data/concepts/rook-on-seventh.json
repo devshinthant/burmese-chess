@@ -1,0 +1,15 @@
+{
+  "id": "rook-on-seventh",
+  "level": "intermediate",
+  "category": "strategy",
+  "summary": {
+    "en": "A rook that reaches the opponent's second rank, the seventh from your side, attacks pawns from behind and hems in the king.",
+    "my": "ပြိုင်ဘက်၏ ဒုတိယ Rank (သင့်ဘက်မှ Rank 7) သို့ ရောက်သော Rook သည် Pawn များကို နောက်မှ တိုက်ပြီး King ကို ပိတ်မိစေသည်။",
+    "needsReview": true
+  },
+  "prerequisites": [
+    "open-file"
+  ],
+  "relatedLessons": [],
+  "examples": []
+}

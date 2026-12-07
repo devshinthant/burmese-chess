@@ -1,0 +1,15 @@
+{
+  "id": "pawn-majority",
+  "level": "intermediate",
+  "category": "strategy",
+  "summary": {
+    "en": "More pawns than the opponent on one side of the board. Pushing them together can create a passed pawn.",
+    "my": "ဘုတ်၏ တစ်ဘက်တွင် ပြိုင်ဘက်ထက် Pawn ပိုများခြင်း ဖြစ်သည်။ ၎င်းတို့ကို အတူတကွ တိုးခြင်းဖြင့် Passed pawn ဖန်တီးနိုင်သည်။",
+    "needsReview": true
+  },
+  "prerequisites": [
+    "passed-pawn"
+  ],
+  "relatedLessons": [],
+  "examples": []
+}

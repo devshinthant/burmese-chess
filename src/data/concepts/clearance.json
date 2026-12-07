@@ -1,0 +1,15 @@
+{
+  "id": "clearance",
+  "level": "intermediate",
+  "category": "tactics",
+  "summary": {
+    "en": "Moving a piece out of the way, often with a threat, to open a line or square for another piece.",
+    "my": "အခြား အရုပ်အတွက် တန်း သို့မဟုတ် Square ကို ဖွင့်ပေးရန် အရုပ်တစ်ခုကို လမ်းဖယ်ပေးခြင်း ဖြစ်ပြီး များသောအားဖြင့် ခြိမ်းခြောက်မှုဖြင့် လုပ်သည်။",
+    "needsReview": true
+  },
+  "prerequisites": [
+    "discovered-attack"
+  ],
+  "relatedLessons": [],
+  "examples": []
+}

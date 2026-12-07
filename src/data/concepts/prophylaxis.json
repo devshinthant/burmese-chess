@@ -1,0 +1,15 @@
+{
+  "id": "prophylaxis",
+  "level": "intermediate",
+  "category": "strategy",
+  "summary": {
+    "en": "A quiet move that stops the opponent's plan before it starts. Ask what your opponent wants to do, then prevent it.",
+    "my": "ပြိုင်ဘက်၏ အစီအစဉ်ကို မစမီ တားဆီးသော တိတ်ဆိတ်သည့် Move ဖြစ်သည်။ ပြိုင်ဘက် ဘာလုပ်ချင်သလဲ မေးပြီး ၎င်းကို တားပါ။",
+    "needsReview": true
+  },
+  "prerequisites": [
+    "threat"
+  ],
+  "relatedLessons": [],
+  "examples": []
+}

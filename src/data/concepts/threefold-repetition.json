@@ -1,0 +1,15 @@
+{
+  "id": "threefold-repetition",
+  "level": "intermediate",
+  "category": "rules",
+  "summary": {
+    "en": "If the same position appears three times with the same player to move, either player can claim a draw.",
+    "my": "တူညီသော အနေအထားသည် ရွှေ့ရမည့်သူ တူညီစွာဖြင့် သုံးကြိမ် ပေါ်လာလျှင် ကစားသမား တစ်ဦးဦးက သရေ တောင်းဆိုနိုင်သည်။",
+    "needsReview": true
+  },
+  "prerequisites": [
+    "stalemate"
+  ],
+  "relatedLessons": [],
+  "examples": []
+}

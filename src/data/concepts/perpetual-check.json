@@ -1,0 +1,15 @@
+{
+  "id": "perpetual-check",
+  "level": "intermediate",
+  "category": "tactics",
+  "summary": {
+    "en": "Giving check after check so the opponent can never escape. The position repeats and the game is drawn: a useful rescue when you are losing.",
+    "my": "ပြိုင်ဘက် လုံးဝ မလွတ်နိုင်အောင် Check တစ်ခုပြီး တစ်ခု ဆက်တိုက် ပေးခြင်း ဖြစ်သည်။ အနေအထား ထပ်ခါထပ်ခါ ဖြစ်လာပြီး ပွဲ သရေ ကျသည်- ရှုံးနေချိန်တွင် အသုံးဝင်သော ကယ်တင်နည်း ဖြစ်သည်။",
+    "needsReview": true
+  },
+  "prerequisites": [
+    "threefold-repetition"
+  ],
+  "relatedLessons": [],
+  "examples": []
+}

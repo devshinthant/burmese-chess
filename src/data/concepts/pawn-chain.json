@@ -1,0 +1,15 @@
+{
+  "id": "pawn-chain",
+  "level": "intermediate",
+  "category": "strategy",
+  "summary": {
+    "en": "Pawns linked diagonally, each protecting the one in front. Attack a chain at its base, the pawn at the back.",
+    "my": "ထောင့်ဖြတ် ဆက်နေသော Pawn များ ဖြစ်ပြီး တစ်ခုစီက ရှေ့ရှိ Pawn ကို ကာကွယ်သည်။ Pawn chain ကို ၎င်း၏ အခြေ (နောက်ဆုံးရှိ Pawn) တွင် တိုက်ပါ။",
+    "needsReview": true
+  },
+  "prerequisites": [
+    "pawn-structure"
+  ],
+  "relatedLessons": [],
+  "examples": []
+}

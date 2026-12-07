@@ -34,7 +34,7 @@ Source brief: `chess-project-brief.md` (Burmese Chess Coach). Build one phase at
 - Hero illustration: knight-fork board (SVG, no image download).
 
 ### Knowledge graph (Phase 5 graph view, pulled forward on request)
-- 37 concepts in `src/data/concepts/*.json` (rules, tactics, strategy, game phases; beginner and intermediate) with prerequisites and English summaries.
+- 75 concepts in `src/data/concepts/*.json` (37 at first; 38 added 2026-12-07, each with one prerequisite so the graph grows as branches: draw rules, more tactics, pawn and strategy ideas, endgame technique, basic mates, named openings) (rules, tactics, strategy, game phases; beginner and intermediate) with prerequisites and English summaries.
 - Concept ids are glossary term ids, so names come from `glossary.json` (single source of truth). 5 terms added.
 - `/graph`: Obsidian-style force-directed view (own ~100-line layout in `src/lib/graph/forceLayout.ts`, tested; no graph library). Drag nodes, pan, wheel and pinch zoom, zoom/fit buttons, hover highlights neighbours, tap selects, search by Burmese or English name, selection in the URL (`?c=fork`).
 - Concept card: group, level, summary, "learn first" and "leads to" links.

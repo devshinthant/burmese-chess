@@ -1,0 +1,15 @@
+{
+  "id": "deflection",
+  "level": "intermediate",
+  "category": "tactics",
+  "summary": {
+    "en": "Forcing a defending piece away from its job, often with a capture or check, so that what it was guarding falls.",
+    "my": "ကာကွယ်နေသော အရုပ်ကို ၎င်း၏ တာဝန်မှ ဖယ်ထွက်သွားအောင် အတင်းလုပ်ခြင်း ဖြစ်ပြီး များသောအားဖြင့် စားခြင်း သို့မဟုတ် Check ဖြင့် လုပ်သည်။ ထို့နောက် ၎င်း စောင့်ထားသည့်အရာ ကျသွားသည်။",
+    "needsReview": true
+  },
+  "prerequisites": [
+    "tactic"
+  ],
+  "relatedLessons": [],
+  "examples": []
+}

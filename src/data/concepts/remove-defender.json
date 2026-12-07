@@ -1,0 +1,15 @@
+{
+  "id": "remove-defender",
+  "level": "beginner",
+  "category": "tactics",
+  "summary": {
+    "en": "Capturing or chasing away the piece that protects something, then winning what it protected.",
+    "my": "တစ်ခုခုကို ကာကွယ်ပေးနေသော အရုပ်ကို စားခြင်း သို့မဟုတ် မောင်းထုတ်ခြင်း ဖြစ်ပြီး ထို့နောက် ၎င်း ကာကွယ်ခဲ့သည့်အရာကို ရယူသည်။",
+    "needsReview": true
+  },
+  "prerequisites": [
+    "defending"
+  ],
+  "relatedLessons": [],
+  "examples": []
+}

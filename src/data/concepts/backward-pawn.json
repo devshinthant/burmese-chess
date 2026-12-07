@@ -1,0 +1,15 @@
+{
+  "id": "backward-pawn",
+  "level": "intermediate",
+  "category": "strategy",
+  "summary": {
+    "en": "A pawn that has fallen behind its neighbours and cannot safely advance. It is hard to defend, and the square in front of it is weak.",
+    "my": "ဘေးချင်းကပ် Pawn များ၏ နောက်တွင် ကျန်ခဲ့ပြီး ဘေးကင်းစွာ ရှေ့မတိုးနိုင်သော Pawn ဖြစ်သည်။ ကာကွယ်ရ ခက်ပြီး ၎င်းရှေ့ရှိ Square အားနည်းသည်။",
+    "needsReview": true
+  },
+  "prerequisites": [
+    "pawn-structure"
+  ],
+  "relatedLessons": [],
+  "examples": []
+}

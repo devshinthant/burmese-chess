@@ -1,0 +1,15 @@
+{
+  "id": "overloading",
+  "level": "intermediate",
+  "category": "tactics",
+  "summary": {
+    "en": "One piece has to defend two things at once. Attack one of them, and when the defender deals with it, the other is left unguarded.",
+    "my": "အရုပ်တစ်ခုက အရာ နှစ်ခုကို တစ်ပြိုင်နက် ကာကွယ်နေရခြင်း ဖြစ်သည်။ တစ်ခုကို တိုက်လိုက်ပါ၊ ကာကွယ်သူက ၎င်းကို ဖြေရှင်းသည့်အခါ ကျန်တစ်ခု အကာအကွယ်မဲ့ ဖြစ်သွားသည်။",
+    "needsReview": true
+  },
+  "prerequisites": [
+    "defending"
+  ],
+  "relatedLessons": [],
+  "examples": []
+}

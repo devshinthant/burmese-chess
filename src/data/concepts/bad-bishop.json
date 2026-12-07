@@ -1,0 +1,15 @@
+{
+  "id": "bad-bishop",
+  "level": "intermediate",
+  "category": "strategy",
+  "summary": {
+    "en": "A bishop blocked by its own pawns standing on squares of its colour. It has little room to move.",
+    "my": "၎င်း၏ အရောင်တူ Square များပေါ်ရှိ ကိုယ်ပိုင် Pawn များက ပိတ်ဆို့ထားသော Bishop ဖြစ်သည်။ လှုပ်ရှားရန် နေရာ နည်းသည်။",
+    "needsReview": true
+  },
+  "prerequisites": [
+    "pawn-chain"
+  ],
+  "relatedLessons": [],
+  "examples": []
+}

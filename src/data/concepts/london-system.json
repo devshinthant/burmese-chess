@@ -1,0 +1,15 @@
+{
+  "id": "london-system",
+  "level": "beginner",
+  "category": "phases",
+  "summary": {
+    "en": "A calm setup for White with d4, Bf4, e3 and Nf3 that can be played against almost anything.",
+    "my": "d4, Bf4, e3 နှင့် Nf3 တို့ဖြင့် အဖြူ၏ တည်ငြိမ်သော ပုံစံ ဖြစ်ပြီး ပြိုင်ဘက်၏ မည်သည့် Opening ကိုမဆို ဆန့်ကျင်၍ ကစားနိုင်သည်။",
+    "needsReview": true
+  },
+  "prerequisites": [
+    "opening"
+  ],
+  "relatedLessons": [],
+  "examples": []
+}

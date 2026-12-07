@@ -1,0 +1,15 @@
+{
+  "id": "notation",
+  "level": "beginner",
+  "category": "rules",
+  "summary": {
+    "en": "The way moves are written: each square has a name like e4, and each piece a letter (K, Q, R, B, N; pawns have none). Nf3 means a knight moves to f3.",
+    "my": "Move များကို ရေးသားပုံ ဖြစ်သည်- Square တိုင်းတွင် e4 ကဲ့သို့ အမည်ရှိပြီး အရုပ်တိုင်းတွင် စာလုံး (K, Q, R, B, N) ရှိသည်၊ Pawn တွင် မရှိပါ။ Nf3 ဆိုသည်မှာ Knight က f3 သို့ ရွှေ့ခြင်း ဖြစ်သည်။",
+    "needsReview": true
+  },
+  "prerequisites": [
+    "piece-movement"
+  ],
+  "relatedLessons": [],
+  "examples": []
+}

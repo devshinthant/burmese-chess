@@ -269,5 +269,159 @@
     "en": "Draw",
     "my": "သရေ",
     "needsReview": true
+  },
+  "threefold-repetition": {
+    "en": "Threefold repetition",
+    "my": "Threefold repetition"
+  },
+  "fifty-move-rule": {
+    "en": "Fifty-move rule",
+    "my": "Fifty-move rule"
+  },
+  "insufficient-material": {
+    "en": "Insufficient material",
+    "my": "အရုပ်အင်အား မလုံလောက်ခြင်း",
+    "needsReview": true
+  },
+  "perpetual-check": {
+    "en": "Perpetual check",
+    "my": "Perpetual check"
+  },
+  "notation": {
+    "en": "Chess notation",
+    "my": "Chess notation"
+  },
+  "deflection": {
+    "en": "Deflection",
+    "my": "Deflection"
+  },
+  "decoy": {
+    "en": "Decoy",
+    "my": "Decoy"
+  },
+  "overloading": {
+    "en": "Overloading",
+    "my": "Overloading"
+  },
+  "remove-defender": {
+    "en": "Removing the defender",
+    "my": "Removing the defender"
+  },
+  "x-ray": {
+    "en": "X-ray",
+    "my": "X-ray"
+  },
+  "zwischenzug": {
+    "en": "Zwischenzug",
+    "my": "Zwischenzug"
+  },
+  "smothered-mate": {
+    "en": "Smothered mate",
+    "my": "Smothered mate"
+  },
+  "windmill": {
+    "en": "Windmill",
+    "my": "Windmill"
+  },
+  "trapped-piece": {
+    "en": "Trapped piece",
+    "my": "ပိတ်မိနေသော အရုပ်",
+    "needsReview": true
+  },
+  "interference": {
+    "en": "Interference",
+    "my": "Interference"
+  },
+  "clearance": {
+    "en": "Clearance",
+    "my": "Clearance"
+  },
+  "weak-square": {
+    "en": "Weak square",
+    "my": "အားနည်းသော Square",
+    "needsReview": true
+  },
+  "backward-pawn": {
+    "en": "Backward pawn",
+    "my": "Backward pawn"
+  },
+  "pawn-chain": {
+    "en": "Pawn chain",
+    "my": "Pawn chain"
+  },
+  "pawn-majority": {
+    "en": "Pawn majority",
+    "my": "Pawn majority"
+  },
+  "minority-attack": {
+    "en": "Minority attack",
+    "my": "Minority attack"
+  },
+  "bad-bishop": {
+    "en": "Bad bishop",
+    "my": "Bad bishop"
+  },
+  "rook-on-seventh": {
+    "en": "Rook on the seventh",
+    "my": "Rank 7 ပေါ်ရှိ Rook",
+    "needsReview": true
+  },
+  "prophylaxis": {
+    "en": "Prophylaxis",
+    "my": "Prophylaxis"
+  },
+  "initiative": {
+    "en": "Initiative",
+    "my": "Initiative"
+  },
+  "fianchetto": {
+    "en": "Fianchetto",
+    "my": "Fianchetto"
+  },
+  "king-activity": {
+    "en": "Active king",
+    "my": "တက်ကြွသော King",
+    "needsReview": true
+  },
+  "opposition": {
+    "en": "Opposition",
+    "my": "Opposition"
+  },
+  "rook-endgame": {
+    "en": "Rook endgame",
+    "my": "Rook endgame"
+  },
+  "queen-mate": {
+    "en": "King and queen mate",
+    "my": "King နှင့် Queen ဖြင့် Checkmate",
+    "needsReview": true
+  },
+  "ladder-mate": {
+    "en": "Ladder mate",
+    "my": "Ladder mate"
+  },
+  "gambit": {
+    "en": "Gambit",
+    "my": "Gambit"
+  },
+  "italian-game": {
+    "en": "Italian Game",
+    "my": "Italian Game"
+  },
+  "ruy-lopez": {
+    "en": "Ruy Lopez",
+    "my": "Ruy Lopez"
+  },
+  "sicilian-defense": {
+    "en": "Sicilian Defense",
+    "my": "Sicilian Defense"
+  },
+  "queens-gambit": {
+    "en": "Queen's Gambit",
+    "my": "Queen's Gambit"
+  },
+  "london-system": {
+    "en": "London System",
+    "my": "London System"
   }
 }

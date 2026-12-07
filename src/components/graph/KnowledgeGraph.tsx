@@ -62,7 +62,7 @@ export function KnowledgeGraph({ concepts, labelOf, selectedId, onSelect, marks,
   const pointers = useRef(new Map<number, { x: number; y: number }>())
   const gesture = useRef<Gesture>(null)
 
-  const radius = useCallback((i: number) => 9 + 3 * Math.sqrt(neighbours[i]!.size), [neighbours])
+  const radius = useCallback((i: number) => 6.5 + 2.4 * Math.sqrt(neighbours[i]!.size), [neighbours])
 
   // Keep the simulation running until it cools; dragging reheats it.
   const run = useCallback(() => {
@@ -259,7 +259,7 @@ export function KnowledgeGraph({ concepts, labelOf, selectedId, onSelect, marks,
   const focus = hovered ?? selected
   const lit = focus === null ? null : new Set([focus, ...neighbours[focus]!])
   // Labels keep a constant on-screen size; when zoomed far out only highlighted ones show.
-  const labelSize = 14 / view.k
+  const labelSize = 12 / view.k
   const showAllLabels = view.k > 0.5
 
   return (
@@ -310,8 +310,8 @@ export function KnowledgeGraph({ concepts, labelOf, selectedId, onSelect, marks,
                 x2={t.x - ((t.x - s.x) / d) * r}
                 y2={t.y - ((t.y - s.y) / d) * r}
                 stroke={on ? 'var(--color-primary)' : 'var(--color-graph-line)'}
-                opacity={lit === null ? 0.75 : on ? 1 : 0.1}
-                strokeWidth={(on ? 3 : 2) / view.k}
+                opacity={lit === null ? 0.4 : on ? 0.95 : 0.08}
+                strokeWidth={(on ? 2 : 1.2) / view.k}
                 markerEnd={on ? 'url(#kg-arrow-on)' : 'url(#kg-arrow)'}
               />
             )

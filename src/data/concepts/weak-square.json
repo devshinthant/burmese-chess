@@ -1,0 +1,15 @@
+{
+  "id": "weak-square",
+  "level": "intermediate",
+  "category": "strategy",
+  "summary": {
+    "en": "A square that can no longer be defended by a pawn. Enemy pieces can settle there safely.",
+    "my": "Pawn ဖြင့် ကာကွယ်၍ မရတော့သော Square ဖြစ်သည်။ ပြိုင်ဘက် အရုပ်များ ထိုနေရာတွင် ဘေးကင်းစွာ နေရာယူနိုင်သည်။",
+    "needsReview": true
+  },
+  "prerequisites": [
+    "pawn-structure"
+  ],
+  "relatedLessons": [],
+  "examples": []
+}
