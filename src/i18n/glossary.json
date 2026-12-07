@@ -1,250 +1,312 @@
 {
   "king": {
     "en": "King",
-    "my": ""
+    "my": "ဘုရင်",
+    "needsReview": true
   },
   "queen": {
     "en": "Queen",
-    "my": ""
+    "my": "ဘုရင်မ",
+    "needsReview": true
   },
   "rook": {
     "en": "Rook",
-    "my": ""
+    "my": "ရဲတိုက်",
+    "needsReview": true
   },
   "bishop": {
     "en": "Bishop",
-    "my": ""
+    "my": "ဘိရှော့",
+    "needsReview": true
   },
   "knight": {
     "en": "Knight",
-    "my": ""
+    "my": "မြင်း",
+    "needsReview": true
   },
   "pawn": {
     "en": "Pawn",
-    "my": ""
+    "my": "နယ်",
+    "needsReview": true
   },
   "piece": {
     "en": "Piece",
-    "my": ""
+    "my": "အရုပ်",
+    "needsReview": true
   },
   "square": {
     "en": "Square",
-    "my": ""
+    "my": "အကွက်",
+    "needsReview": true
   },
   "file": {
     "en": "File",
-    "my": ""
+    "my": "ဒေါင်လိုက်တန်း",
+    "needsReview": true
   },
   "rank": {
     "en": "Rank",
-    "my": ""
+    "my": "အလျားလိုက်တန်း",
+    "needsReview": true
   },
   "diagonal": {
     "en": "Diagonal",
-    "my": ""
+    "my": "ထောင့်ဖြတ်တန်း",
+    "needsReview": true
   },
   "move": {
     "en": "Move",
-    "my": ""
+    "my": "ရွှေ့ကွက်",
+    "needsReview": true
   },
   "capture": {
     "en": "Capture",
-    "my": ""
+    "my": "စားခြင်း",
+    "needsReview": true
   },
   "check": {
     "en": "Check",
-    "my": ""
+    "my": "ချက်",
+    "needsReview": true
   },
   "checkmate": {
     "en": "Checkmate",
-    "my": ""
+    "my": "ချက်မိ",
+    "needsReview": true
   },
   "stalemate": {
     "en": "Stalemate",
-    "my": ""
+    "my": "ပိတ်မိ သရေ",
+    "needsReview": true
   },
   "castling": {
     "en": "Castling",
-    "my": ""
+    "my": "ရဲတိုက်ဝင်ခြင်း",
+    "needsReview": true
   },
   "en-passant": {
     "en": "En passant",
-    "my": ""
+    "my": "ဖြတ်စားခြင်း (အန်ပါဆန့်)",
+    "needsReview": true
   },
   "promotion": {
     "en": "Promotion",
-    "my": ""
+    "my": "ရာထူးတိုးခြင်း",
+    "needsReview": true
   },
   "material": {
     "en": "Material",
-    "my": ""
+    "my": "အရုပ်အင်အား",
+    "needsReview": true
   },
   "trade": {
     "en": "Trade (exchange)",
-    "my": ""
+    "my": "လဲစားခြင်း",
+    "needsReview": true
   },
   "threat": {
     "en": "Threat",
-    "my": ""
+    "my": "ခြိမ်းခြောက်မှု",
+    "needsReview": true
   },
   "tempo": {
     "en": "Tempo",
-    "my": ""
+    "my": "အလှည့် (တမ်ပို)",
+    "needsReview": true
   },
   "opening": {
     "en": "Opening",
-    "my": ""
+    "my": "ပွဲဦးပိုင်း",
+    "needsReview": true
   },
   "middlegame": {
     "en": "Middlegame",
-    "my": ""
+    "my": "ပွဲလယ်ပိုင်း",
+    "needsReview": true
   },
   "endgame": {
     "en": "Endgame",
-    "my": ""
+    "my": "ပွဲသိမ်းပိုင်း",
+    "needsReview": true
   },
   "development": {
     "en": "Development",
-    "my": ""
+    "my": "အရုပ်ထုတ်ခြင်း",
+    "needsReview": true
   },
   "center-control": {
     "en": "Center control",
-    "my": ""
+    "my": "အလယ် ထိန်းချုပ်မှု",
+    "needsReview": true
   },
   "king-safety": {
     "en": "King safety",
-    "my": ""
+    "my": "ဘုရင် လုံခြုံရေး",
+    "needsReview": true
   },
   "pawn-shield": {
     "en": "Pawn shield",
-    "my": ""
+    "my": "နယ် အကာ",
+    "needsReview": true
   },
   "hanging-piece": {
     "en": "Hanging piece",
-    "my": ""
+    "my": "အကာအကွယ်မဲ့ အရုပ်",
+    "needsReview": true
   },
   "fork": {
     "en": "Fork",
-    "my": ""
+    "my": "နှစ်ဖက်တိုက်",
+    "needsReview": true
   },
   "pin": {
     "en": "Pin",
-    "my": ""
+    "my": "ချုပ်ထားခြင်း",
+    "needsReview": true
   },
   "skewer": {
     "en": "Skewer",
-    "my": ""
+    "my": "ထိုးဖောက်တိုက်ခြင်း",
+    "needsReview": true
   },
   "discovered-attack": {
     "en": "Discovered attack",
-    "my": ""
+    "my": "ဖွင့်ထုတ် တိုက်ခိုက်ခြင်း",
+    "needsReview": true
   },
   "back-rank-mate": {
     "en": "Back-rank mate",
-    "my": ""
+    "my": "နောက်တန်း ချက်မိ",
+    "needsReview": true
   },
   "open-file": {
     "en": "Open file",
-    "my": ""
+    "my": "ပွင့်နေသော ဒေါင်လိုက်တန်း",
+    "needsReview": true
   },
   "semi-open-file": {
     "en": "Semi-open file",
-    "my": ""
+    "my": "တစ်ဝက်ပွင့် ဒေါင်လိုက်တန်း",
+    "needsReview": true
   },
   "isolated-pawn": {
     "en": "Isolated pawn",
-    "my": ""
+    "my": "အထီးကျန် နယ်",
+    "needsReview": true
   },
   "doubled-pawns": {
     "en": "Doubled pawns",
-    "my": ""
+    "my": "ထပ်နေသော နယ်များ",
+    "needsReview": true
   },
   "passed-pawn": {
     "en": "Passed pawn",
-    "my": ""
+    "my": "လွတ်မြောက် နယ်",
+    "needsReview": true
   },
   "outpost": {
     "en": "Outpost",
-    "my": ""
+    "my": "ခံတပ်ကွက်",
+    "needsReview": true
   },
   "bishop-pair": {
     "en": "Bishop pair",
-    "my": ""
+    "my": "ဘိရှော့ အတွဲ",
+    "needsReview": true
   },
   "space": {
     "en": "Space",
-    "my": ""
+    "my": "နေရာ ကျယ်ဝန်းမှု",
+    "needsReview": true
   },
   "best-move": {
     "en": "Best move",
-    "my": ""
+    "my": "အကောင်းဆုံး ရွှေ့ကွက်",
+    "needsReview": true
   },
   "good-move": {
     "en": "Good move",
-    "my": ""
+    "my": "ကောင်းသော ရွှေ့ကွက်",
+    "needsReview": true
   },
   "inaccuracy": {
     "en": "Inaccuracy",
-    "my": ""
+    "my": "မတိကျမှု",
+    "needsReview": true
   },
   "mistake": {
     "en": "Mistake",
-    "my": ""
+    "my": "အမှား",
+    "needsReview": true
   },
   "blunder": {
     "en": "Blunder",
-    "my": ""
+    "my": "အကြီးအကျယ် အမှား",
+    "needsReview": true
   },
   "evaluation": {
     "en": "Evaluation",
-    "my": ""
+    "my": "အကဲဖြတ်ချက်",
+    "needsReview": true
   },
   "hint": {
     "en": "Hint",
-    "my": ""
+    "my": "အရိပ်အမြွက်",
+    "needsReview": true
   },
   "takeback": {
     "en": "Takeback",
-    "my": ""
+    "my": "နောက်ပြန်ယူခြင်း",
+    "needsReview": true
   },
   "tactic": {
     "en": "Tactic",
-    "my": ""
+    "my": "တိုက်ကွက်",
+    "needsReview": true
   },
   "strategy": {
     "en": "Strategy",
-    "my": ""
+    "my": "မဟာဗျူဟာ",
+    "needsReview": true
   },
   "piece-movement": {
     "en": "Piece movement",
-    "my": ""
+    "my": "အရုပ်များ သွားပုံ",
+    "needsReview": true
   },
   "defending": {
     "en": "Defending a piece",
-    "my": ""
+    "my": "အရုပ်ကို ကာကွယ်ခြင်း",
+    "needsReview": true
   },
   "double-check": {
     "en": "Double check",
-    "my": ""
+    "my": "နှစ်ထပ် ချက်",
+    "needsReview": true
   },
   "piece-activity": {
     "en": "Piece activity",
-    "my": ""
+    "my": "အရုပ် လှုပ်ရှားနိုင်မှု",
+    "needsReview": true
   },
   "pawn-structure": {
     "en": "Pawn structure",
-    "my": ""
+    "my": "နယ် ဖွဲ့စည်းပုံ",
+    "needsReview": true
   },
   "white": {
     "en": "White",
-    "my": ""
+    "my": "အဖြူ",
+    "needsReview": true
   },
   "black": {
     "en": "Black",
-    "my": ""
+    "my": "အမည်း",
+    "needsReview": true
   },
   "draw": {
     "en": "Draw",
-    "my": ""
+    "my": "သရေ",
+    "needsReview": true
   }
 }

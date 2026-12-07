@@ -4,7 +4,8 @@
   "category": "rules",
   "summary": {
     "en": "A special move of the king and a rook: the king moves two squares toward the rook, and the rook moves to the square the king crossed. It is not allowed if the king is in check, would pass through or land on an attacked square, if either piece has already moved, or if any square between them is occupied.",
-    "my": ""
+    "my": "ဘုရင်နှင့် ရဲတိုက်၏ အထူး ရွှေ့ကွက် ဖြစ်သည်- ဘုရင်သည် ရဲတိုက်ဘက်သို့ နှစ်ကွက် ရွှေ့ပြီး ရဲတိုက်သည် ဘုရင် ဖြတ်ကျော်သွားသော အကွက်သို့ ရွှေ့သည်။ ဘုရင် ချက်ခံနေရလျှင်၊ တိုက်ခိုက်ခံနေရသော အကွက်ကို ဖြတ်ရမည် သို့မဟုတ် ထိုအကွက်ပေါ် ရောက်မည်ဆိုလျှင်၊ အရုပ် တစ်ခုခု ရွှေ့ပြီးသား ဖြစ်လျှင်၊ သို့မဟုတ် ကြားရှိ အကွက်တစ်ခုခုတွင် အရုပ်ရှိနေလျှင် ရဲတိုက်ဝင်၍ မရပါ။",
+    "needsReview": true
   },
   "prerequisites": [
     "piece-movement",

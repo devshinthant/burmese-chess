@@ -4,7 +4,8 @@
   "category": "strategy",
   "summary": {
     "en": "Occupying or attacking the central squares d4, d5, e4 and e5. Pieces in the center control more squares and can quickly reach either side of the board.",
-    "my": ""
+    "my": "အလယ်ကွက် d4၊ d5၊ e4 နှင့် e5 တို့ကို နေရာယူခြင်း သို့မဟုတ် တိုက်ခိုက်ထားခြင်း ဖြစ်သည်။ အလယ်ရှိ အရုပ်များသည် အကွက် ပိုများများကို ထိန်းနိုင်ပြီး ဘုတ်၏ မည်သည့်ဘက်သို့မဆို လျင်မြန်စွာ ရောက်နိုင်သည်။",
+    "needsReview": true
   },
   "prerequisites": [
     "piece-movement"

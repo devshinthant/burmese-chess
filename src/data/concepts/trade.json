@@ -4,7 +4,8 @@
   "category": "strategy",
   "summary": {
     "en": "Exchanging pieces of about the same value. Trades are good when they help your position, for example when you are already ahead in material.",
-    "my": ""
+    "my": "တန်ဖိုး ခန့်မှန်းခြေ တူညီသော အရုပ်များကို အပြန်အလှန် စားခြင်း ဖြစ်သည်။ သင့်အနေအထားကို ကူညီသည့်အခါ၊ ဥပမာ အရုပ်အင်အား သာနေပြီးသား ဖြစ်သည့်အခါ လဲစားခြင်းသည် ကောင်းသည်။",
+    "needsReview": true
   },
   "prerequisites": [
     "material"

@@ -4,7 +4,8 @@
   "category": "rules",
   "summary": {
     "en": "Check with no legal way out. Checkmate ends the game, and the side giving it wins.",
-    "my": ""
+    "my": "လွတ်မြောက်ရန် နည်းလမ်း မရှိတော့သော ချက် ဖြစ်သည်။ ချက်မိ ဖြစ်လျှင် ပွဲ ပြီးဆုံးပြီး ချက်မိ ပေးသူဘက်က နိုင်သည်။",
+    "needsReview": true
   },
   "prerequisites": [
     "check"

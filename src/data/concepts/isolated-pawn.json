@@ -4,7 +4,8 @@
   "category": "strategy",
   "summary": {
     "en": "A pawn with no friendly pawns on the files next to it. No pawn can defend it, so it can become a target, although it can also support active piece play.",
-    "my": ""
+    "my": "ဘေးချင်းကပ် ဒေါင်လိုက်တန်းများတွင် မိမိဘက် နယ် မရှိသော နယ် ဖြစ်သည်။ မည်သည့် နယ်ကမျှ ကာကွယ်မပေးနိုင်သဖြင့် ပစ်မှတ် ဖြစ်လာနိုင်သော်လည်း အရုပ်များ တက်ကြွစွာ ကစားနိုင်ရန်လည်း ကူညီပေးနိုင်သည်။",
+    "needsReview": true
   },
   "prerequisites": [
     "pawn-structure"

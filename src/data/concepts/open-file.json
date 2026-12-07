@@ -4,7 +4,8 @@
   "category": "strategy",
   "summary": {
     "en": "A file with no pawns on it. Rooks and queens are strongest on open files, where they can reach deep into the opponent's position.",
-    "my": ""
+    "my": "နယ် တစ်ခုမျှ မရှိသော ဒေါင်လိုက်တန်း ဖြစ်သည်။ ရဲတိုက်နှင့် ဘုရင်မတို့သည် ပွင့်နေသော ဒေါင်လိုက်တန်းများတွင် အားအကောင်းဆုံး ဖြစ်ပြီး ပြိုင်ဘက်၏ နယ်မြေထဲ နက်နက်ရှိုင်းရှိုင်း ရောက်နိုင်သည်။",
+    "needsReview": true
   },
   "prerequisites": [
     "piece-activity"

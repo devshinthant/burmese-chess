@@ -4,7 +4,8 @@
   "category": "rules",
   "summary": {
     "en": "The player to move is not in check but has no legal move. The game is a draw, so the side that is winning must avoid it.",
-    "my": ""
+    "my": "ရွှေ့ရမည့်သူသည် ချက်မခံရသော်လည်း စည်းမျဉ်းနှင့်ညီသော ရွှေ့ကွက် မရှိခြင်း ဖြစ်သည်။ ပွဲ သရေ ကျသဖြင့် နိုင်နေသောဘက်က ၎င်းကို ရှောင်ရမည်။",
+    "needsReview": true
   },
   "prerequisites": [
     "checkmate"

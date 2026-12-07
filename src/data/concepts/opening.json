@@ -4,7 +4,8 @@
   "category": "phases",
   "summary": {
     "en": "The first phase of the game. The main goals are to develop the pieces, fight for the center and castle.",
-    "my": ""
+    "my": "ပွဲ၏ ပထမ အပိုင်း ဖြစ်သည်။ အဓိက ရည်မှန်းချက်များမှာ အရုပ်များ ထုတ်ခြင်း၊ အလယ်အတွက် ယှဉ်ပြိုင်ခြင်းနှင့် ရဲတိုက်ဝင်ခြင်း ဖြစ်သည်။",
+    "needsReview": true
   },
   "prerequisites": [
     "development",

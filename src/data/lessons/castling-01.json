@@ -4,11 +4,13 @@
   "level": "beginner",
   "title": {
     "en": "Castle to safety",
-    "my": ""
+    "my": "ရဲတိုက်ဝင်၍ လုံခြုံအောင်",
+    "needsReview": true
   },
   "instructions": {
     "en": "Castling moves your king to safety and brings a rook into play in one move. Move your king two squares towards the h1 rook to castle kingside.",
-    "my": ""
+    "my": "ရဲတိုက်ဝင်ခြင်းသည် ရွှေ့ကွက် တစ်ခုတည်းဖြင့် ဘုရင်ကို လုံခြုံရာသို့ ပို့ပြီး ရဲတိုက်ကို ကစားပွဲထဲ ခေါ်ဆောင်လာသည်။ ဘုရင်ဘက်သို့ ရဲတိုက်ဝင်ရန် ဘုရင်ကို h1 ရှိ ရဲတိုက်ဘက်သို့ နှစ်ကွက် ရွှေ့ပါ။",
+    "needsReview": true
   },
   "startFen": "r1bqk2r/pppp1ppp/2n2n2/2b1p3/2B1P3/5N2/PPPP1PPP/RNBQK2R w KQkq - 4 4",
   "playerColor": "white",
@@ -25,11 +27,13 @@
   "hints": [
     {
       "en": "The squares f1 and g1 are empty, and your king and rook have not moved yet.",
-      "my": ""
+      "my": "f1 နှင့် g1 အကွက်များ လွတ်နေပြီး သင့်ဘုရင်နှင့် ရဲတိုက် မရွှေ့ရသေးပါ။",
+      "needsReview": true
     },
     {
       "en": "Move the king from e1 to g1; the rook jumps over to f1.",
-      "my": ""
+      "my": "ဘုရင်ကို e1 မှ g1 သို့ ရွှေ့ပါ။ ရဲတိုက်သည် f1 သို့ ကျော်ရွှေ့သွားမည်။",
+      "needsReview": true
     }
   ],
   "success": {
@@ -43,11 +47,13 @@
   "feedback": {
     "onGoodMove": {
       "en": "Castled. Your king is tucked away behind its pawns.",
-      "my": ""
+      "my": "ရဲတိုက်ဝင်ပြီးပါပြီ။ သင့်ဘုရင်သည် ၎င်း၏ နယ်များနောက်တွင် လုံခြုံစွာ ရှိနေသည်။",
+      "needsReview": true
     },
     "onWrongMove": {
       "en": "That isn't castling. Move the king two squares towards the h1 rook.",
-      "my": ""
+      "my": "ထိုသည် ရဲတိုက်ဝင်ခြင်း မဟုတ်ပါ။ ဘုရင်ကို h1 ရှိ ရဲတိုက်ဘက်သို့ နှစ်ကွက် ရွှေ့ပါ။",
+      "needsReview": true
     }
   },
   "next": []

@@ -4,7 +4,8 @@
   "category": "tactics",
   "summary": {
     "en": "Making sure a piece is protected, so that if the opponent captures it you can capture back.",
-    "my": ""
+    "my": "အရုပ်တစ်ခုကို ကာကွယ်ထားခြင်း ဖြစ်သည်။ ပြိုင်ဘက်က ၎င်းကို စားလျှင် သင်က ပြန်စားနိုင်စေရန် ဖြစ်သည်။",
+    "needsReview": true
   },
   "prerequisites": [
     "capture"

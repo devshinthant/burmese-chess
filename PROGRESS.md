@@ -7,7 +7,7 @@ Source brief: `chess-project-brief.md` (Burmese Chess Coach). Build one phase at
 - **Vite + React + TypeScript + Tailwind** instead of Next.js: everything runs in the browser (Stockfish WASM), so a static SPA is smaller and simpler. Deploys to Vercel as a static site.
 - **TypeScript 6.0**, not 7: typescript-eslint supports `<6.1`.
 - **Stockfish (Phase 1):** lite single-threaded build, lazy-loaded only on Analyse/Play. Needs no COOP/COEP headers. Stockfish is GPL — licence fit for the client deliverable to be confirmed with IT/legal.
-- **Burmese:** UI text and templates are drafted with `needsReview: true`; glossary chess terms stay empty until a native speaker fills them. Missing Burmese falls back to English with a dotted amber underline.
+- **Burmese:** all text has a Burmese draft marked `needsReview: true`: interface, glossary terms, concept summaries and lesson text (filled on request, 2026-12-07, so nothing shows in English when Burmese is chosen). Terms are kept consistent: move = ရွှေ့ကွက်, square = အကွက်, check = ချက်, checkmate = ချက်မိ, fork = နှစ်ဖက်တိုက်, pin = ချုပ်ထားခြင်း. Missing Burmese still falls back to English with a dotted amber underline. Known gap: react-chessboard's hidden screen-reader drag instructions are English and can't be set through its options.
 - **Git:** local only for now; no remote or Vercel project connected yet.
 - **Responsive for phone, tablet and desktop**, designed phone-first. Home: 1 column → 2 (`sm`) → 3 (`lg`), max width 5xl. Later screens (board + move list/coach panel) should sit side by side on desktop and stack on phones.
 - All dependencies pinned exactly (`.npmrc` `save-exact=true`).
@@ -23,7 +23,7 @@ Source brief: `chess-project-brief.md` (Burmese Chess Coach). Build one phase at
 - Vite 8, React 19, Tailwind 4, ESLint 10 (typescript-eslint, react-hooks), Vitest 5.
 - i18n: `src/i18n/en.json` (English, keyed), `my.json` (`{ text, needsReview? }` per key), `translate()` / `term()` with English fallback, `<T k="…">` component. Language choice saved in localStorage; default Burmese.
 - Noto Sans Myanmar, self-hosted, Myanmar subset only (~47 KB per weight, 400 + 700).
-- `src/i18n/glossary.json`: 54 chess terms, Burmese empty.
+- `src/i18n/glossary.json`: chess terms (Burmese drafted later, see Decisions).
 - Build-time checks (`pnpm validate`, run first by `pnpm build`): en/my key parity and placeholders, glossary shape, concept graph (duplicates, unknown prerequisites/lessons, cycles).
 - `NEEDS_REVIEW.md` is generated from the data; the build fails if it is stale (`pnpm review:update` regenerates it).
 - Responsive placeholder home page (phone/tablet/desktop) with language switch.
@@ -34,7 +34,7 @@ Source brief: `chess-project-brief.md` (Burmese Chess Coach). Build one phase at
 - Hero illustration: knight-fork board (SVG, no image download).
 
 ### Knowledge graph (Phase 5 graph view, pulled forward on request)
-- 37 concepts in `src/data/concepts/*.json` (rules, tactics, strategy, game phases; beginner and intermediate) with prerequisites and English summaries. Burmese summaries empty.
+- 37 concepts in `src/data/concepts/*.json` (rules, tactics, strategy, game phases; beginner and intermediate) with prerequisites and English summaries.
 - Concept ids are glossary term ids, so names come from `glossary.json` (single source of truth). 5 terms added.
 - `/graph`: Obsidian-style force-directed view (own ~100-line layout in `src/lib/graph/forceLayout.ts`, tested; no graph library). Drag nodes, pan, wheel and pinch zoom, zoom/fit buttons, hover highlights neighbours, tap selects, search by Burmese or English name, selection in the URL (`?c=fork`).
 - Concept card: group, level, summary, "learn first" and "leads to" links.
@@ -67,7 +67,7 @@ Source brief: `chess-project-brief.md` (Burmese Chess Coach). Build one phase at
 - Wrong moves (outside the script, or failing the goal) show feedback and a "Try again" that undoes them. Hints are revealed one at a time.
 - 10 beginner lessons: knight movement, capture, defending (vs engine), check, mate in one, fork, pin, skewer, back-rank mate, castling. Chained with `next`; progress and unlocks saved locally.
 - Build checks: every lesson's concept exists and links back via `relatedLessons`, the start FEN is legal with the learner to move, and every scripted solution actually wins.
-- Concept cards link to their lessons, with ✓ when done. Lesson text is listed in `NEEDS_REVIEW.md` (Burmese empty).
+- Concept cards link to their lessons, with ✓ when done. Lesson text is listed in `NEEDS_REVIEW.md`.
 
 ### Phase 5: Recommendations (in progress)
 - Mistakes by concept are counted from analysed games (the learner's side only: from Play, or by matching the saved Chess.com/Lichess username) and from blunder warnings in Play. Each game counts once.

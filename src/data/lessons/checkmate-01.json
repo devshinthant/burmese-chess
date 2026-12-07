@@ -4,11 +4,13 @@
   "level": "beginner",
   "title": {
     "en": "Checkmate in one",
-    "my": ""
+    "my": "တစ်ကွက်တည်းဖြင့် ချက်မိ",
+    "needsReview": true
   },
   "instructions": {
     "en": "Checkmate means the king is in check and has no way out. Find the move that checkmates the black king. Your king can help.",
-    "my": ""
+    "my": "ချက်မိ ဆိုသည်မှာ ဘုရင် ချက်ခံနေရပြီး လွတ်မြောက်ရန် နည်းလမ်း မရှိခြင်း ဖြစ်သည်။ အမည်း ဘုရင်ကို ချက်မိ ပေးမည့် ရွှေ့ကွက်ကို ရှာပါ။ သင့်ဘုရင်က ကူညီနိုင်သည်။",
+    "needsReview": true
   },
   "startFen": "k7/7p/1K6/8/8/8/7P/7Q w - - 0 1",
   "playerColor": "white",
@@ -25,11 +27,13 @@
   "hints": [
     {
       "en": "The black king is stuck in the corner. Your king already covers a7 and b7.",
-      "my": ""
+      "my": "အမည်း ဘုရင်သည် ထောင့်တွင် ပိတ်မိနေသည်။ သင့်ဘုရင်က a7 နှင့် b7 ကို ထိန်းထားပြီး ဖြစ်သည်။",
+      "needsReview": true
     },
     {
       "en": "Put your queen next to the black king where your own king protects her.",
-      "my": ""
+      "my": "သင့်ဘုရင်မကို အမည်း ဘုရင်ဘေးရှိ သင့်ဘုရင် ကာကွယ်ပေးနိုင်သော အကွက်ပေါ် ထားပါ။",
+      "needsReview": true
     }
   ],
   "success": {
@@ -41,11 +45,13 @@
   "feedback": {
     "onGoodMove": {
       "en": "Checkmate!",
-      "my": ""
+      "my": "ချက်မိ!",
+      "needsReview": true
     },
     "onWrongMove": {
       "en": "That is not checkmate: the black king can still escape or take. Look for a protected square next to it.",
-      "my": ""
+      "my": "ထိုသည် ချက်မိ မဟုတ်ပါ- အမည်း ဘုရင်သည် ထွက်ပြေးနိုင် သို့မဟုတ် စားနိုင်သေးသည်။ ဘုရင်ဘေးရှိ ကာကွယ်ထားသော အကွက်ကို ရှာပါ။",
+      "needsReview": true
     }
   },
   "next": [

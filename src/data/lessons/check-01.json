@@ -4,11 +4,13 @@
   "level": "beginner",
   "title": {
     "en": "Give check safely",
-    "my": ""
+    "my": "ဘေးကင်းစွာ ချက်ပေးပါ",
+    "needsReview": true
   },
   "instructions": {
     "en": "A check attacks the enemy king. Give check with your queen, but on a square where the king cannot take her.",
-    "my": ""
+    "my": "ချက်သည် ပြိုင်ဘက် ဘုရင်ကို တိုက်ခိုက်ခြင်း ဖြစ်သည်။ သင့်ဘုရင်မဖြင့် ချက်ပေးပါ၊ သို့သော် ဘုရင်က ဘုရင်မကို မစားနိုင်သော အကွက်မှ ပေးပါ။",
+    "needsReview": true
   },
   "startFen": "4k3/7p/8/8/8/8/7P/3QK3 w - - 0 1",
   "playerColor": "white",
@@ -31,11 +33,13 @@
   "hints": [
     {
       "en": "The queen moves along straight lines and diagonals. Which lines reach the king on e8?",
-      "my": ""
+      "my": "ဘုရင်မသည် ဖြောင့်တန်းများနှင့် ထောင့်ဖြတ်တန်းများအတိုင်း သွားသည်။ မည်သည့် တန်းများက e8 ရှိ ဘုရင်ဆီ ရောက်သလဲ။",
+      "needsReview": true
     },
     {
       "en": "The king can take a piece standing right next to it, unless that piece is protected.",
-      "my": ""
+      "my": "ဘုရင်သည် ၎င်းဘေးတွင် ကပ်လျက်ရှိသော အရုပ်ကို စားနိုင်သည်၊ ထိုအရုပ်ကို ကာကွယ်ထားခြင်း မရှိလျှင်။",
+      "needsReview": true
     }
   ],
   "success": {
@@ -47,11 +51,13 @@
   "feedback": {
     "onGoodMove": {
       "en": "Check!",
-      "my": ""
+      "my": "ချက်!",
+      "needsReview": true
     },
     "onWrongMove": {
       "en": "That check puts the queen next to the king with no protection, so the king just takes her. Check from further away.",
-      "my": ""
+      "my": "ထိုချက်သည် ဘုရင်မကို အကာအကွယ်မရှိဘဲ ဘုရင်ဘေးတွင် ထားသဖြင့် ဘုရင်က စားလိုက်ရုံသာ။ ပိုဝေးသော နေရာမှ ချက်ပေးပါ။",
+      "needsReview": true
     }
   },
   "next": [

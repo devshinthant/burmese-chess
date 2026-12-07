@@ -1,5 +1,14 @@
-import { describe, expect, it } from 'vitest'
-import { interpolate, term, translate } from './index'
+import { afterEach, describe, expect, it } from 'vitest'
+import { glossary, interpolate, my, term, translate } from './index'
+
+// Every string is translated now, so blank one temporarily to exercise the English fallback.
+const restore: (() => void)[] = []
+afterEach(() => restore.splice(0).forEach((undo) => undo()))
+function blank<T extends object, K extends keyof T>(obj: T, key: K, field: keyof T[K]) {
+  const saved = obj[key]
+  obj[key] = { ...saved, [field]: '' }
+  restore.push(() => (obj[key] = saved))
+}
 
 describe('translate', () => {
   it('returns Burmese when present', () => {
@@ -7,6 +16,7 @@ describe('translate', () => {
   })
 
   it('falls back to English and flags it when Burmese is empty', () => {
+    blank(my, 'home.play.title', 'text')
     expect(translate('home.play.title', 'my')).toEqual({ text: 'Play the AI', lang: 'en', missing: true })
   })
 
@@ -27,6 +37,7 @@ describe('interpolate', () => {
 
 describe('term', () => {
   it('falls back to English for untranslated terms', () => {
+    blank(glossary, 'fork', 'my')
     expect(term('fork', 'my')).toEqual({ text: 'Fork', lang: 'en', missing: true })
   })
 })

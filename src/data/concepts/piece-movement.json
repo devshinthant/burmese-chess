@@ -4,7 +4,8 @@
   "category": "rules",
   "summary": {
     "en": "How each piece moves: the king one square in any direction, the queen any distance in any direction, the rook along ranks and files, the bishop along diagonals, the knight in an L-shape that can jump over pieces, and the pawn straight forward one square (or two from its starting square).",
-    "my": ""
+    "my": "အရုပ်တစ်ခုစီ သွားပုံ- ဘုရင်သည် မည်သည့် ဦးတည်ရာသို့မဆို တစ်ကွက်၊ ဘုရင်မသည် မည်သည့် ဦးတည်ရာသို့မဆို အကွာအဝေး အကန့်အသတ်မရှိ၊ ရဲတိုက်သည် အလျားလိုက်နှင့် ဒေါင်လိုက်တန်းများအတိုင်း၊ ဘိရှော့သည် ထောင့်ဖြတ်တန်းများအတိုင်း၊ မြင်းသည် အရုပ်များကို ကျော်ခုန်နိုင်သော L ပုံစံဖြင့်၊ နယ်သည် ရှေ့သို့ တည့်တည့် တစ်ကွက် (စတင်ကွက်မှဆိုလျှင် နှစ်ကွက်) သွားသည်။",
+    "needsReview": true
   },
   "prerequisites": [],
   "relatedLessons": [

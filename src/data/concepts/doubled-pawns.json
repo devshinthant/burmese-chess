@@ -4,7 +4,8 @@
   "category": "strategy",
   "summary": {
     "en": "Two pawns of the same colour on one file, usually after a capture. They often become weak because they cannot protect each other.",
-    "my": ""
+    "my": "အရောင်တူ နယ် နှစ်ခု ဒေါင်လိုက်တန်း တစ်ခုတည်းတွင် ရှိနေခြင်း ဖြစ်ပြီး များသောအားဖြင့် စားပြီးနောက် ဖြစ်တတ်သည်။ ၎င်းတို့ အချင်းချင်း မကာကွယ်နိုင်သဖြင့် အားနည်းချက် ဖြစ်လာတတ်သည်။",
+    "needsReview": true
   },
   "prerequisites": [
     "pawn-structure"

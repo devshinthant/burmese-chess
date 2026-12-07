@@ -4,7 +4,8 @@
   "category": "strategy",
   "summary": {
     "en": "A square, usually in the opponent's half, that no enemy pawn can attack. A piece there, often a knight supported by a pawn, is very hard to remove.",
-    "my": ""
+    "my": "ပြိုင်ဘက် နယ်များ မတိုက်နိုင်သော အကွက် ဖြစ်ပြီး များသောအားဖြင့် ပြိုင်ဘက်၏ ဘုတ်တစ်ဝက်တွင် ရှိသည်။ ထိုနေရာရှိ အရုပ် (များသောအားဖြင့် နယ်က ကာကွယ်ထားသော မြင်း) ကို ဖယ်ရှားရန် အလွန်ခက်သည်။",
+    "needsReview": true
   },
   "prerequisites": [
     "pawn-structure",

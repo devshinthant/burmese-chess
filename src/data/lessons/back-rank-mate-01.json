@@ -4,11 +4,13 @@
   "level": "beginner",
   "title": {
     "en": "Back-rank mate",
-    "my": ""
+    "my": "နောက်တန်း ချက်မိ",
+    "needsReview": true
   },
   "instructions": {
     "en": "The black king is shut in by its own pawns. Find the checkmate on the back rank.",
-    "my": ""
+    "my": "အမည်း ဘုရင်သည် ၎င်း၏ ကိုယ်ပိုင် နယ်များကြောင့် ပိတ်မိနေသည်။ နောက်တန်းတွင် ချက်မိ ပေးမည့် ရွှေ့ကွက်ကို ရှာပါ။",
+    "needsReview": true
   },
   "startFen": "6k1/5ppp/8/8/8/8/r4PPP/3R2K1 w - - 0 1",
   "playerColor": "white",
@@ -25,11 +27,13 @@
   "hints": [
     {
       "en": "The pawns on f7, g7 and h7 block the king's escape.",
-      "my": ""
+      "my": "f7၊ g7 နှင့် h7 ရှိ နယ်များက ဘုရင် ထွက်ပြေးရာလမ်းကို ပိတ်ထားသည်။",
+      "needsReview": true
     },
     {
       "en": "A rook check on the eighth rank cannot be escaped or blocked here.",
-      "my": ""
+      "my": "8 တန်းပေါ်ရှိ ရဲတိုက်၏ ချက်ကို ဤနေရာတွင် ရှောင်၍လည်း မရ၊ ကြားခံပိတ်၍လည်း မရပါ။",
+      "needsReview": true
     }
   ],
   "success": {
@@ -41,11 +45,13 @@
   "feedback": {
     "onGoodMove": {
       "en": "Back-rank mate!",
-      "my": ""
+      "my": "နောက်တန်း ချက်မိ!",
+      "needsReview": true
     },
     "onWrongMove": {
       "en": "Not checkmate yet. Which rank is the black king trapped on?",
-      "my": ""
+      "my": "ချက်မိ မဖြစ်သေးပါ။ အမည်း ဘုရင်သည် မည်သည့် တန်းတွင် ပိတ်မိနေသလဲ။",
+      "needsReview": true
     }
   },
   "next": [

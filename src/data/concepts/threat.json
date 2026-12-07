@@ -4,7 +4,8 @@
   "category": "tactics",
   "summary": {
     "en": "A move that prepares to win something on the next move, such as attacking an undefended piece or threatening checkmate. After every opponent move, ask what it threatens.",
-    "my": ""
+    "my": "နောက်ရွှေ့ကွက်တွင် တစ်ခုခု ရယူရန် ပြင်ဆင်သော ရွှေ့ကွက် ဖြစ်သည်၊ ဥပမာ ကာကွယ်မထားသော အရုပ်ကို တိုက်ခြင်း သို့မဟုတ် ချက်မိ ပေးရန် ခြိမ်းခြောက်ခြင်း။ ပြိုင်ဘက် ရွှေ့တိုင်း ၎င်းက ဘာကို ခြိမ်းခြောက်နေသလဲ မေးပါ။",
+    "needsReview": true
   },
   "prerequisites": [
     "capture"

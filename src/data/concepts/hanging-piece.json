@@ -4,7 +4,8 @@
   "category": "tactics",
   "summary": {
     "en": "A piece that is attacked and not defended, or attacked by a cheaper piece. It can be taken for free. Checking for hanging pieces before every move prevents most beginner blunders.",
-    "my": ""
+    "my": "တိုက်ခိုက်ခံနေရပြီး ကာကွယ်မထားသော အရုပ်၊ သို့မဟုတ် ၎င်းထက် တန်ဖိုးနည်းသော အရုပ်က တိုက်နေသော အရုပ် ဖြစ်သည်။ ၎င်းကို အလကား စားနိုင်သည်။ ရွှေ့ကွက်တိုင်း မရွှေ့မီ အကာအကွယ်မဲ့ အရုပ်များကို စစ်ဆေးခြင်းဖြင့် အစပြုသူ အမှားအများစုကို ကာကွယ်နိုင်သည်။",
+    "needsReview": true
   },
   "prerequisites": [
     "defending",

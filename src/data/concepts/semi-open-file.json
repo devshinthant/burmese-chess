@@ -4,7 +4,8 @@
   "category": "strategy",
   "summary": {
     "en": "A file with only the opponent's pawns on it. A rook there puts pressure on the enemy pawn.",
-    "my": ""
+    "my": "ပြိုင်ဘက်၏ နယ်များသာ ရှိသော ဒေါင်လိုက်တန်း ဖြစ်သည်။ ထိုတန်းရှိ ရဲတိုက်သည် ပြိုင်ဘက် နယ်ကို ဖိအားပေးသည်။",
+    "needsReview": true
   },
   "prerequisites": [
     "open-file"

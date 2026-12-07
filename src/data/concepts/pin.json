@@ -4,7 +4,8 @@
   "category": "tactics",
   "summary": {
     "en": "A piece cannot move without exposing a more valuable piece behind it. When the piece behind is the king, moving the pinned piece is illegal.",
-    "my": ""
+    "my": "အရုပ်တစ်ခုသည် ၎င်းနောက်ရှိ ပိုတန်ဖိုးကြီးသော အရုပ်ကို ပေါ်သွားစေမည်ဖြစ်၍ မရွှေ့နိုင်ခြင်း ဖြစ်သည်။ နောက်ရှိ အရုပ်သည် ဘုရင် ဖြစ်လျှင် ချုပ်ထားခံရသော အရုပ်ကို ရွှေ့ခြင်းသည် စည်းမျဉ်းနှင့် မညီပါ။",
+    "needsReview": true
   },
   "prerequisites": [
     "tactic"

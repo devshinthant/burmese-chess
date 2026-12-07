@@ -4,7 +4,8 @@
   "category": "tactics",
   "summary": {
     "en": "Moving one piece uncovers an attack by another piece behind it. The piece that moves can make its own threat, so the opponent faces two threats at once.",
-    "my": ""
+    "my": "အရုပ်တစ်ခုကို ရွှေ့လိုက်ခြင်းဖြင့် ၎င်းနောက်ရှိ အခြားအရုပ်၏ တိုက်ခိုက်မှု ပေါ်လာခြင်း ဖြစ်သည်။ ရွှေ့သော အရုပ်ကလည်း ကိုယ်ပိုင် ခြိမ်းခြောက်မှု ပြုလုပ်နိုင်သဖြင့် ပြိုင်ဘက်သည် ခြိမ်းခြောက်မှု နှစ်ခုကို တစ်ပြိုင်နက် ရင်ဆိုင်ရသည်။",
+    "needsReview": true
   },
   "prerequisites": [
     "tactic"

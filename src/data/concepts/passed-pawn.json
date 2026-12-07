@@ -4,7 +4,8 @@
   "category": "strategy",
   "summary": {
     "en": "A pawn with no enemy pawns in front of it on its own file or the files next to it. Only pieces can stop it from promoting.",
-    "my": ""
+    "my": "မိမိ ဒေါင်လိုက်တန်း သို့မဟုတ် ဘေးချင်းကပ် ဒေါင်လိုက်တန်းများတွင် ရှေ့၌ ပြိုင်ဘက် နယ် မရှိသော နယ် ဖြစ်သည်။ ၎င်း ရာထူးတိုးခြင်းကို အရုပ်များကသာ တားနိုင်သည်။",
+    "needsReview": true
   },
   "prerequisites": [
     "pawn-structure",

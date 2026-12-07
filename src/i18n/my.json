@@ -4,7 +4,7 @@
     "needsReview": true
   },
   "app.tagline": {
-    "text": "အကွက်တိုင်းအတွက် အကြောင်းပြချက်နှင့်အတူ စစ်တုရင်ကို လေ့လာပါ။",
+    "text": "ရွှေ့ကွက်တိုင်းအတွက် အကြောင်းပြချက်နှင့်အတူ စစ်တုရင်ကို လေ့လာပါ။",
     "needsReview": true
   },
   "lang.label": {
@@ -28,20 +28,24 @@
     "needsReview": true
   },
   "home.analyse.description": {
-    "text": ""
+    "text": "Chess.com သို့မဟုတ် Lichess လင့်ခ်ကို ကူးထည့်ပြီး ရွှေ့ကွက်တစ်ခုစီ ဘာကြောင့် ကောင်းသလဲ၊ ဆိုးသလဲ ကြည့်ပါ။",
+    "needsReview": true
   },
   "home.play.title": {
-    "text": ""
+    "text": "AI နှင့် ကစားရန်",
+    "needsReview": true
   },
   "home.play.description": {
-    "text": ""
+    "text": "အရိပ်အမြွက်များနှင့် နောက်ပြန်ယူခွင့်ဖြင့် သင့်အဆင့်အလိုက် ကစားပါ။",
+    "needsReview": true
   },
   "home.lessons.title": {
     "text": "သင်ခန်းစာများ",
     "needsReview": true
   },
   "home.lessons.description": {
-    "text": ""
+    "text": "ပွဲတိုလေးများ ကစားရင်း တိုက်ကွက်နှင့် မဟာဗျူဟာကို လေ့လာပါ။",
+    "needsReview": true
   },
   "home.hero.subtitle": {
     "text": "ပွဲတစ်ပွဲကို ကူးထည့်ပါ၊ ကွန်ပျူတာနှင့် ကစားပါ၊ သို့မဟုတ် သင်ခန်းစာ ယူပါ။ အဆင့်တိုင်းကို မြန်မာလို ရှင်းပြပေးပါမည်။",
@@ -96,7 +100,8 @@
     "needsReview": true
   },
   "graph.hint": {
-    "text": ""
+    "text": "အစက်ကို ဆွဲ၍ ရွှေ့နိုင်သည်။ ချဲ့ချုံ့ရန် လက်ချောင်းဖြင့် ဆွဲဆန့်ပါ သို့မဟုတ် လှိမ့်ပါ။",
+    "needsReview": true
   },
   "graph.selectPrompt": {
     "text": "အစက်တစ်ခုကို နှိပ်၍ ထိုအယူအဆ၊ ဦးစွာ လေ့လာရမည့်အရာနှင့် ဆက်လက် လေ့လာနိုင်သည့်အရာများကို ဖတ်ပါ။",
@@ -107,13 +112,16 @@
     "needsReview": true
   },
   "category.tactics": {
-    "text": ""
+    "text": "တိုက်ကွက်များ",
+    "needsReview": true
   },
   "category.strategy": {
-    "text": ""
+    "text": "မဟာဗျူဟာ",
+    "needsReview": true
   },
   "category.phases": {
-    "text": ""
+    "text": "ပွဲ၏ အပိုင်းများ",
+    "needsReview": true
   },
   "level.beginner": {
     "text": "အစပြုသူ",
@@ -164,7 +172,8 @@
     "needsReview": true
   },
   "analyse.pasteHelp": {
-    "text": ""
+    "text": "စစ်တုရင် ဝဘ်ဆိုက် အများစုတွင် ပွဲကို PGN အဖြစ် ထုတ်ယူ သို့မဟုတ် ကူးယူနိုင်သည်။",
+    "needsReview": true
   },
   "analyse.loadSample": {
     "text": "နမူနာပွဲ စမ်းကြည့်ရန်",
@@ -187,7 +196,8 @@
     "needsReview": true
   },
   "analyse.progress": {
-    "text": ""
+    "text": "ရွှေ့ကွက် {total} ခုအနက် {current} ခုမြောက်ကို စစ်ဆေးနေသည်…",
+    "needsReview": true
   },
   "analyse.done": {
     "text": "သုံးသပ်ခြင်း ပြီးဆုံးပါပြီ",
@@ -206,19 +216,24 @@
     "needsReview": true
   },
   "analyse.moves": {
-    "text": ""
+    "text": "ရွှေ့ကွက်များ",
+    "needsReview": true
   },
   "board.first": {
-    "text": ""
+    "text": "ပထမ ရွှေ့ကွက်",
+    "needsReview": true
   },
   "board.previous": {
-    "text": ""
+    "text": "ယခင် ရွှေ့ကွက်",
+    "needsReview": true
   },
   "board.next": {
-    "text": ""
+    "text": "နောက် ရွှေ့ကွက်",
+    "needsReview": true
   },
   "board.last": {
-    "text": ""
+    "text": "နောက်ဆုံး ရွှေ့ကွက်",
+    "needsReview": true
   },
   "board.flip": {
     "text": "ဘုတ်ကို လှည့်ရန်",
@@ -229,7 +244,8 @@
     "needsReview": true
   },
   "settings.showNumbersHelp": {
-    "text": ""
+    "text": "အစပြုသူများအတွက် ပိတ်ထားသည်။ ရွှေ့ကွက်များကို ကိန်းဂဏန်းအစား စကားလုံးဖြင့် ဖော်ပြသည်။",
+    "needsReview": true
   },
   "import.linkTitle": {
     "text": "ပွဲ လင့်ခ်ကို ကူးထည့်ပါ",
@@ -244,7 +260,8 @@
     "needsReview": true
   },
   "import.usernameForLinkHelp": {
-    "text": ""
+    "text": "Chess.com တွင် လင့်ခ်တစ်ခုတည်းဖြင့် ပွဲကို ဖွင့်၍ မရသောကြောင့် ဤကစားသမား၏ နောက်ဆုံး 3 လအတွင်း ပွဲများထဲတွင် ရှာပါမည်။",
+    "needsReview": true
   },
   "import.recentTitle": {
     "text": "သို့မဟုတ် မကြာသေးမီက ကစားခဲ့သော ပွဲတစ်ပွဲကို ရွေးပါ",
@@ -263,7 +280,8 @@
     "needsReview": true
   },
   "import.noGames": {
-    "text": ""
+    "text": "ပုံမှန် စစ်တုရင်ပွဲ မတွေ့ပါ။",
+    "needsReview": true
   },
   "import.pgnTitle": {
     "text": "PGN ကို ကူးထည့်ရန်",
@@ -290,107 +308,135 @@
     "needsReview": true
   },
   "import.error.game-not-found": {
-    "text": ""
+    "text": "ထိုပွဲကို ရှာမတွေ့ပါ။ အသုံးပြုသူအမည်သည် ကစားသမား နှစ်ဦးထဲမှ တစ်ဦး ဖြစ်ကြောင်းနှင့် ပွဲသည် နောက်ဆုံး 3 လအတွင်းက ဖြစ်ကြောင်း စစ်ဆေးပါ။",
+    "needsReview": true
   },
   "import.error.network": {
     "text": "စစ်တုရင် ဝဘ်ဆိုက်သို့ မချိတ်ဆက်နိုင်ပါ။ အင်တာနက်ကို စစ်ဆေးပြီး ထပ်မံ ကြိုးစားပါ။",
     "needsReview": true
   },
   "import.error.unsupported": {
-    "text": ""
+    "text": "ပုံမှန် စစ်တုရင်ပွဲများကိုသာ သုံးသပ်နိုင်သည်။",
+    "needsReview": true
   },
   "explain.allowsMate": {
-    "text": ""
+    "text": "ဤရွှေ့ကွက်ကြောင့် ပြိုင်ဘက်သည် {reply} ဖြင့် ချက်မိ ပေးနိုင်သွားသည်။",
+    "needsReview": true
   },
   "explain.allowsBackRankMate": {
-    "text": ""
+    "text": "သင့်ဘုရင်သည် နောက်တန်းတွင် ပိတ်မိနေသည်- {reply} သည် ချက်မိ ဖြစ်သည်။",
+    "needsReview": true
   },
   "explain.allowsForcedMate": {
-    "text": ""
+    "text": "ဤရွှေ့ကွက်ကြောင့် ပြိုင်ဘက်သည် မလွဲမသွေ ချက်မိ ပေးနိုင်သွားသည်။",
+    "needsReview": true
   },
   "explain.hangsPiece": {
-    "text": ""
+    "text": "{square} ရှိ သင့် {piece} ကို ယခု အလကား စား၍ ရသွားပြီ။",
+    "needsReview": true
   },
   "explain.allowsFork": {
-    "text": ""
+    "text": "ဤရွှေ့ကွက်ကြောင့် နှစ်ဖက်တိုက် ခံရနိုင်သည်- {reply} သည် သင့် {target1} နှင့် {target2} ကို တစ်ပြိုင်နက် တိုက်သည်။",
+    "needsReview": true
   },
   "explain.allowsPin": {
-    "text": ""
+    "text": "ဤရွှေ့ကွက်ကြောင့် {reply} ဖြင့် သင့် {pinned} ကို နောက်ရှိ {behind} နှင့် ချုပ်ထားနိုင်သွားသည်။",
+    "needsReview": true
   },
   "explain.losesMaterial": {
-    "text": ""
+    "text": "{reply} ပြီးနောက် အရုပ် ဆုံးရှုံးမည်။",
+    "needsReview": true
   },
   "explain.missedMate": {
-    "text": ""
+    "text": "ချက်မိ ပေးနိုင်သည်ကို လွတ်သွားသည်- {best}။",
+    "needsReview": true
   },
   "explain.missedFork": {
-    "text": ""
+    "text": "နှစ်ဖက်တိုက် လွတ်သွားသည်- {best} သည် {target1} နှင့် {target2} ကို တစ်ပြိုင်နက် တိုက်သည်။",
+    "needsReview": true
   },
   "explain.missedFreePiece": {
-    "text": ""
+    "text": "အလကား ရနိုင်သော {piece} ကို လွတ်သွားသည်- {best} ဖြင့် စားနိုင်သည်။",
+    "needsReview": true
   },
   "explain.missedPin": {
-    "text": ""
+    "text": "{best} ကို လွတ်သွားသည်။ ၎င်းသည် {pinned} ကို နောက်ရှိ {behind} နှင့် ချုပ်ထားသည်။",
+    "needsReview": true
   },
   "explain.worse": {
-    "text": ""
+    "text": "ဤရွှေ့ကွက်ကြောင့် သင့်အနေအထား သိသိသာသာ ဆိုးသွားသည်။ {best} က ပိုကောင်းသည်။",
+    "needsReview": true
   },
   "explain.inaccuracy": {
-    "text": ""
+    "text": "အမှားလေး တစ်ခု။ {best} က အနည်းငယ် ပိုကောင်းသည်။",
+    "needsReview": true
   },
   "explain.deliversMate": {
-    "text": ""
+    "text": "ချက်မိ! ပွဲ ပြီးဆုံးပါပြီ။",
+    "needsReview": true
   },
   "explain.goodFork": {
-    "text": ""
+    "text": "နှစ်ဖက်တိုက်! သင့် {piece} သည် {target1} နှင့် {target2} ကို တစ်ပြိုင်နက် တိုက်နေသည်။",
+    "needsReview": true
   },
   "explain.winsPiece": {
-    "text": ""
+    "text": "{piece} တစ်ခုကို အလကား ရလိုက်သည်။",
+    "needsReview": true
   },
   "explain.goodPin": {
-    "text": ""
+    "text": "ဤရွှေ့ကွက်က {pinned} ကို နောက်ရှိ {behind} နှင့် ချုပ်ထားသဖြင့် ၎င်းကို ဘေးကင်းစွာ မရွှေ့နိုင်တော့ပါ။",
+    "needsReview": true
   },
   "explain.threatensMate": {
-    "text": ""
+    "text": "ဤရွှေ့ကွက်သည် {threat} ဖြင့် ချက်မိ ပေးရန် ခြိမ်းခြောက်နေသည်။",
+    "needsReview": true
   },
   "explain.castles": {
-    "text": ""
+    "text": "ရဲတိုက်ဝင်ခြင်းက သင့်ဘုရင်ကို လုံခြုံရာသို့ ပို့ပေးပြီး ရဲတိုက်တစ်ခုကို ကစားပွဲထဲ ခေါ်ဆောင်လာသည်။",
+    "needsReview": true
   },
   "explain.check": {
-    "text": ""
+    "text": "ချက်! ပြိုင်ဘက်သည် ဘုရင်အပေါ် တိုက်ခိုက်မှုကို ဖြေရှင်းရမည်။",
+    "needsReview": true
   },
   "explain.develops": {
-    "text": "ဤအကွက်သည် အရုပ်အသစ်တစ်ခုကို ကစားပွဲထဲသို့ ခေါ်ဆောင်လာသည်။",
+    "text": "ဤရွှေ့ကွက်သည် အရုပ်အသစ်တစ်ခုကို ကစားပွဲထဲသို့ ခေါ်ဆောင်လာသည်။",
     "needsReview": true
   },
   "explain.center": {
-    "text": ""
+    "text": "ဤရွှေ့ကွက်က အလယ်ကွက်များကို ထိန်းချုပ်သည်။",
+    "needsReview": true
   },
   "explain.best": {
     "text": "အင်ဂျင်၏ ပထမဆုံး ရွေးချယ်မှု ဖြစ်သည်။",
     "needsReview": true
   },
   "explain.good": {
-    "text": ""
+    "text": "ခိုင်မာသော ရွှေ့ကွက်။",
+    "needsReview": true
   },
   "explain.detail.backRank": {
-    "text": ""
+    "text": "သင့်ဘုရင်ရှေ့ရှိ နယ်များက ဘုရင် ထွက်ပြေးရာလမ်းကို ပိတ်ထားသည်။ ယင်းတို့ထဲမှ တစ်ခုကို စောစောက ရွှေ့ထားခဲ့လျှင် ဘုရင် ပြေးစရာ အကွက် ရှိခဲ့မည်။",
+    "needsReview": true
   },
   "explain.detail.weakensShield": {
-    "text": ""
+    "text": "ရဲတိုက်ဝင်ထားသော ဘုရင်ရှေ့ရှိ နယ်ကို ရွှေ့လိုက်လျှင် ပြိုင်ဘက် အသုံးချနိုင်မည့် ဟာကွက်များ ကျန်ခဲ့သည်။",
+    "needsReview": true
   },
   "explain.detail.losesCastling": {
-    "text": ""
+    "text": "ဤအရုပ်ကို ရွှေ့ခြင်းဖြင့် ရဲတိုက်ဝင်ခွင့် ဆုံးရှုံးသဖြင့် သင့်ဘုရင် အလယ်တွင် ပိတ်မိနေနိုင်သည်။",
+    "needsReview": true
   },
   "explain.detail.earlyQueen": {
-    "text": ""
+    "text": "ဘုရင်မကို စောစီးစွာ ထုတ်လိုက်လျှင် ပြိုင်ဘက်က ၎င်း၏ အရုပ်များကို ထုတ်ရင်း ဘုရင်မကို တိုက်နိုင်သည်။",
+    "needsReview": true
   },
   "explain.detail.bestWas": {
     "text": "{best} က ပိုကောင်းသည်။",
     "needsReview": true
   },
   "explain.detail.line": {
-    "text": "အင်ဂျင်က မျှော်လင့်ထားသည့် အကွက်များ: {line}",
+    "text": "အင်ဂျင်က မျှော်လင့်ထားသည့် ရွှေ့ကွက်များ: {line}",
     "needsReview": true
   },
   "explain.moreDetail": {
@@ -406,7 +452,8 @@
     "needsReview": true
   },
   "explain.detail.alsoAttacked": {
-    "text": ""
+    "text": "ထို့နောက် {square} ရှိ သင့် {piece} လည်း တိုက်ခိုက်ခံရမည်။",
+    "needsReview": true
   },
   "play.title": {
     "text": "ကွန်ပျူတာနှင့် ကစားရန်",
@@ -425,13 +472,16 @@
     "needsReview": true
   },
   "play.levelHelp": {
-    "text": ""
+    "text": "အဆင့် 1 သည် လုံးဝ အစပြုသူများအတွက် ဖြစ်သည်။ အဆင့် 8 သည် အလွန် အားကောင်းသည်။",
+    "needsReview": true
   },
   "play.warnBlunders": {
-    "text": ""
+    "text": "အကြီးအကျယ် အမှား မလုပ်မီ သတိပေးပါ",
+    "needsReview": true
   },
   "play.warnBlundersHelp": {
-    "text": ""
+    "text": "သင့်ရွှေ့ကွက်ကို မရွှေ့မီ နည်းပြက စစ်ဆေးပြီး နောက်ပြန်ယူခွင့် ပေးသည်။",
+    "needsReview": true
   },
   "play.start": {
     "text": "ပွဲ စတင်ရန်",
@@ -446,21 +496,24 @@
     "needsReview": true
   },
   "play.checking": {
-    "text": ""
+    "text": "သင့်ရွှေ့ကွက်ကို စစ်ဆေးနေသည်…",
+    "needsReview": true
   },
   "play.hint": {
     "text": "အရိပ်အမြွက်",
     "needsReview": true
   },
   "play.showMove": {
-    "text": ""
+    "text": "ရွှေ့ကွက်ကို ပြရန်",
+    "needsReview": true
   },
   "play.takeback": {
     "text": "နောက်ပြန်ရန်",
     "needsReview": true
   },
   "play.resign": {
-    "text": ""
+    "text": "အရှုံးပေးရန်",
+    "needsReview": true
   },
   "play.newGame": {
     "text": "ပွဲသစ်",
@@ -475,10 +528,12 @@
     "needsReview": true
   },
   "play.lost": {
-    "text": ""
+    "text": "ဤပွဲတွင် သင် ရှုံးသွားသည်။ ဘာဖြစ်ခဲ့သည်ကို သိရန် ပြန်လည်သုံးသပ်ပါ။",
+    "needsReview": true
   },
   "play.drawn": {
-    "text": ""
+    "text": "ပွဲ သရေ ကျသည်။",
+    "needsReview": true
   },
   "play.you": {
     "text": "သင်",
@@ -489,84 +544,104 @@
     "needsReview": true
   },
   "play.warning.title": {
-    "text": ""
+    "text": "သတိ- ဤရွှေ့ကွက်သည် အကြီးအကျယ် အမှား ဖြစ်ပုံရသည်",
+    "needsReview": true
   },
   "play.warning.takeBack": {
     "text": "နောက်ပြန်ယူရန်",
     "needsReview": true
   },
   "play.warning.playAnyway": {
-    "text": ""
+    "text": "မည်သို့ပင်ဖြစ်စေ ရွှေ့မည်",
+    "needsReview": true
   },
   "play.promote": {
-    "text": ""
+    "text": "ရာထူးတိုးရန်:",
+    "needsReview": true
   },
   "hint.mate": {
-    "text": ""
+    "text": "တစ်ကွက်တည်းဖြင့် ချက်မိ ပေးနိုင်သည်။ ရှာနိုင်မလား။",
+    "needsReview": true
   },
   "hint.underAttack": {
-    "text": ""
+    "text": "{square} ရှိ သင့် {piece} တိုက်ခိုက်ခံနေရသည်။ ဘေးကင်းအောင် ထားပါ။",
+    "needsReview": true
   },
   "hint.fork": {
-    "text": ""
+    "text": "အရုပ် နှစ်ခုကို တစ်ပြိုင်နက် တိုက်နိုင်သော ရွှေ့ကွက်ကို ရှာပါ။",
+    "needsReview": true
   },
   "hint.freePiece": {
-    "text": ""
+    "text": "ပြိုင်ဘက်၏ အရုပ်တစ်ခုကို ကာကွယ်မထားပါ။ စားနိုင်မလား။",
+    "needsReview": true
   },
   "hint.pin": {
-    "text": ""
+    "text": "ချုပ်ထားနိုင်သည့် ရွှေ့ကွက်ကို ရှာပါ- နောက်တွင် ပိုတန်ဖိုးကြီးသော အရုပ်ရှိသည့် အရုပ်ကို တိုက်ပါ။",
+    "needsReview": true
   },
   "hint.threat": {
-    "text": ""
+    "text": "ချက်မိ ပေးရန် ခြိမ်းခြောက်နိုင်သော ရွှေ့ကွက်ကို ရှာပါ။",
+    "needsReview": true
   },
   "hint.castle": {
-    "text": ""
+    "text": "သင့်ဘုရင်ကို လုံခြုံရာသို့ ပို့ရန် စဉ်းစားပါ။",
+    "needsReview": true
   },
   "hint.check": {
-    "text": ""
+    "text": "အသုံးဝင်သော ချက်ကို ရှာပါ။",
+    "needsReview": true
   },
   "hint.develop": {
-    "text": ""
+    "text": "နောက်ထပ် အရုပ်တစ်ခုကို ကစားပွဲထဲ ထုတ်ပါ။",
+    "needsReview": true
   },
   "hint.center": {
-    "text": ""
+    "text": "အလယ်ကွက်များအတွက် ယှဉ်ပြိုင်ပါ။",
+    "needsReview": true
   },
   "hint.capture": {
-    "text": ""
+    "text": "စားနိုင်သော အရုပ်များကို ကြည့်ပါ။",
+    "needsReview": true
   },
   "hint.general": {
-    "text": ""
+    "text": "ချက်၊ စားကွက်နှင့် ခြိမ်းခြောက်မှုများကို အရင်ကြည့်ပါ၊ ထို့နောက် အားအနည်းဆုံး အရုပ်ကို ပိုကောင်းသော နေရာသို့ ရွှေ့ပါ။",
+    "needsReview": true
   },
   "lessons.title": {
     "text": "သင်ခန်းစာများ",
     "needsReview": true
   },
   "lessons.subtitle": {
-    "text": ""
+    "text": "ပွဲတိုလေး တစ်ခုစီက အယူအဆ တစ်ခုစီကို သင်ပေးသည်။ နောက်သင်ခန်းစာကို ဖွင့်ရန် လက်ရှိ သင်ခန်းစာကို ပြီးအောင် လုပ်ပါ။",
+    "needsReview": true
   },
   "lessons.done": {
     "text": "ပြီးပါပြီ",
     "needsReview": true
   },
   "lessons.locked": {
-    "text": ""
+    "text": "ဤသင်ခန်းစာကို ဖွင့်ရန် ယခင် သင်ခန်းစာကို အရင် ပြီးအောင် လုပ်ပါ။",
+    "needsReview": true
   },
   "lessons.progress": {
-    "text": ""
+    "text": "{total} ခုအနက် {done} ခု ပြီးပါပြီ",
+    "needsReview": true
   },
   "lesson.yourMove": {
     "text": "သင့်အလှည့်",
     "needsReview": true
   },
   "lesson.opponentThinking": {
-    "text": ""
+    "text": "ပြိုင်ဘက် ပြန်ရွှေ့နေသည်…",
+    "needsReview": true
   },
   "lesson.hint": {
     "text": "အရိပ်အမြွက်",
     "needsReview": true
   },
   "lesson.showMove": {
-    "text": ""
+    "text": "ရွှေ့ကွက်ကို ပြရန်",
+    "needsReview": true
   },
   "lesson.tryAgain": {
     "text": "ထပ်ကြိုးစားပါ",
@@ -577,49 +652,60 @@
     "needsReview": true
   },
   "lesson.passed": {
-    "text": ""
+    "text": "သင်ခန်းစာ ပြီးဆုံးပါပြီ!",
+    "needsReview": true
   },
   "lesson.next": {
     "text": "နောက်သင်ခန်းစာ",
     "needsReview": true
   },
   "lesson.all": {
-    "text": ""
+    "text": "သင်ခန်းစာ အားလုံး",
+    "needsReview": true
   },
   "lesson.goal": {
-    "text": ""
+    "text": "ပန်းတိုင်",
+    "needsReview": true
   },
   "lesson.notFound": {
-    "text": ""
+    "text": "ဤသင်ခန်းစာ မရှိပါ။",
+    "needsReview": true
   },
   "concept.lessons": {
     "text": "သင်ခန်းစာများ",
     "needsReview": true
   },
   "concept.noLessons": {
-    "text": ""
+    "text": "ဤအယူအဆအတွက် သင်ခန်းစာ မရှိသေးပါ။",
+    "needsReview": true
   },
   "home.next.heading": {
-    "text": ""
+    "text": "နောက်ထပ် လေ့လာရန်",
+    "needsReview": true
   },
   "recommend.weakness": {
-    "text": ""
+    "text": "သင့်အမှား {count} ခုတွင် {concept} ပါဝင်နေသည်။",
+    "needsReview": true
   },
   "recommend.nextLesson": {
-    "text": ""
+    "text": "သင်ခန်းစာ အစဉ်တွင် နောက်တစ်ခု",
+    "needsReview": true
   },
   "recommend.practise": {
-    "text": ""
+    "text": "လေ့ကျင့်ရန်",
+    "needsReview": true
   },
   "recommend.readConcept": {
-    "text": ""
+    "text": "ဖတ်ရှုရန်",
+    "needsReview": true
   },
   "recommend.start": {
     "text": "စတင်ရန်",
     "needsReview": true
   },
   "graph.viewLabel": {
-    "text": ""
+    "text": "ကွန်ရက် မြင်ကွင်း",
+    "needsReview": true
   },
   "graph.view2d": {
     "text": "2D"
@@ -628,18 +714,23 @@
     "text": "3D"
   },
   "graph.hint3d": {
-    "text": ""
+    "text": "ကွန်ရက်ကို လှည့်ရန် ဆွဲပါ။ ချဲ့ချုံ့ရန် လက်ချောင်းဖြင့် ဆွဲဆန့်ပါ သို့မဟုတ် လှိမ့်ပါ။ ဖွင့်ရန် အစက်ကို နှိပ်ပါ။",
+    "needsReview": true
   },
   "graph.learned": {
-    "text": ""
+    "text": "လေ့လာပြီး",
+    "needsReview": true
   },
   "graph.weak": {
-    "text": ""
+    "text": "လေ့ကျင့်ရန် လိုသည်",
+    "needsReview": true
   },
   "theme.toDark": {
-    "text": ""
+    "text": "အမှောင် မုဒ်သို့ ပြောင်းရန်",
+    "needsReview": true
   },
   "theme.toLight": {
-    "text": ""
+    "text": "အလင်း မုဒ်သို့ ပြောင်းရန်",
+    "needsReview": true
   }
 }

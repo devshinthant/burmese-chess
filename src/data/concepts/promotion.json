@@ -4,7 +4,8 @@
   "category": "rules",
   "summary": {
     "en": "A pawn that reaches the last rank is replaced by a queen, rook, bishop or knight of the same colour. Players choose a queen almost every time.",
-    "my": ""
+    "my": "နောက်ဆုံးတန်းသို့ ရောက်သော နယ်ကို အရောင်တူ ဘုရင်မ၊ ရဲတိုက်၊ ဘိရှော့ သို့မဟုတ် မြင်းဖြင့် အစားထိုးခြင်း ဖြစ်သည်။ ကစားသမားများသည် အမြဲနီးပါး ဘုရင်မကို ရွေးကြသည်။",
+    "needsReview": true
   },
   "prerequisites": [
     "piece-movement"

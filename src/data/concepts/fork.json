@@ -4,7 +4,8 @@
   "category": "tactics",
   "summary": {
     "en": "One piece attacks two or more enemy pieces at the same time, so the opponent can save only one. Knights are famous for forks.",
-    "my": ""
+    "my": "အရုပ်တစ်ခုက ပြိုင်ဘက် အရုပ် နှစ်ခု သို့မဟုတ် ထို့ထက်ပိုသော အရုပ်များကို တစ်ပြိုင်နက် တိုက်ခိုက်သဖြင့် ပြိုင်ဘက်သည် တစ်ခုကိုသာ ကယ်နိုင်သည်။ မြင်းသည် နှစ်ဖက်တိုက်ရာတွင် နာမည်ကြီးသည်။",
+    "needsReview": true
   },
   "prerequisites": [
     "tactic"

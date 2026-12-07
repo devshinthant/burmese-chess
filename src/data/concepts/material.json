@@ -4,7 +4,8 @@
   "category": "strategy",
   "summary": {
     "en": "The value of the pieces each side has. A common guide: pawn 1, knight 3, bishop 3, rook 5, queen 9. Being ahead in material usually means being ahead in the game.",
-    "my": ""
+    "my": "ဘက်တစ်ဖက်စီတွင် ရှိသော အရုပ်များ၏ တန်ဖိုး ဖြစ်သည်။ အသုံးများသော လမ်းညွှန်- နယ် 1၊ မြင်း 3၊ ဘိရှော့ 3၊ ရဲတိုက် 5၊ ဘုရင်မ 9။ အရုပ်အင်အား သာလျှင် များသောအားဖြင့် ပွဲတွင် သာနေသည်ဟု ဆိုလိုသည်။",
+    "needsReview": true
   },
   "prerequisites": [
     "capture"

@@ -4,11 +4,13 @@
   "level": "beginner",
   "title": {
     "en": "Keep your pieces safe",
-    "my": ""
+    "my": "သင့်အရုပ်များကို ဘေးကင်းအောင် ထားပါ",
+    "needsReview": true
   },
   "instructions": {
     "en": "The black rook attacks your knight on e5. Save it: move it to a safe square, or protect it with a pawn. Then keep all your pieces safe for one more move.",
-    "my": ""
+    "my": "အမည်း ရဲတိုက်က e5 ရှိ သင့်မြင်းကို တိုက်နေသည်။ ၎င်းကို ကယ်ပါ- ဘေးကင်းသော အကွက်သို့ ရွှေ့ပါ သို့မဟုတ် နယ်ဖြင့် ကာကွယ်ပါ။ ထို့နောက် နောက်ထပ် ရွှေ့ကွက် တစ်ကွက်အထိ သင့်အရုပ် အားလုံးကို ဘေးကင်းအောင် ထားပါ။",
+    "needsReview": true
   },
   "startFen": "4r1k1/5ppp/8/4N3/8/8/3P1P1P/6K1 w - - 0 1",
   "playerColor": "white",
@@ -22,11 +24,13 @@
   "hints": [
     {
       "en": "Which of your pawns could stand next to the knight to protect it?",
-      "my": ""
+      "my": "သင့်နယ်များထဲမှ မည်သည့်နယ်က မြင်းဘေးတွင် ရပ်၍ ကာကွယ်ပေးနိုင်သလဲ။",
+      "needsReview": true
     },
     {
       "en": "A pawn on d4 or f4 would protect the knight on e5.",
-      "my": ""
+      "my": "d4 သို့မဟုတ် f4 ရှိ နယ်က e5 ရှိ မြင်းကို ကာကွယ်ပေးမည်။",
+      "needsReview": true
     }
   ],
   "success": {
@@ -39,11 +43,13 @@
   "feedback": {
     "onGoodMove": {
       "en": "Your pieces are safe. Watch what the computer attacks next.",
-      "my": ""
+      "my": "သင့်အရုပ်များ ဘေးကင်းပါသည်။ ကွန်ပျူတာ နောက်တစ်ခါ ဘာကို တိုက်မည်ကို စောင့်ကြည့်ပါ။",
+      "needsReview": true
     },
     "onWrongMove": {
       "en": "You lost material. Look at which black pieces attack yours before you move.",
-      "my": ""
+      "my": "အရုပ် ဆုံးရှုံးသွားသည်။ မရွှေ့မီ မည်သည့် အမည်း အရုပ်များက သင့်အရုပ်များကို တိုက်နေသည်ကို ကြည့်ပါ။",
+      "needsReview": true
     }
   },
   "next": [
