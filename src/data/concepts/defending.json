@@ -8,7 +8,8 @@
     "needsReview": true
   },
   "prerequisites": [
-    "capture"
+    "capture",
+    "threat"
   ],
   "relatedLessons": [
     "lesson-defending-01"

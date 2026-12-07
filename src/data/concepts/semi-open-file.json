@@ -8,7 +8,8 @@
     "needsReview": true
   },
   "prerequisites": [
-    "open-file"
+    "open-file",
+    "pawn-structure"
   ],
   "relatedLessons": [],
   "examples": []

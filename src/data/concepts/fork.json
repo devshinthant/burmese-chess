@@ -8,7 +8,8 @@
     "needsReview": true
   },
   "prerequisites": [
-    "tactic"
+    "tactic",
+    "check"
   ],
   "relatedLessons": [
     "lesson-fork-01",

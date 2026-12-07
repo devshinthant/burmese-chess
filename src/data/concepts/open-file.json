@@ -8,7 +8,8 @@
     "needsReview": true
   },
   "prerequisites": [
-    "piece-activity"
+    "piece-activity",
+    "pawn-structure"
   ],
   "relatedLessons": [],
   "examples": []

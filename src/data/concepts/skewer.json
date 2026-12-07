@@ -8,7 +8,9 @@
     "needsReview": true
   },
   "prerequisites": [
-    "pin"
+    "pin",
+    "check",
+    "material"
   ],
   "relatedLessons": [
     "lesson-skewer-01"

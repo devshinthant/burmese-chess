@@ -9,7 +9,8 @@
   },
   "prerequisites": [
     "checkmate",
-    "pawn-shield"
+    "pawn-shield",
+    "tactic"
   ],
   "relatedLessons": [
     "lesson-back-rank-mate-01"

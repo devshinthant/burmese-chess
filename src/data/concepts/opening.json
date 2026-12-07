@@ -10,7 +10,8 @@
   "prerequisites": [
     "development",
     "center-control",
-    "king-safety"
+    "king-safety",
+    "castling"
   ],
   "relatedLessons": [],
   "examples": []

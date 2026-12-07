@@ -10,7 +10,9 @@
   "prerequisites": [
     "opening",
     "tactic",
-    "pawn-structure"
+    "pawn-structure",
+    "king-safety",
+    "piece-activity"
   ],
   "relatedLessons": [],
   "examples": []
