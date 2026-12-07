@@ -63,3 +63,30 @@ export function LightbulbIcon({ className = '' }: { className?: string }) {
     </svg>
   )
 }
+
+export function ShieldIcon({ className = '' }: { className?: string }) {
+  return (
+    <svg {...base} className={className}>
+      <path d="M12 3 4.5 6v5.5c0 4.6 3.1 8.3 7.5 9.5 4.4-1.2 7.5-4.9 7.5-9.5V6z" />
+      <path d="m8.8 12.2 2.2 2.2 4.2-4.4" />
+    </svg>
+  )
+}
+
+export function LinkIcon({ className = '' }: { className?: string }) {
+  return (
+    <svg {...base} className={className}>
+      <path d="M10 14a4.5 4.5 0 0 0 6.4 0l3-3a4.5 4.5 0 0 0-6.4-6.4l-1 1" />
+      <path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3 3a4.5 4.5 0 0 0 6.4 6.4l1-1" />
+    </svg>
+  )
+}
+
+export function HistoryIcon({ className = '' }: { className?: string }) {
+  return (
+    <svg {...base} className={className}>
+      <path d="M3.5 12a8.5 8.5 0 1 0 2.5-6" />
+      <path d="M3 4v4h4M12 8v4l3 2" />
+    </svg>
+  )
+}

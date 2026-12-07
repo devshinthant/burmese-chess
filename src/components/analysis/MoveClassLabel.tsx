@@ -25,12 +25,13 @@ export function MoveClassDot({ cls }: { cls: MoveClass }) {
   return <span className="inline-block size-2.5 shrink-0 rounded-full" style={{ background: MOVE_CLASS_COLOR[cls] }} aria-hidden="true" />
 }
 
-/** Outline badge with the label in words, for beginners. */
+/** Solid round marker with the symbol, then the label in words (for beginners) in the class colour. */
 export function MoveClassLabel({ cls }: { cls: MoveClass }) {
   const { lang } = useLang()
+  const color = MOVE_CLASS_COLOR[cls]
   return (
-    <span className="inline-flex items-center gap-1.5 rounded-md border border-border px-2 py-0.5 text-sm font-medium text-foreground">
-      <span className="font-bold" style={{ color: MOVE_CLASS_COLOR[cls] }} aria-hidden="true">
+    <span className="inline-flex items-center gap-2 text-base font-semibold" style={{ color }}>
+      <span className="grid size-6 place-items-center rounded-full text-xs font-bold text-white" style={{ background: color }} aria-hidden="true">
         {MOVE_CLASS_SYMBOL[cls]}
       </span>
       <Rendered t={term(MOVE_CLASS_TERM[cls], lang)} />

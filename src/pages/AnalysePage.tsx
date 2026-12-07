@@ -8,6 +8,7 @@ import { SiteHeader } from '../components/SiteHeader'
 import { button } from '../components/ui/button'
 import { CARD } from '../components/ui/card'
 import { Progress } from '../components/ui/progress'
+import { ProgressRing } from '../components/ui/progress-ring'
 import { ARROW, Board, HIGHLIGHT } from '../components/board/Board'
 import { BoardNav } from '../components/board/BoardNav'
 import { EvalBar } from '../components/analysis/EvalBar'
@@ -19,6 +20,7 @@ import type { ImportedGame } from '../lib/import/types'
 import { analyseGame } from '../lib/analysis/analyseGame'
 import { parsePgn, positions, type ParsedGame } from '../lib/analysis/game'
 import { buildReports, countByClass, type PositionEval } from '../lib/analysis/report'
+import { gameAccuracy } from '../lib/analysis/accuracy'
 import { SAMPLE_PGN } from '../lib/analysis/samples'
 import { getEngine } from '../lib/engine/engine'
 import { recordGameMistakes } from '../lib/progress'
@@ -92,13 +94,22 @@ function Summary({ game, reports }: { game: ParsedGame; reports: ReturnType<type
     <div className="grid grid-cols-2 gap-3">
       {sides.map(({ color, name }) => {
         const counts = countByClass(reports, color)
+        const accuracy = gameAccuracy(reports, color)
         return (
           <div key={color} className="rounded-lg border border-border p-3">
             <p className="flex items-center gap-2 text-sm font-semibold text-foreground">
               <span className={`size-3 rounded-full ring-1 ring-zinc-400 ${color === 'w' ? 'bg-white' : 'bg-zinc-900'}`} aria-hidden="true" />
               <span className="truncate">{name && name !== '?' ? name : <Rendered t={term(color === 'w' ? 'white' : 'black', lang)} />}</span>
             </p>
-            <ul className="mt-2 space-y-1 text-sm">
+            <div className="mt-3 flex flex-col items-center gap-1">
+              <ProgressRing value={(accuracy ?? 0) / 100}>
+                <span className="font-mono text-lg font-bold tabular-nums text-foreground">{accuracy === null ? '–' : Math.round(accuracy)}</span>
+              </ProgressRing>
+              <span className="text-xs text-muted-foreground">
+                <T k="analyse.accuracy" />
+              </span>
+            </div>
+            <ul className="mt-3 space-y-1 border-t border-border pt-3 text-sm">
               {(['inaccuracy', 'mistake', 'blunder'] as const).map((cls) => (
                 <li key={cls} className="flex items-center justify-between gap-2">
                   <span className="flex items-center gap-2">
@@ -257,7 +268,7 @@ export default function AnalysePage() {
               {move ? (
                 <div>
                   <div className="flex flex-wrap items-center gap-3">
-                    <span className="font-mono text-lg font-semibold text-foreground">
+                    <span className="font-mono text-xl font-bold text-foreground">
                       {Math.floor(move.ply / 2) + 1}
                       {move.color === 'w' ? '.' : '…'} {move.san}
                     </span>

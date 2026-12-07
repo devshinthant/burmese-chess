@@ -40,7 +40,7 @@ _None._
 
 ## Interface text (my.json)
 
-### Draft Burmese to check (182)
+### Draft Burmese to check (189)
 
 | Key | English | Burmese |
 | --- | --- | --- |
@@ -115,6 +115,8 @@ _None._
 | `import.showGames` | Show games | ပွဲများ ပြရန် |
 | `import.loading` | Loading… | ဖွင့်နေသည်… |
 | `import.noGames` | No standard games found. | ပုံမှန် စစ်တုရင်ပွဲ မတွေ့ပါ။ |
+| `import.result.won` | Won | နိုင် |
+| `import.result.lost` | Lost | ရှုံး |
 | `import.pgnTitle` | Paste PGN instead | PGN ကို ကူးထည့်ရန် |
 | `import.openSource` | Open on {site} | {site} တွင် ဖွင့်ရန် |
 | `import.error.notALink` | Paste a link to a Chess.com or Lichess game. | Chess.com သို့မဟုတ် Lichess ပွဲ၏ လင့်ခ်ကို ကူးထည့်ပါ။ |
@@ -162,6 +164,11 @@ _None._
 | `play.yourColor` | Your colour | သင့်အရောင် |
 | `play.random` | Random | ကျပန်း |
 | `play.level` | Level {level} | အဆင့် {level} |
+| `play.chooseOpponent` | Choose your opponent | ပြိုင်ဘက်ကို ရွေးပါ |
+| `play.tier.easy` | Easy | လွယ် |
+| `play.tier.medium` | Medium | အလယ်အလတ် |
+| `play.tier.hard` | Hard | ခက် |
+| `play.tier.expert` | Expert | ကျွမ်းကျင် |
 | `play.levelHelp` | Level 1 is for complete beginners. Level 8 is very strong. | အဆင့် 1 သည် လုံးဝ အစပြုသူများအတွက် ဖြစ်သည်။ အဆင့် 8 သည် အလွန် အားကောင်းသည်။ |
 | `play.warnBlunders` | Warn me before a blunder | Blunder မလုပ်မီ သတိပေးပါ |
 | `play.warnBlundersHelp` | Before your move is played, the coach checks it and lets you take it back. | သင့် Move ကို မရွှေ့မီ နည်းပြက စစ်ဆေးပြီး နောက်ပြန်ယူခွင့် ပေးသည်။ |

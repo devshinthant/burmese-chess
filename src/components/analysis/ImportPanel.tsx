@@ -1,7 +1,7 @@
 import { useState, type FormEvent } from 'react'
-import { translate, type MessageKey } from '../../i18n'
+import { term, translate, type Lang, type MessageKey } from '../../i18n'
 import { useLang } from '../../i18n/I18nProvider'
-import { T } from '../../i18n/T'
+import { Rendered, T } from '../../i18n/T'
 import { findChessComGame, recentChessComGames } from '../../lib/import/chesscom'
 import { fetchLichessGame, recentLichessGames } from '../../lib/import/lichess'
 import { parseGameLink } from '../../lib/import/links'
@@ -9,6 +9,7 @@ import { ImportError, type ImportedGame, type Site } from '../../lib/import/type
 import { updateSettings, useSettings } from '../../lib/settings'
 import { button } from '../ui/button'
 import { CARD } from '../ui/card'
+import { HistoryIcon, LinkIcon } from '../icons'
 
 const SITE_LABEL: Record<Site, string> = { 'chess.com': 'Chess.com', lichess: 'Lichess' }
 
@@ -18,8 +19,7 @@ function errorKey(e: unknown): MessageKey {
 
 const card = `${CARD} p-6`
 const input =
-  'h-10 w-full rounded-md border border-border bg-background px-3 text-sm shadow-xs outline-none placeholder:text-muted-foreground focus-visible:ring-2 focus-visible:ring-primary/40'
-const primary = button()
+  'h-11 w-full rounded-md border border-border bg-background px-3 text-sm shadow-xs outline-none placeholder:text-muted-foreground focus-visible:ring-2 focus-visible:ring-primary/40'
 
 function ErrorText({ k }: { k: MessageKey | null }) {
   if (!k) return null
@@ -62,27 +62,43 @@ function LinkImport({ onGame }: { onGame: (g: ImportedGame) => void }) {
   }
 
   return (
-    <form className={card} onSubmit={submit}>
-      <label htmlFor="game-link" className="font-semibold text-foreground">
-        <T k="import.linkTitle" />
-      </label>
-      <p className="mt-1 text-sm text-muted-foreground">
-        <T k="import.linkHelp" />
-      </p>
-      <input
-        id="game-link"
-        type="url"
-        inputMode="url"
-        value={link}
-        onChange={(e) => {
-          setLink(e.target.value)
-          setError(null)
-        }}
-        placeholder="https://www.chess.com/game/live/…"
-        className={`${input} mt-3`}
-      />
+    <form
+      className={card}
+      onSubmit={submit}
+    >
+      <div className="flex items-start gap-3">
+        <span className="grid size-10 shrink-0 place-items-center rounded-lg border border-border bg-muted text-foreground">
+          <LinkIcon className="size-5" />
+        </span>
+        <div className="min-w-0">
+          <label htmlFor="game-link" className="text-lg font-bold text-foreground">
+            <T k="import.linkTitle" />
+          </label>
+          <p className="mt-0.5 text-sm text-muted-foreground">
+            <T k="import.linkHelp" />
+          </p>
+        </div>
+      </div>
+      <div className="mt-4 flex flex-col gap-2 sm:flex-row">
+        <input
+          id="game-link"
+          type="url"
+          inputMode="url"
+          value={link}
+          onChange={(e) => {
+            setLink(e.target.value)
+            setError(null)
+          }}
+          placeholder="https://www.chess.com/game/live/…"
+          className={`${input} h-12 text-base`}
+        />
+        <button type="submit" disabled={busy} className={`${button({ size: 'lg' })} h-12 font-semibold`}>
+          {busy ? translate('import.loading', lang).text : translate('analyse.start', lang).text}
+          {!busy && <span aria-hidden="true">→</span>}
+        </button>
+      </div>
       {needsUsername && (
-        <div className="mt-3">
+        <div className="mt-4 rounded-lg border border-border bg-background/70 p-3">
           <label htmlFor="link-username" className="text-sm font-medium text-foreground">
             <T k="import.usernameForLink" />
           </label>
@@ -101,9 +117,6 @@ function LinkImport({ onGame }: { onGame: (g: ImportedGame) => void }) {
         </div>
       )}
       <ErrorText k={error} />
-      <button type="submit" disabled={busy} className={`${primary} mt-4`}>
-        {busy ? translate('import.loading', lang).text : translate('analyse.start', lang).text}
-      </button>
     </form>
   )
 }
@@ -147,23 +160,26 @@ function RecentGames({ onGame }: { onGame: (g: ImportedGame) => void }) {
 
   return (
     <div className={card}>
-      <h2 className="font-semibold text-foreground">
-        <T k="import.recentTitle" />
-      </h2>
-      <div role="group" className="mt-3 inline-flex h-10 items-center rounded-lg bg-muted p-1">
-        {(['chess.com', 'lichess'] as const).map((s) => (
-          <button
-            key={s}
-            type="button"
-            aria-pressed={site === s}
-            onClick={() => switchSite(s)}
-            className={`h-8 rounded-md px-3 text-sm font-medium ${site === s ? 'bg-background text-foreground shadow-xs' : 'text-muted-foreground hover:text-foreground'}`}
-          >
-            {SITE_LABEL[s]}
-          </button>
-        ))}
+      <div className="flex flex-wrap items-center justify-between gap-3">
+        <h2 className="flex items-center gap-2 font-semibold text-foreground">
+          <HistoryIcon className="size-5 text-primary" />
+          <T k="import.recentTitle" />
+        </h2>
+        <div role="group" className="inline-flex h-10 items-center rounded-lg bg-muted p-1">
+          {(['chess.com', 'lichess'] as const).map((s) => (
+            <button
+              key={s}
+              type="button"
+              aria-pressed={site === s}
+              onClick={() => switchSite(s)}
+              className={`h-8 rounded-md px-3 text-sm font-medium ${site === s ? 'bg-background text-foreground shadow-xs' : 'text-muted-foreground hover:text-foreground'}`}
+            >
+              {SITE_LABEL[s]}
+            </button>
+          ))}
+        </div>
       </div>
-      <form onSubmit={submit} className="mt-3 flex flex-col gap-2 sm:flex-row">
+      <form onSubmit={submit} className="mt-4 flex flex-col gap-2 sm:flex-row">
         <input
           aria-label={translate('import.username', lang).text}
           placeholder={translate('import.username', lang).text}
@@ -174,7 +190,7 @@ function RecentGames({ onGame }: { onGame: (g: ImportedGame) => void }) {
           spellCheck={false}
           className={input}
         />
-        <button type="submit" disabled={busy || !username.trim()} className={primary}>
+        <button type="submit" disabled={busy || !username.trim()} className={`${button({ variant: 'outline' })} h-11`}>
           {busy ? translate('import.loading', lang).text : translate('import.showGames', lang).text}
         </button>
       </form>
@@ -185,30 +201,41 @@ function RecentGames({ onGame }: { onGame: (g: ImportedGame) => void }) {
         </p>
       )}
       {games && games.length > 0 && (
-        <ul className="mt-3 divide-y divide-border overflow-hidden rounded-lg border border-border">
+        <ul className="mt-4 space-y-2">
           {games.map((g) => {
             const iAmWhite = g.white.toLowerCase() === me
-            const won = (iAmWhite && g.result === '1-0') || (!iAmWhite && g.result === '0-1')
-            const lost = (iAmWhite && g.result === '0-1') || (!iAmWhite && g.result === '1-0')
+            const iAmBlack = g.black.toLowerCase() === me
+            const outcome: Outcome =
+              g.result === '½-½' ? 'drawn' : (iAmWhite && g.result === '1-0') || (iAmBlack && g.result === '0-1') ? 'won' : 'lost'
+            const color = OUTCOME_COLOR[outcome]
             return (
               <li key={g.id}>
-                <button type="button" onClick={() => onGame(g)} className="flex min-h-14 w-full items-center gap-3 px-3 py-2 text-left hover:bg-muted/60">
+                <button
+                  type="button"
+                  onClick={() => onGame(g)}
+                  className="flex min-h-16 w-full items-center gap-3 rounded-lg border border-border bg-background px-3 py-2 text-left transition-colors hover:bg-muted/60"
+                >
                   <span
-                    className={`grid size-8 shrink-0 place-items-center rounded-md border font-mono text-xs font-bold ${
-                      won ? 'border-primary/30 bg-primary-soft text-primary' : lost ? 'border-destructive/30 bg-destructive-soft text-destructive' : 'border-border bg-muted text-muted-foreground'
-                    }`}
+                    className="grid min-w-14 shrink-0 place-items-center rounded-lg px-2 py-1 text-xs font-bold"
+                    style={{ color, background: `color-mix(in srgb, ${color} 14%, transparent)` }}
                   >
-                    {g.result === '½-½' ? '½' : won ? '1' : '0'}
+                    <Rendered t={outcomeLabel(outcome, lang)} />
                   </span>
                   <span className="min-w-0 flex-1">
-                    <span className="block truncate text-sm font-medium text-foreground" lang="en">
-                      {g.white} – {g.black}
+                    <span className="flex items-center gap-1.5 text-sm text-foreground" lang="en">
+                      <span className="size-2.5 shrink-0 rounded-full bg-white ring-1 ring-zinc-400" aria-hidden="true" />
+                      <span className={`truncate ${iAmWhite ? 'font-bold' : ''}`}>{g.white}</span>
                     </span>
-                    <span className="block text-sm text-muted-foreground">
-                      {date.format(g.date)} · <span lang="en">{g.speed}</span>
+                    <span className="flex items-center gap-1.5 text-sm text-foreground" lang="en">
+                      <span className="size-2.5 shrink-0 rounded-full bg-zinc-900 ring-1 ring-zinc-400" aria-hidden="true" />
+                      <span className={`truncate ${iAmBlack ? 'font-bold' : ''}`}>{g.black}</span>
                     </span>
                   </span>
-                  <span aria-hidden="true" className="text-muted-foreground">›</span>
+                  <span className="hidden shrink-0 text-right text-xs text-muted-foreground sm:block">
+                    <span className="block">{date.format(g.date)}</span>
+                    <span className="block capitalize" lang="en">{g.speed}</span>
+                  </span>
+                  <span aria-hidden="true" className="text-lg text-muted-foreground">›</span>
                 </button>
               </li>
             )
@@ -219,13 +246,20 @@ function RecentGames({ onGame }: { onGame: (g: ImportedGame) => void }) {
   )
 }
 
+type Outcome = 'won' | 'lost' | 'drawn'
+const OUTCOME_COLOR: Record<Outcome, string> = { won: '#059669', lost: '#dc2626', drawn: '#71717a' }
+
+function outcomeLabel(outcome: Outcome, lang: Lang) {
+  return outcome === 'drawn' ? term('draw', lang) : translate(outcome === 'won' ? 'import.result.won' : 'import.result.lost', lang)
+}
+
 export function ImportPanel({ onGame, pgnInput }: { onGame: (g: ImportedGame) => void; pgnInput: React.ReactNode }) {
   return (
     <div className="space-y-4">
       <LinkImport onGame={onGame} />
       <RecentGames onGame={onGame} />
       <details className={`${card} group`}>
-        <summary className="cursor-pointer list-none font-semibold text-foreground">
+        <summary className="cursor-pointer list-none font-semibold text-muted-foreground hover:text-foreground">
           <span className="mr-2 inline-block transition-transform group-open:rotate-90" aria-hidden="true">›</span>
           <T k="import.pgnTitle" />
         </summary>

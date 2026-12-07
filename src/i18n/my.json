@@ -211,6 +211,9 @@
     "text": "အနှစ်ချုပ်",
     "needsReview": true
   },
+  "analyse.accuracy": {
+    "text": "Accuracy"
+  },
   "analyse.startPosition": {
     "text": "စတင်နေရာ",
     "needsReview": true
@@ -281,6 +284,14 @@
   },
   "import.noGames": {
     "text": "ပုံမှန် စစ်တုရင်ပွဲ မတွေ့ပါ။",
+    "needsReview": true
+  },
+  "import.result.won": {
+    "text": "နိုင်",
+    "needsReview": true
+  },
+  "import.result.lost": {
+    "text": "ရှုံး",
     "needsReview": true
   },
   "import.pgnTitle": {
@@ -469,6 +480,29 @@
   },
   "play.level": {
     "text": "အဆင့် {level}",
+    "needsReview": true
+  },
+  "play.vs": {
+    "text": "VS"
+  },
+  "play.chooseOpponent": {
+    "text": "ပြိုင်ဘက်ကို ရွေးပါ",
+    "needsReview": true
+  },
+  "play.tier.easy": {
+    "text": "လွယ်",
+    "needsReview": true
+  },
+  "play.tier.medium": {
+    "text": "အလယ်အလတ်",
+    "needsReview": true
+  },
+  "play.tier.hard": {
+    "text": "ခက်",
+    "needsReview": true
+  },
+  "play.tier.expert": {
+    "text": "ကျွမ်းကျင်",
     "needsReview": true
   },
   "play.levelHelp": {

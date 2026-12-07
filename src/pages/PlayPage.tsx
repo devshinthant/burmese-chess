@@ -5,7 +5,8 @@ import { term, translate } from '../i18n'
 import { useLang } from '../i18n/I18nProvider'
 import { Rendered, T } from '../i18n/T'
 import { SiteHeader } from '../components/SiteHeader'
-import { LightbulbIcon } from '../components/icons'
+import { LightbulbIcon, ShieldIcon } from '../components/icons'
+import { OpponentAvatar, StrengthBars, tierOf } from '../components/play/Opponent'
 import { button } from '../components/ui/button'
 import { CARD } from '../components/ui/card'
 import { ExplanationView } from '../components/analysis/ExplanationView'
@@ -29,67 +30,135 @@ const CHECK_DEPTH = 10
 const HINT_DEPTH = 12
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms))
 
+const COLOR_GLYPH = { w: '♔', b: '♚', random: '♔♚' } as const
+
+/** Game-lobby setup: you vs the computer, your colour, the opponent's level, and the blunder guard. */
 function Setup({ onStart }: { onStart: (color: Color, level: Level, warn: boolean) => void }) {
   const { lang } = useLang()
   const [color, setColor] = useState<'w' | 'b' | 'random'>('w')
   const [level, setLevel] = useState<Level>(1)
   const [warn, setWarn] = useState(true)
-  const choice = (active: boolean) =>
-    `h-10 flex-1 rounded-md px-3 text-sm font-medium transition-colors ${active ? 'bg-background text-foreground shadow-xs' : 'text-muted-foreground hover:text-foreground'}`
+  const tier = tierOf(level)
+  const colorLabel = (c: 'w' | 'b' | 'random') =>
+    c === 'random' ? translate('play.random', lang) : term(c === 'w' ? 'white' : 'black', lang)
 
   return (
-    <div className={`${CARD} mx-auto max-w-lg space-y-6 p-6`}>
-      <fieldset>
-        <legend className="mb-2 text-sm font-semibold text-foreground">
-          <T k="play.yourColor" />
-        </legend>
-        <div className="flex gap-1 rounded-lg bg-muted p-1">
-          <button type="button" className={choice(color === 'w')} onClick={() => setColor('w')}>
-            <Rendered t={term('white', lang)} />
-          </button>
-          <button type="button" className={choice(color === 'b')} onClick={() => setColor('b')}>
-            <Rendered t={term('black', lang)} />
-          </button>
-          <button type="button" className={choice(color === 'random')} onClick={() => setColor('random')}>
-            <T k="play.random" />
-          </button>
-        </div>
-      </fieldset>
-      <div>
-        <label htmlFor="level" className="text-sm font-semibold text-foreground">
-          <T k="play.level" params={{ level }} />
-        </label>
-        <input
-          id="level"
-          type="range"
-          min={1}
-          max={LEVELS.length}
-          value={level}
-          onChange={(e) => setLevel(Number(e.target.value) as Level)}
-          className="mt-3 w-full accent-primary"
-        />
-        <p className="mt-1 text-sm text-muted-foreground">
-          <T k="play.levelHelp" />
-        </p>
-      </div>
-      <label className="flex cursor-pointer items-start gap-3">
-        <input type="checkbox" checked={warn} onChange={(e) => setWarn(e.target.checked)} className="mt-0.5 size-4 accent-primary" />
-        <span>
+    <div className={`${CARD} mx-auto max-w-2xl overflow-hidden`}>
+      {/* Matchup banner */}
+      <div className="flex items-center justify-around gap-4 border-b border-border bg-muted/50 px-4 py-6 sm:px-8">
+        <div className="flex min-w-0 flex-col items-center gap-2 text-center">
+          <span className="grid size-16 place-items-center rounded-full border-2 border-primary bg-primary-soft font-chess text-4xl leading-none text-foreground" aria-hidden="true">
+            {COLOR_GLYPH[color]}
+          </span>
           <span className="text-sm font-semibold text-foreground">
-            <T k="play.warnBlunders" />
+            <T k="play.you" />
           </span>
-          <span className="block text-sm text-muted-foreground">
-            <T k="play.warnBlundersHelp" />
+          <span className="text-xs text-muted-foreground">
+            <Rendered t={colorLabel(color)} />
           </span>
+        </div>
+        <span className="text-xl font-bold text-muted-foreground">
+          <T k="play.vs" />
         </span>
-      </label>
-      <button
-        type="button"
-        onClick={() => onStart(color === 'random' ? (Math.random() < 0.5 ? 'w' : 'b') : color, level, warn)}
-        className={`${button({ size: 'lg' })} w-full`}
-      >
-        {translate('play.start', lang).text}
-      </button>
+        <div className="flex min-w-0 flex-col items-center gap-2 text-center">
+          <OpponentAvatar level={level} size={64} />
+          <span className="text-sm font-semibold text-foreground">
+            <T k="play.computer" params={{ level }} />
+          </span>
+          <span className="flex items-center gap-2 text-xs font-semibold" style={{ color: tier.color }}>
+            <T k={tier.key} />
+            <StrengthBars level={level} />
+          </span>
+        </div>
+      </div>
+
+      <div className="space-y-7 p-5 sm:p-6">
+        <fieldset>
+          <legend className="mb-3 text-sm font-semibold text-foreground">
+            <T k="play.yourColor" />
+          </legend>
+          <div className="grid grid-cols-3 gap-2 sm:gap-3">
+            {(['w', 'b', 'random'] as const).map((c) => (
+              <button
+                key={c}
+                type="button"
+                aria-pressed={color === c}
+                onClick={() => setColor(c)}
+                className={`flex flex-col items-center gap-1 rounded-xl border-2 px-2 py-3 transition-colors ${
+                  color === c ? 'border-primary bg-primary-soft' : 'border-border hover:border-muted-foreground/40'
+                }`}
+              >
+                <span className="font-chess text-3xl leading-none text-foreground sm:text-4xl" aria-hidden="true">
+                  {COLOR_GLYPH[c]}
+                </span>
+                <span className="text-sm font-medium text-foreground">
+                  <Rendered t={colorLabel(c)} />
+                </span>
+              </button>
+            ))}
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend className="mb-3 text-sm font-semibold text-foreground">
+            <T k="play.chooseOpponent" />
+          </legend>
+          <div className="grid grid-cols-4 gap-2 sm:gap-3">
+            {LEVELS.map((_, i) => {
+              const l = (i + 1) as Level
+              const active = l === level
+              const { color: c } = tierOf(l)
+              return (
+                <button
+                  key={l}
+                  type="button"
+                  aria-pressed={active}
+                  aria-label={translate('play.computer', lang, { level: l }).text}
+                  onClick={() => setLevel(l)}
+                  className={`flex flex-col items-center gap-1.5 rounded-xl border-2 py-3 transition-colors ${active ? '' : 'border-border'}`}
+                  style={active ? { borderColor: c, background: `color-mix(in srgb, ${c} 10%, transparent)` } : undefined}
+                >
+                  <OpponentAvatar level={l} size={36} />
+                  <span className="font-mono text-sm font-bold tabular-nums text-foreground">{l}</span>
+                </button>
+              )
+            })}
+          </div>
+          <p className="mt-3 text-sm text-muted-foreground">
+            <T k="play.levelHelp" />
+          </p>
+        </fieldset>
+
+        <button
+          type="button"
+          role="switch"
+          aria-checked={warn}
+          onClick={() => setWarn((w) => !w)}
+          className={`flex w-full items-center gap-3 rounded-xl border-2 p-3 text-left transition-colors ${warn ? 'border-primary/50 bg-primary-soft' : 'border-border'}`}
+        >
+          <ShieldIcon className={`size-6 shrink-0 ${warn ? 'text-primary' : 'text-muted-foreground'}`} />
+          <span className="min-w-0 flex-1">
+            <span className="block text-sm font-semibold text-foreground">
+              <T k="play.warnBlunders" />
+            </span>
+            <span className="block text-sm text-muted-foreground">
+              <T k="play.warnBlundersHelp" />
+            </span>
+          </span>
+          <span className={`relative h-6 w-11 shrink-0 rounded-full transition-colors ${warn ? 'bg-primary' : 'bg-muted-foreground/40'}`} aria-hidden="true">
+            <span className={`absolute top-0.5 left-0.5 size-5 rounded-full bg-white shadow-sm transition-transform ${warn ? 'translate-x-5' : ''}`} />
+          </span>
+        </button>
+
+        <button
+          type="button"
+          onClick={() => onStart(color === 'random' ? (Math.random() < 0.5 ? 'w' : 'b') : color, level, warn)}
+          className={`${button({ size: 'lg' })} h-12 w-full text-base font-semibold`}
+        >
+          <span aria-hidden="true">▶</span>
+          {translate('play.start', lang).text}
+        </button>
+      </div>
     </div>
   )
 }
@@ -234,7 +303,7 @@ export default function PlayPage() {
     <div className="flex min-h-dvh flex-col">
       <SiteHeader wide />
       <main className="mx-auto w-full max-w-7xl flex-1 px-4 pb-10 sm:px-6 lg:px-8">
-        <h1 className="mb-6 text-2xl font-bold tracking-tight text-foreground md:text-3xl">
+        <h1 className={`mb-6 text-2xl font-bold tracking-tight text-foreground md:text-3xl ${phase === 'setup' ? 'mx-auto max-w-2xl' : ''}`}>
           <T k="play.title" />
         </h1>
         {phase === 'setup' ? (
