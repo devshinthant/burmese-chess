@@ -4,7 +4,7 @@
   "category": "strategy",
   "summary": {
     "en": "Bringing knights and bishops off their starting squares so they join the game. In the opening, develop quickly and avoid moving the same piece twice without a good reason.",
-    "my": "မြင်းနှင့် ဘိရှော့များကို ၎င်းတို့၏ စတင်နေရာမှ ထုတ်၍ ကစားပွဲထဲ ပါဝင်စေခြင်း ဖြစ်သည်။ ပွဲဦးပိုင်းတွင် အရုပ်များကို လျင်မြန်စွာ ထုတ်ပြီး အကြောင်းပြချက် ကောင်းမရှိဘဲ အရုပ်တစ်ခုတည်းကို နှစ်ကြိမ် မရွှေ့ပါနှင့်။",
+    "my": "Knight နှင့် Bishop များကို ၎င်းတို့၏ စတင်နေရာမှ ထုတ်၍ ကစားပွဲထဲ ပါဝင်စေခြင်း ဖြစ်သည်။ Opening တွင် အရုပ်များကို လျင်မြန်စွာ ထုတ်ပြီး အကြောင်းပြချက် ကောင်းမရှိဘဲ အရုပ်တစ်ခုတည်းကို နှစ်ကြိမ် မရွှေ့ပါနှင့်။",
     "needsReview": true
   },
   "prerequisites": [

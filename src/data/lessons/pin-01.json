@@ -4,12 +4,12 @@
   "level": "beginner",
   "title": {
     "en": "Pin the queen",
-    "my": "ဘုရင်မကို ချုပ်ထားပါ",
+    "my": "Queen ကို Pin လုပ်ထားပါ",
     "needsReview": true
   },
   "instructions": {
     "en": "A pin attacks a piece that cannot move away without exposing a more valuable piece behind it. Pin the black queen to her king, then win her.",
-    "my": "ချုပ်ထားခြင်း ဆိုသည်မှာ နောက်ရှိ ပိုတန်ဖိုးကြီးသော အရုပ်ကို မပေါ်စေဘဲ မရွှေ့နိုင်သော အရုပ်ကို တိုက်ခြင်း ဖြစ်သည်။ အမည်း ဘုရင်မကို ၎င်း၏ ဘုရင်နှင့် ချုပ်ထားပြီး ဘုရင်မကို စားပါ။",
+    "my": "Pin ဆိုသည်မှာ နောက်ရှိ ပိုတန်ဖိုးကြီးသော အရုပ်ကို မပေါ်စေဘဲ မရွှေ့နိုင်သော အရုပ်ကို တိုက်ခြင်း ဖြစ်သည်။ အမည်း Queen ကို ၎င်း၏ King နှင့် Pin လုပ်ထားပြီး Queen ကို စားပါ။",
     "needsReview": true
   },
   "startFen": "4k3/7p/8/4q3/8/8/3K3P/R7 w - - 0 1",
@@ -39,12 +39,12 @@
   "hints": [
     {
       "en": "The queen and the king stand on the same file.",
-      "my": "ဘုရင်မနှင့် ဘုရင်သည် ဒေါင်လိုက်တန်း တစ်ခုတည်းပေါ်တွင် ရှိသည်။",
+      "my": "Queen နှင့် King သည် File တစ်ခုတည်းပေါ်တွင် ရှိသည်။",
       "needsReview": true
     },
     {
       "en": "Put your rook on that file, protected by your king.",
-      "my": "သင့်ရဲတိုက်ကို ထိုဒေါင်လိုက်တန်းပေါ် သင့်ဘုရင် ကာကွယ်ပေးနိုင်သော နေရာတွင် ထားပါ။",
+      "my": "သင့် Rook ကို ထို File ပေါ် သင့် King ကာကွယ်ပေးနိုင်သော နေရာတွင် ထားပါ။",
       "needsReview": true
     }
   ],
@@ -58,12 +58,12 @@
   "feedback": {
     "onGoodMove": {
       "en": "The queen is pinned: she cannot step off the file without leaving her king in check.",
-      "my": "ဘုရင်မ ချုပ်ထားခံရပြီ- ဘုရင်ကို ချက်ခံရအောင် မထားခဲ့ဘဲ ဒေါင်လိုက်တန်းမှ မထွက်နိုင်တော့ပါ။",
+      "my": "Queen Pin ခံရပြီ- King ကို Check ခံရအောင် မထားခဲ့ဘဲ File မှ မထွက်နိုင်တော့ပါ။",
       "needsReview": true
     },
     "onWrongMove": {
       "en": "Find a line that holds both the queen and the king behind her.",
-      "my": "ဘုရင်မနှင့် ၎င်းနောက်ရှိ ဘုရင် နှစ်ခုလုံး တည်ရှိသော တန်းကို ရှာပါ။",
+      "my": "Queen နှင့် ၎င်းနောက်ရှိ King နှစ်ခုလုံး တည်ရှိသော တန်းကို ရှာပါ။",
       "needsReview": true
     }
   },

@@ -4,7 +4,7 @@
   "category": "strategy",
   "summary": {
     "en": "The pawns in front of a castled king. Moving them creates weak squares that the opponent can attack.",
-    "my": "ရဲတိုက်ဝင်ထားသော ဘုရင်ရှေ့ရှိ နယ်များ ဖြစ်သည်။ ၎င်းတို့ကို ရွှေ့လျှင် ပြိုင်ဘက် တိုက်ခိုက်နိုင်မည့် အားနည်းသော အကွက်များ ဖြစ်ပေါ်သည်။",
+    "my": "Castle လုပ်ထားသော King ရှေ့ရှိ Pawn များ ဖြစ်သည်။ ၎င်းတို့ကို ရွှေ့လျှင် ပြိုင်ဘက် တိုက်ခိုက်နိုင်မည့် အားနည်းသော Square များ ဖြစ်ပေါ်သည်။",
     "needsReview": true
   },
   "prerequisites": [

@@ -4,7 +4,7 @@
   "category": "rules",
   "summary": {
     "en": "Taking an opponent's piece by moving onto its square. Pawns capture one square diagonally forward, which is different from how they move.",
-    "my": "ပြိုင်ဘက်၏ အရုပ်ရှိရာ အကွက်ပေါ်သို့ ရွှေ့၍ ထိုအရုပ်ကို စားခြင်း ဖြစ်သည်။ နယ်သည် ရှေ့သို့ ထောင့်ဖြတ် တစ်ကွက် စားပြီး ၎င်း၏ သွားပုံနှင့် ကွဲပြားသည်။",
+    "my": "ပြိုင်ဘက်၏ အရုပ်ရှိရာ Square ပေါ်သို့ ရွှေ့၍ ထိုအရုပ်ကို စားခြင်း ဖြစ်သည်။ Pawn သည် ရှေ့သို့ ထောင့်ဖြတ် တစ်ကွက် စားပြီး ၎င်း၏ သွားပုံနှင့် ကွဲပြားသည်။",
     "needsReview": true
   },
   "prerequisites": [

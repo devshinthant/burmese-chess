@@ -4,12 +4,12 @@
   "level": "beginner",
   "title": {
     "en": "How the knight moves",
-    "my": "မြင်း သွားပုံ",
+    "my": "Knight သွားပုံ",
     "needsReview": true
   },
   "instructions": {
     "en": "The knight moves in an L shape: two squares one way, then one square to the side. It can jump over pieces. Bring your knight to the marked square e5 in two moves.",
-    "my": "မြင်းသည် L ပုံစံဖြင့် သွားသည်- တစ်ဘက်သို့ နှစ်ကွက်၊ ထို့နောက် ဘေးသို့ တစ်ကွက်။ ၎င်းသည် အရုပ်များကို ကျော်ခုန်နိုင်သည်။ သင့်မြင်းကို ရွှေ့ကွက် နှစ်ကွက်အတွင်း မှတ်သားထားသော e5 အကွက်သို့ ရောက်အောင် ရွှေ့ပါ။",
+    "my": "Knight သည် L ပုံစံဖြင့် သွားသည်- တစ်ဘက်သို့ နှစ်ကွက်၊ ထို့နောက် ဘေးသို့ တစ်ကွက်။ ၎င်းသည် အရုပ်များကို ကျော်ခုန်နိုင်သည်။ သင့် Knight ကို Move နှစ်ခုအတွင်း မှတ်သားထားသော e5 Square သို့ ရောက်အောင် ရွှေ့ပါ။",
     "needsReview": true
   },
   "startFen": "7k/7p/8/8/8/8/P7/K5N1 w - - 0 1",
@@ -38,7 +38,7 @@
   "hints": [
     {
       "en": "From g1 the knight can reach e2, f3 or h3.",
-      "my": "g1 မှ မြင်းသည် e2၊ f3 သို့မဟုတ် h3 သို့ ရောက်နိုင်သည်။",
+      "my": "g1 မှ Knight သည် e2၊ f3 သို့မဟုတ် h3 သို့ ရောက်နိုင်သည်။",
       "needsReview": true
     },
     {

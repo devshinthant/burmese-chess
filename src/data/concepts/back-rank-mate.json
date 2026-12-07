@@ -4,7 +4,7 @@
   "category": "tactics",
   "summary": {
     "en": "A rook or queen checkmates a king that is trapped on its first rank by its own pawns. Giving the king an escape square in time prevents it.",
-    "my": "ရဲတိုက် သို့မဟုတ် ဘုရင်မက ကိုယ်ပိုင် နယ်များကြောင့် ပထမတန်းတွင် ပိတ်မိနေသော ဘုရင်ကို ချက်မိ ပေးခြင်း ဖြစ်သည်။ ဘုရင်အတွက် ပြေးစရာ အကွက်ကို အချိန်မီ ဖန်တီးထားလျှင် ကာကွယ်နိုင်သည်။",
+    "my": "Rook သို့မဟုတ် Queen က ကိုယ်ပိုင် Pawn များကြောင့် ပထမ Rank တွင် ပိတ်မိနေသော King ကို Checkmate ပေးခြင်း ဖြစ်သည်။ King အတွက် ပြေးစရာ Square ကို အချိန်မီ ဖန်တီးထားလျှင် ကာကွယ်နိုင်သည်။",
     "needsReview": true
   },
   "prerequisites": [

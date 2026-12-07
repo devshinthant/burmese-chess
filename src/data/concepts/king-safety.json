@@ -4,7 +4,7 @@
   "category": "strategy",
   "summary": {
     "en": "Keeping the king protected from attack, usually by castling early and keeping pawns in front of it.",
-    "my": "ဘုရင်ကို တိုက်ခိုက်မှုမှ ကာကွယ်ထားခြင်း ဖြစ်ပြီး များသောအားဖြင့် စောစီးစွာ ရဲတိုက်ဝင်ခြင်းနှင့် ဘုရင်ရှေ့တွင် နယ်များ ထားရှိခြင်းဖြင့် ပြုလုပ်သည်။",
+    "my": "King ကို တိုက်ခိုက်မှုမှ ကာကွယ်ထားခြင်း ဖြစ်ပြီး များသောအားဖြင့် စောစီးစွာ Castling နှင့် King ရှေ့တွင် Pawn များ ထားရှိခြင်းဖြင့် ပြုလုပ်သည်။",
     "needsReview": true
   },
   "prerequisites": [

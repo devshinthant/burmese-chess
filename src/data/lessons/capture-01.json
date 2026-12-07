@@ -9,7 +9,7 @@
   },
   "instructions": {
     "en": "You capture by moving onto an enemy piece's square. Two black pieces can be taken by your rook, but only one of them is free. Win a piece without losing your rook.",
-    "my": "ပြိုင်ဘက် အရုပ်ရှိရာ အကွက်ပေါ်သို့ ရွှေ့၍ စားနိုင်သည်။ သင့်ရဲတိုက်က အမည်း အရုပ် နှစ်ခုကို စားနိုင်သော်လည်း တစ်ခုသာ အလကား ဖြစ်သည်။ ရဲတိုက်ကို မဆုံးရှုံးဘဲ အရုပ်တစ်ခု ရယူပါ။",
+    "my": "ပြိုင်ဘက် အရုပ်ရှိရာ Square ပေါ်သို့ ရွှေ့၍ စားနိုင်သည်။ သင့် Rook က အမည်း အရုပ် နှစ်ခုကို စားနိုင်သော်လည်း တစ်ခုသာ အလကား ဖြစ်သည်။ Rook ကို မဆုံးရှုံးဘဲ အရုပ်တစ်ခု ရယူပါ။",
     "needsReview": true
   },
   "startFen": "6k1/4p3/3n4/8/8/8/K7/3R3b w - - 0 1",
@@ -37,7 +37,7 @@
     },
     {
       "en": "The knight on d6 is protected by the pawn on e7. The bishop on h1 is not protected.",
-      "my": "d6 ရှိ မြင်းကို e7 ရှိ နယ်က ကာကွယ်ထားသည်။ h1 ရှိ ဘိရှော့ကို မည်သူမျှ ကာကွယ်မထားပါ။",
+      "my": "d6 ရှိ Knight ကို e7 ရှိ Pawn က ကာကွယ်ထားသည်။ h1 ရှိ Bishop ကို မည်သူမျှ ကာကွယ်မထားပါ။",
       "needsReview": true
     }
   ],
@@ -56,7 +56,7 @@
     },
     "onWrongMove": {
       "en": "That piece is protected: you would lose your rook for it. Look for a piece nobody protects.",
-      "my": "ထိုအရုပ်ကို ကာကွယ်ထားသည်- ၎င်းအတွက် သင့်ရဲတိုက် ဆုံးရှုံးမည်။ မည်သူမျှ မကာကွယ်ထားသော အရုပ်ကို ရှာပါ။",
+      "my": "ထိုအရုပ်ကို ကာကွယ်ထားသည်- ၎င်းအတွက် သင့် Rook ဆုံးရှုံးမည်။ မည်သူမျှ မကာကွယ်ထားသော အရုပ်ကို ရှာပါ။",
       "needsReview": true
     }
   },

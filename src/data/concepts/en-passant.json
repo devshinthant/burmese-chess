@@ -4,7 +4,7 @@
   "category": "rules",
   "summary": {
     "en": "When a pawn moves two squares from its starting square and lands beside an enemy pawn, that enemy pawn may capture it as if it had moved only one square. It must be done on the very next move or the chance is lost.",
-    "my": "နယ်တစ်ခုသည် ၎င်း၏ စတင်ကွက်မှ နှစ်ကွက် ရွှေ့၍ ပြိုင်ဘက် နယ်၏ ဘေးတွင် ရောက်လာလျှင် ထိုပြိုင်ဘက် နယ်က ၎င်းကို တစ်ကွက်သာ ရွှေ့ခဲ့သကဲ့သို့ စားနိုင်သည်။ ချက်ချင်း နောက်ရွှေ့ကွက်တွင်သာ စားနိုင်ပြီး မစားလျှင် အခွင့်အရေး ဆုံးရှုံးသည်။",
+    "my": "Pawn တစ်ခုသည် ၎င်း၏ စတင်ကွက်မှ နှစ်ကွက် ရွှေ့၍ ပြိုင်ဘက် Pawn ၏ ဘေးတွင် ရောက်လာလျှင် ထိုပြိုင်ဘက် Pawn က ၎င်းကို တစ်ကွက်သာ ရွှေ့ခဲ့သကဲ့သို့ စားနိုင်သည်။ ချက်ချင်း နောက် Move တွင်သာ စားနိုင်ပြီး မစားလျှင် အခွင့်အရေး ဆုံးရှုံးသည်။",
     "needsReview": true
   },
   "prerequisites": [

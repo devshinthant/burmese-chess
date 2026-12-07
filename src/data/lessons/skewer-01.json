@@ -4,12 +4,12 @@
   "level": "beginner",
   "title": {
     "en": "Skewer",
-    "my": "ထိုးဖောက်တိုက်ခြင်း",
+    "my": "Skewer",
     "needsReview": true
   },
   "instructions": {
     "en": "A skewer is like a pin turned around: you attack the more valuable piece, it moves away, and you take the piece behind it. Check the king so that the rook behind it falls.",
-    "my": "ထိုးဖောက်တိုက်ခြင်းသည် ချုပ်ထားခြင်းကို ပြောင်းပြန်လှန်ထားသကဲ့သို့ ဖြစ်သည်- ပိုတန်ဖိုးကြီးသော အရုပ်ကို တိုက်လိုက်၊ ၎င်း ရှောင်သွားလျှင် နောက်ရှိ အရုပ်ကို စားပါ။ ဘုရင်ကို ချက်ပေး၍ နောက်ရှိ ရဲတိုက်ကို ရယူပါ။",
+    "my": "Skewer သည် Pin ကို ပြောင်းပြန်လှန်ထားသကဲ့သို့ ဖြစ်သည်- ပိုတန်ဖိုးကြီးသော အရုပ်ကို တိုက်လိုက်၊ ၎င်း ရှောင်သွားလျှင် နောက်ရှိ အရုပ်ကို စားပါ။ King ကို Check ပေး၍ နောက်ရှိ Rook ကို ရယူပါ။",
     "needsReview": true
   },
   "startFen": "3r4/7p/8/8/3k4/8/7P/K6R w - - 0 1",
@@ -39,12 +39,12 @@
   "hints": [
     {
       "en": "The king and the black rook are on the same file.",
-      "my": "ဘုရင်နှင့် အမည်း ရဲတိုက်သည် ဒေါင်လိုက်တန်း တစ်ခုတည်းပေါ်တွင် ရှိသည်။",
+      "my": "King နှင့် အမည်း Rook သည် File တစ်ခုတည်းပေါ်တွင် ရှိသည်။",
       "needsReview": true
     },
     {
       "en": "Check the king along that file; when it steps aside, the rook is yours.",
-      "my": "ထိုဒေါင်လိုက်တန်းအတိုင်း ဘုရင်ကို ချက်ပေးပါ။ ဘုရင် ဘေးသို့ ရှောင်သည့်အခါ ရဲတိုက်ကို စားနိုင်မည်။",
+      "my": "ထို File အတိုင်း King ကို Check ပေးပါ။ King ဘေးသို့ ရှောင်သည့်အခါ Rook ကို စားနိုင်မည်။",
       "needsReview": true
     }
   ],
@@ -58,12 +58,12 @@
   "feedback": {
     "onGoodMove": {
       "en": "The king had to step aside. Now take what was behind it.",
-      "my": "ဘုရင် ဘေးသို့ ရှောင်ရပြီ။ ယခု ၎င်းနောက်ရှိ အရုပ်ကို စားပါ။",
+      "my": "King ဘေးသို့ ရှောင်ရပြီ။ ယခု ၎င်းနောက်ရှိ အရုပ်ကို စားပါ။",
       "needsReview": true
     },
     "onWrongMove": {
       "en": "Check along the line that has the king in front and the rook behind.",
-      "my": "ရှေ့တွင် ဘုရင်၊ နောက်တွင် ရဲတိုက် ရှိသော တန်းအတိုင်း ချက်ပေးပါ။",
+      "my": "ရှေ့တွင် King၊ နောက်တွင် Rook ရှိသော တန်းအတိုင်း Check ပေးပါ။",
       "needsReview": true
     }
   },

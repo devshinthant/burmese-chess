@@ -4,7 +4,7 @@
   "category": "strategy",
   "summary": {
     "en": "Having both bishops when the opponent does not. Together they cover squares of both colours and are often an advantage in open positions.",
-    "my": "ပြိုင်ဘက်တွင် မရှိချိန်၌ ဘိရှော့ နှစ်ခုလုံး ရှိနေခြင်း ဖြစ်သည်။ ၎င်းတို့ နှစ်ခုပေါင်း၍ အရောင် နှစ်မျိုးလုံးရှိ အကွက်များကို ထိန်းနိုင်ပြီး ပွင့်နေသော အနေအထားများတွင် အားသာချက် ဖြစ်လေ့ရှိသည်။",
+    "my": "ပြိုင်ဘက်တွင် မရှိချိန်၌ Bishop နှစ်ခုလုံး ရှိနေခြင်း ဖြစ်သည်။ ၎င်းတို့ နှစ်ခုပေါင်း၍ အရောင် နှစ်မျိုးလုံးရှိ Square များကို ထိန်းနိုင်ပြီး ပွင့်နေသော အနေအထားများတွင် အားသာချက် ဖြစ်လေ့ရှိသည်။",
     "needsReview": true
   },
   "prerequisites": [

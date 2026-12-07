@@ -4,7 +4,7 @@
   "category": "rules",
   "summary": {
     "en": "An attack on the king. The player in check must end it at once: move the king, block the attack, or capture the attacking piece.",
-    "my": "ဘုရင်ကို တိုက်ခိုက်ခြင်း ဖြစ်သည်။ ချက်ခံရသူသည် ချက်ကို ချက်ချင်း ဖြေရှင်းရမည်- ဘုရင်ကို ရွှေ့ခြင်း၊ တိုက်ခိုက်မှုကို ကြားခံပိတ်ခြင်း သို့မဟုတ် တိုက်ခိုက်နေသော အရုပ်ကို စားခြင်း။",
+    "my": "King ကို တိုက်ခိုက်ခြင်း ဖြစ်သည်။ Check ခံရသူသည် Check ကို ချက်ချင်း ဖြေရှင်းရမည်- King ကို ရွှေ့ခြင်း၊ တိုက်ခိုက်မှုကို ကြားခံပိတ်ခြင်း သို့မဟုတ် တိုက်ခိုက်နေသော အရုပ်ကို စားခြင်း။",
     "needsReview": true
   },
   "prerequisites": [

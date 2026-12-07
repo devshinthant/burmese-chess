@@ -4,7 +4,7 @@
   "category": "tactics",
   "summary": {
     "en": "Check from two pieces at the same time, usually created by a discovered attack. The only defence is to move the king.",
-    "my": "အရုပ် နှစ်ခုက တစ်ပြိုင်နက် ချက်ပေးခြင်း ဖြစ်ပြီး များသောအားဖြင့် ဖွင့်ထုတ် တိုက်ခိုက်ခြင်းမှ ဖြစ်ပေါ်သည်။ ကာကွယ်ရန် တစ်ခုတည်းသော နည်းမှာ ဘုရင်ကို ရွှေ့ခြင်း ဖြစ်သည်။",
+    "my": "အရုပ် နှစ်ခုက တစ်ပြိုင်နက် Check ပေးခြင်း ဖြစ်ပြီး များသောအားဖြင့် Discovered attack မှ ဖြစ်ပေါ်သည်။ ကာကွယ်ရန် တစ်ခုတည်းသော နည်းမှာ King ကို ရွှေ့ခြင်း ဖြစ်သည်။",
     "needsReview": true
   },
   "prerequisites": [

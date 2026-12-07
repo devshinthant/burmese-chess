@@ -9,7 +9,7 @@
   },
   "instructions": {
     "en": "The black rook attacks your knight on e5. Save it: move it to a safe square, or protect it with a pawn. Then keep all your pieces safe for one more move.",
-    "my": "အမည်း ရဲတိုက်က e5 ရှိ သင့်မြင်းကို တိုက်နေသည်။ ၎င်းကို ကယ်ပါ- ဘေးကင်းသော အကွက်သို့ ရွှေ့ပါ သို့မဟုတ် နယ်ဖြင့် ကာကွယ်ပါ။ ထို့နောက် နောက်ထပ် ရွှေ့ကွက် တစ်ကွက်အထိ သင့်အရုပ် အားလုံးကို ဘေးကင်းအောင် ထားပါ။",
+    "my": "အမည်း Rook က e5 ရှိ သင့် Knight ကို တိုက်နေသည်။ ၎င်းကို ကယ်ပါ- ဘေးကင်းသော Square သို့ ရွှေ့ပါ သို့မဟုတ် Pawn ဖြင့် ကာကွယ်ပါ။ ထို့နောက် နောက်ထပ် Move တစ်ခုအထိ သင့်အရုပ် အားလုံးကို ဘေးကင်းအောင် ထားပါ။",
     "needsReview": true
   },
   "startFen": "4r1k1/5ppp/8/4N3/8/8/3P1P1P/6K1 w - - 0 1",
@@ -24,12 +24,12 @@
   "hints": [
     {
       "en": "Which of your pawns could stand next to the knight to protect it?",
-      "my": "သင့်နယ်များထဲမှ မည်သည့်နယ်က မြင်းဘေးတွင် ရပ်၍ ကာကွယ်ပေးနိုင်သလဲ။",
+      "my": "သင့် Pawn များထဲမှ မည်သည့် Pawn က Knight ဘေးတွင် ရပ်၍ ကာကွယ်ပေးနိုင်သလဲ။",
       "needsReview": true
     },
     {
       "en": "A pawn on d4 or f4 would protect the knight on e5.",
-      "my": "d4 သို့မဟုတ် f4 ရှိ နယ်က e5 ရှိ မြင်းကို ကာကွယ်ပေးမည်။",
+      "my": "d4 သို့မဟုတ် f4 ရှိ Pawn က e5 ရှိ Knight ကို ကာကွယ်ပေးမည်။",
       "needsReview": true
     }
   ],

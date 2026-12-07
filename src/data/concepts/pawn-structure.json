@@ -4,7 +4,7 @@
   "category": "strategy",
   "summary": {
     "en": "The arrangement of both sides' pawns. Pawns cannot move backward, so the structure shapes the plans for the whole game.",
-    "my": "ဘက်နှစ်ဖက်လုံး၏ နယ်များ နေရာချထားပုံ ဖြစ်သည်။ နယ်များ နောက်ပြန် မရွှေ့နိုင်သဖြင့် ဖွဲ့စည်းပုံက ပွဲတစ်ပွဲလုံး၏ အစီအစဉ်များကို ပုံဖော်သည်။",
+    "my": "ဘက်နှစ်ဖက်လုံး၏ Pawn များ နေရာချထားပုံ ဖြစ်သည်။ Pawn များ နောက်ပြန် မရွှေ့နိုင်သဖြင့် ဖွဲ့စည်းပုံက ပွဲတစ်ပွဲလုံး၏ အစီအစဉ်များကို ပုံဖော်သည်။",
     "needsReview": true
   },
   "prerequisites": [

@@ -4,7 +4,7 @@
   "category": "tactics",
   "summary": {
     "en": "Like a pin in reverse: a valuable piece is attacked and has to move, exposing a less valuable piece behind it to capture.",
-    "my": "ချုပ်ထားခြင်းကို ပြောင်းပြန်လှန်ထားသကဲ့သို့ ဖြစ်သည်- တန်ဖိုးကြီးသော အရုပ်ကို တိုက်ခိုက်သဖြင့် ၎င်း ရွှေ့ရပြီး နောက်ရှိ တန်ဖိုးနည်းသော အရုပ် စားခံရနိုင်သည်။",
+    "my": "Pin ကို ပြောင်းပြန်လှန်ထားသကဲ့သို့ ဖြစ်သည်- တန်ဖိုးကြီးသော အရုပ်ကို တိုက်ခိုက်သဖြင့် ၎င်း ရွှေ့ရပြီး နောက်ရှိ တန်ဖိုးနည်းသော အရုပ် စားခံရနိုင်သည်။",
     "needsReview": true
   },
   "prerequisites": [

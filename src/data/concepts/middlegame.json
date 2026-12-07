@@ -4,7 +4,7 @@
   "category": "phases",
   "summary": {
     "en": "The phase after the opening, while most pieces are still on the board. Plans and tactics decide the game here.",
-    "my": "ပွဲဦးပိုင်းနောက် အရုပ်အများစု ဘုတ်ပေါ်တွင် ရှိနေဆဲ အပိုင်း ဖြစ်သည်။ ဤအပိုင်းတွင် အစီအစဉ်များနှင့် တိုက်ကွက်များက ပွဲကို ဆုံးဖြတ်သည်။",
+    "my": "Opening နောက် အရုပ်အများစု ဘုတ်ပေါ်တွင် ရှိနေဆဲ အပိုင်း ဖြစ်သည်။ ဤအပိုင်းတွင် အစီအစဉ်များနှင့် တိုက်ကွက်များက ပွဲကို ဆုံးဖြတ်သည်။",
     "needsReview": true
   },
   "prerequisites": [

@@ -4,7 +4,7 @@
     "needsReview": true
   },
   "app.tagline": {
-    "text": "ရွှေ့ကွက်တိုင်းအတွက် အကြောင်းပြချက်နှင့်အတူ စစ်တုရင်ကို လေ့လာပါ။",
+    "text": "Move တိုင်းအတွက် အကြောင်းပြချက်နှင့်အတူ စစ်တုရင်ကို လေ့လာပါ။",
     "needsReview": true
   },
   "lang.label": {
@@ -28,7 +28,7 @@
     "needsReview": true
   },
   "home.analyse.description": {
-    "text": "Chess.com သို့မဟုတ် Lichess လင့်ခ်ကို ကူးထည့်ပြီး ရွှေ့ကွက်တစ်ခုစီ ဘာကြောင့် ကောင်းသလဲ၊ ဆိုးသလဲ ကြည့်ပါ။",
+    "text": "Chess.com သို့မဟုတ် Lichess လင့်ခ်ကို ကူးထည့်ပြီး Move တစ်ခုစီ ဘာကြောင့် ကောင်းသလဲ၊ ဆိုးသလဲ ကြည့်ပါ။",
     "needsReview": true
   },
   "home.play.title": {
@@ -196,7 +196,7 @@
     "needsReview": true
   },
   "analyse.progress": {
-    "text": "ရွှေ့ကွက် {total} ခုအနက် {current} ခုမြောက်ကို စစ်ဆေးနေသည်…",
+    "text": "Move {total} ခုအနက် {current} ခုမြောက်ကို စစ်ဆေးနေသည်…",
     "needsReview": true
   },
   "analyse.done": {
@@ -216,23 +216,23 @@
     "needsReview": true
   },
   "analyse.moves": {
-    "text": "ရွှေ့ကွက်များ",
+    "text": "Move များ",
     "needsReview": true
   },
   "board.first": {
-    "text": "ပထမ ရွှေ့ကွက်",
+    "text": "ပထမ Move",
     "needsReview": true
   },
   "board.previous": {
-    "text": "ယခင် ရွှေ့ကွက်",
+    "text": "ယခင် Move",
     "needsReview": true
   },
   "board.next": {
-    "text": "နောက် ရွှေ့ကွက်",
+    "text": "နောက် Move",
     "needsReview": true
   },
   "board.last": {
-    "text": "နောက်ဆုံး ရွှေ့ကွက်",
+    "text": "နောက်ဆုံး Move",
     "needsReview": true
   },
   "board.flip": {
@@ -244,7 +244,7 @@
     "needsReview": true
   },
   "settings.showNumbersHelp": {
-    "text": "အစပြုသူများအတွက် ပိတ်ထားသည်။ ရွှေ့ကွက်များကို ကိန်းဂဏန်းအစား စကားလုံးဖြင့် ဖော်ပြသည်။",
+    "text": "အစပြုသူများအတွက် ပိတ်ထားသည်။ Move များကို ကိန်းဂဏန်းအစား စကားလုံးဖြင့် ဖော်ပြသည်။",
     "needsReview": true
   },
   "import.linkTitle": {
@@ -320,15 +320,15 @@
     "needsReview": true
   },
   "explain.allowsMate": {
-    "text": "ဤရွှေ့ကွက်ကြောင့် ပြိုင်ဘက်သည် {reply} ဖြင့် ချက်မိ ပေးနိုင်သွားသည်။",
+    "text": "ဤ Move ကြောင့် ပြိုင်ဘက်သည် {reply} ဖြင့် Checkmate ပေးနိုင်သွားသည်။",
     "needsReview": true
   },
   "explain.allowsBackRankMate": {
-    "text": "သင့်ဘုရင်သည် နောက်တန်းတွင် ပိတ်မိနေသည်- {reply} သည် ချက်မိ ဖြစ်သည်။",
+    "text": "သင့် King သည် Back rank တွင် ပိတ်မိနေသည်- {reply} သည် Checkmate ဖြစ်သည်။",
     "needsReview": true
   },
   "explain.allowsForcedMate": {
-    "text": "ဤရွှေ့ကွက်ကြောင့် ပြိုင်ဘက်သည် မလွဲမသွေ ချက်မိ ပေးနိုင်သွားသည်။",
+    "text": "ဤ Move ကြောင့် ပြိုင်ဘက်သည် မလွဲမသွေ Checkmate ပေးနိုင်သွားသည်။",
     "needsReview": true
   },
   "explain.hangsPiece": {
@@ -336,11 +336,11 @@
     "needsReview": true
   },
   "explain.allowsFork": {
-    "text": "ဤရွှေ့ကွက်ကြောင့် နှစ်ဖက်တိုက် ခံရနိုင်သည်- {reply} သည် သင့် {target1} နှင့် {target2} ကို တစ်ပြိုင်နက် တိုက်သည်။",
+    "text": "ဤ Move ကြောင့် Fork ခံရနိုင်သည်- {reply} သည် သင့် {target1} နှင့် {target2} ကို တစ်ပြိုင်နက် တိုက်သည်။",
     "needsReview": true
   },
   "explain.allowsPin": {
-    "text": "ဤရွှေ့ကွက်ကြောင့် {reply} ဖြင့် သင့် {pinned} ကို နောက်ရှိ {behind} နှင့် ချုပ်ထားနိုင်သွားသည်။",
+    "text": "ဤ Move ကြောင့် {reply} ဖြင့် သင့် {pinned} ကို နောက်ရှိ {behind} နှင့် Pin လုပ်ထားနိုင်သွားသည်။",
     "needsReview": true
   },
   "explain.losesMaterial": {
@@ -348,11 +348,11 @@
     "needsReview": true
   },
   "explain.missedMate": {
-    "text": "ချက်မိ ပေးနိုင်သည်ကို လွတ်သွားသည်- {best}။",
+    "text": "Checkmate ပေးနိုင်သည်ကို လွတ်သွားသည်- {best}။",
     "needsReview": true
   },
   "explain.missedFork": {
-    "text": "နှစ်ဖက်တိုက် လွတ်သွားသည်- {best} သည် {target1} နှင့် {target2} ကို တစ်ပြိုင်နက် တိုက်သည်။",
+    "text": "Fork လွတ်သွားသည်- {best} သည် {target1} နှင့် {target2} ကို တစ်ပြိုင်နက် တိုက်သည်။",
     "needsReview": true
   },
   "explain.missedFreePiece": {
@@ -360,11 +360,11 @@
     "needsReview": true
   },
   "explain.missedPin": {
-    "text": "{best} ကို လွတ်သွားသည်။ ၎င်းသည် {pinned} ကို နောက်ရှိ {behind} နှင့် ချုပ်ထားသည်။",
+    "text": "{best} ကို လွတ်သွားသည်။ ၎င်းသည် {pinned} ကို နောက်ရှိ {behind} နှင့် Pin လုပ်ထားသည်။",
     "needsReview": true
   },
   "explain.worse": {
-    "text": "ဤရွှေ့ကွက်ကြောင့် သင့်အနေအထား သိသိသာသာ ဆိုးသွားသည်။ {best} က ပိုကောင်းသည်။",
+    "text": "ဤ Move ကြောင့် သင့်အနေအထား သိသိသာသာ ဆိုးသွားသည်။ {best} က ပိုကောင်းသည်။",
     "needsReview": true
   },
   "explain.inaccuracy": {
@@ -372,11 +372,11 @@
     "needsReview": true
   },
   "explain.deliversMate": {
-    "text": "ချက်မိ! ပွဲ ပြီးဆုံးပါပြီ။",
+    "text": "Checkmate! ပွဲ ပြီးဆုံးပါပြီ။",
     "needsReview": true
   },
   "explain.goodFork": {
-    "text": "နှစ်ဖက်တိုက်! သင့် {piece} သည် {target1} နှင့် {target2} ကို တစ်ပြိုင်နက် တိုက်နေသည်။",
+    "text": "Fork! သင့် {piece} သည် {target1} နှင့် {target2} ကို တစ်ပြိုင်နက် တိုက်နေသည်။",
     "needsReview": true
   },
   "explain.winsPiece": {
@@ -384,27 +384,27 @@
     "needsReview": true
   },
   "explain.goodPin": {
-    "text": "ဤရွှေ့ကွက်က {pinned} ကို နောက်ရှိ {behind} နှင့် ချုပ်ထားသဖြင့် ၎င်းကို ဘေးကင်းစွာ မရွှေ့နိုင်တော့ပါ။",
+    "text": "ဤ Move က {pinned} ကို နောက်ရှိ {behind} နှင့် Pin လုပ်ထားသဖြင့် ၎င်းကို ဘေးကင်းစွာ မရွှေ့နိုင်တော့ပါ။",
     "needsReview": true
   },
   "explain.threatensMate": {
-    "text": "ဤရွှေ့ကွက်သည် {threat} ဖြင့် ချက်မိ ပေးရန် ခြိမ်းခြောက်နေသည်။",
+    "text": "ဤ Move သည် {threat} ဖြင့် Checkmate ပေးရန် ခြိမ်းခြောက်နေသည်။",
     "needsReview": true
   },
   "explain.castles": {
-    "text": "ရဲတိုက်ဝင်ခြင်းက သင့်ဘုရင်ကို လုံခြုံရာသို့ ပို့ပေးပြီး ရဲတိုက်တစ်ခုကို ကစားပွဲထဲ ခေါ်ဆောင်လာသည်။",
+    "text": "Castling က သင့် King ကို လုံခြုံရာသို့ ပို့ပေးပြီး Rook တစ်ခုကို ကစားပွဲထဲ ခေါ်ဆောင်လာသည်။",
     "needsReview": true
   },
   "explain.check": {
-    "text": "ချက်! ပြိုင်ဘက်သည် ဘုရင်အပေါ် တိုက်ခိုက်မှုကို ဖြေရှင်းရမည်။",
+    "text": "Check! ပြိုင်ဘက်သည် King အပေါ် တိုက်ခိုက်မှုကို ဖြေရှင်းရမည်။",
     "needsReview": true
   },
   "explain.develops": {
-    "text": "ဤရွှေ့ကွက်သည် အရုပ်အသစ်တစ်ခုကို ကစားပွဲထဲသို့ ခေါ်ဆောင်လာသည်။",
+    "text": "ဤ Move သည် အရုပ်အသစ်တစ်ခုကို ကစားပွဲထဲသို့ ခေါ်ဆောင်လာသည်။",
     "needsReview": true
   },
   "explain.center": {
-    "text": "ဤရွှေ့ကွက်က အလယ်ကွက်များကို ထိန်းချုပ်သည်။",
+    "text": "ဤ Move က အလယ်ကွက်များကို ထိန်းချုပ်သည်။",
     "needsReview": true
   },
   "explain.best": {
@@ -412,23 +412,23 @@
     "needsReview": true
   },
   "explain.good": {
-    "text": "ခိုင်မာသော ရွှေ့ကွက်။",
+    "text": "ခိုင်မာသော Move။",
     "needsReview": true
   },
   "explain.detail.backRank": {
-    "text": "သင့်ဘုရင်ရှေ့ရှိ နယ်များက ဘုရင် ထွက်ပြေးရာလမ်းကို ပိတ်ထားသည်။ ယင်းတို့ထဲမှ တစ်ခုကို စောစောက ရွှေ့ထားခဲ့လျှင် ဘုရင် ပြေးစရာ အကွက် ရှိခဲ့မည်။",
+    "text": "သင့် King ရှေ့ရှိ Pawn များက King ထွက်ပြေးရာလမ်းကို ပိတ်ထားသည်။ ယင်းတို့ထဲမှ တစ်ခုကို စောစောက ရွှေ့ထားခဲ့လျှင် King ပြေးစရာ Square ရှိခဲ့မည်။",
     "needsReview": true
   },
   "explain.detail.weakensShield": {
-    "text": "ရဲတိုက်ဝင်ထားသော ဘုရင်ရှေ့ရှိ နယ်ကို ရွှေ့လိုက်လျှင် ပြိုင်ဘက် အသုံးချနိုင်မည့် ဟာကွက်များ ကျန်ခဲ့သည်။",
+    "text": "Castle လုပ်ထားသော King ရှေ့ရှိ Pawn ကို ရွှေ့လိုက်လျှင် ပြိုင်ဘက် အသုံးချနိုင်မည့် ဟာကွက်များ ကျန်ခဲ့သည်။",
     "needsReview": true
   },
   "explain.detail.losesCastling": {
-    "text": "ဤအရုပ်ကို ရွှေ့ခြင်းဖြင့် ရဲတိုက်ဝင်ခွင့် ဆုံးရှုံးသဖြင့် သင့်ဘုရင် အလယ်တွင် ပိတ်မိနေနိုင်သည်။",
+    "text": "ဤအရုပ်ကို ရွှေ့ခြင်းဖြင့် Castle လုပ်ခွင့် ဆုံးရှုံးသဖြင့် သင့် King အလယ်တွင် ပိတ်မိနေနိုင်သည်။",
     "needsReview": true
   },
   "explain.detail.earlyQueen": {
-    "text": "ဘုရင်မကို စောစီးစွာ ထုတ်လိုက်လျှင် ပြိုင်ဘက်က ၎င်း၏ အရုပ်များကို ထုတ်ရင်း ဘုရင်မကို တိုက်နိုင်သည်။",
+    "text": "Queen ကို စောစီးစွာ ထုတ်လိုက်လျှင် ပြိုင်ဘက်က ၎င်း၏ အရုပ်များကို ထုတ်ရင်း Queen ကို တိုက်နိုင်သည်။",
     "needsReview": true
   },
   "explain.detail.bestWas": {
@@ -436,7 +436,7 @@
     "needsReview": true
   },
   "explain.detail.line": {
-    "text": "အင်ဂျင်က မျှော်လင့်ထားသည့် ရွှေ့ကွက်များ: {line}",
+    "text": "အင်ဂျင်က မျှော်လင့်ထားသည့် Move များ: {line}",
     "needsReview": true
   },
   "explain.moreDetail": {
@@ -476,11 +476,11 @@
     "needsReview": true
   },
   "play.warnBlunders": {
-    "text": "အကြီးအကျယ် အမှား မလုပ်မီ သတိပေးပါ",
+    "text": "Blunder မလုပ်မီ သတိပေးပါ",
     "needsReview": true
   },
   "play.warnBlundersHelp": {
-    "text": "သင့်ရွှေ့ကွက်ကို မရွှေ့မီ နည်းပြက စစ်ဆေးပြီး နောက်ပြန်ယူခွင့် ပေးသည်။",
+    "text": "သင့် Move ကို မရွှေ့မီ နည်းပြက စစ်ဆေးပြီး နောက်ပြန်ယူခွင့် ပေးသည်။",
     "needsReview": true
   },
   "play.start": {
@@ -496,7 +496,7 @@
     "needsReview": true
   },
   "play.checking": {
-    "text": "သင့်ရွှေ့ကွက်ကို စစ်ဆေးနေသည်…",
+    "text": "သင့် Move ကို စစ်ဆေးနေသည်…",
     "needsReview": true
   },
   "play.hint": {
@@ -504,7 +504,7 @@
     "needsReview": true
   },
   "play.showMove": {
-    "text": "ရွှေ့ကွက်ကို ပြရန်",
+    "text": "Move ကို ပြရန်",
     "needsReview": true
   },
   "play.takeback": {
@@ -544,7 +544,7 @@
     "needsReview": true
   },
   "play.warning.title": {
-    "text": "သတိ- ဤရွှေ့ကွက်သည် အကြီးအကျယ် အမှား ဖြစ်ပုံရသည်",
+    "text": "သတိ- ဤ Move သည် Blunder ဖြစ်ပုံရသည်",
     "needsReview": true
   },
   "play.warning.takeBack": {
@@ -556,11 +556,11 @@
     "needsReview": true
   },
   "play.promote": {
-    "text": "ရာထူးတိုးရန်:",
+    "text": "Promote လုပ်ရန်:",
     "needsReview": true
   },
   "hint.mate": {
-    "text": "တစ်ကွက်တည်းဖြင့် ချက်မိ ပေးနိုင်သည်။ ရှာနိုင်မလား။",
+    "text": "တစ်ကွက်တည်းဖြင့် Checkmate ပေးနိုင်သည်။ ရှာနိုင်မလား။",
     "needsReview": true
   },
   "hint.underAttack": {
@@ -568,7 +568,7 @@
     "needsReview": true
   },
   "hint.fork": {
-    "text": "အရုပ် နှစ်ခုကို တစ်ပြိုင်နက် တိုက်နိုင်သော ရွှေ့ကွက်ကို ရှာပါ။",
+    "text": "အရုပ် နှစ်ခုကို တစ်ပြိုင်နက် တိုက်နိုင်သော Move ကို ရှာပါ။",
     "needsReview": true
   },
   "hint.freePiece": {
@@ -576,19 +576,19 @@
     "needsReview": true
   },
   "hint.pin": {
-    "text": "ချုပ်ထားနိုင်သည့် ရွှေ့ကွက်ကို ရှာပါ- နောက်တွင် ပိုတန်ဖိုးကြီးသော အရုပ်ရှိသည့် အရုပ်ကို တိုက်ပါ။",
+    "text": "Pin လုပ်ထားနိုင်သည့် Move ကို ရှာပါ- နောက်တွင် ပိုတန်ဖိုးကြီးသော အရုပ်ရှိသည့် အရုပ်ကို တိုက်ပါ။",
     "needsReview": true
   },
   "hint.threat": {
-    "text": "ချက်မိ ပေးရန် ခြိမ်းခြောက်နိုင်သော ရွှေ့ကွက်ကို ရှာပါ။",
+    "text": "Checkmate ပေးရန် ခြိမ်းခြောက်နိုင်သော Move ကို ရှာပါ။",
     "needsReview": true
   },
   "hint.castle": {
-    "text": "သင့်ဘုရင်ကို လုံခြုံရာသို့ ပို့ရန် စဉ်းစားပါ။",
+    "text": "သင့် King ကို လုံခြုံရာသို့ ပို့ရန် စဉ်းစားပါ။",
     "needsReview": true
   },
   "hint.check": {
-    "text": "အသုံးဝင်သော ချက်ကို ရှာပါ။",
+    "text": "အသုံးဝင်သော Check ကို ရှာပါ။",
     "needsReview": true
   },
   "hint.develop": {
@@ -604,7 +604,7 @@
     "needsReview": true
   },
   "hint.general": {
-    "text": "ချက်၊ စားကွက်နှင့် ခြိမ်းခြောက်မှုများကို အရင်ကြည့်ပါ၊ ထို့နောက် အားအနည်းဆုံး အရုပ်ကို ပိုကောင်းသော နေရာသို့ ရွှေ့ပါ။",
+    "text": "Check၊ စားကွက်နှင့် ခြိမ်းခြောက်မှုများကို အရင်ကြည့်ပါ၊ ထို့နောက် အားအနည်းဆုံး အရုပ်ကို ပိုကောင်းသော နေရာသို့ ရွှေ့ပါ။",
     "needsReview": true
   },
   "lessons.title": {
@@ -640,7 +640,7 @@
     "needsReview": true
   },
   "lesson.showMove": {
-    "text": "ရွှေ့ကွက်ကို ပြရန်",
+    "text": "Move ကို ပြရန်",
     "needsReview": true
   },
   "lesson.tryAgain": {

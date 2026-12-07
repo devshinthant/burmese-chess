@@ -4,7 +4,7 @@
   "category": "phases",
   "summary": {
     "en": "The final phase, with few pieces left. The king becomes an active fighting piece and passed pawns become very important.",
-    "my": "အရုပ် အနည်းငယ်သာ ကျန်တော့သော နောက်ဆုံး အပိုင်း ဖြစ်သည်။ ဘုရင်သည် တက်ကြွစွာ တိုက်ခိုက်သည့် အရုပ် ဖြစ်လာပြီး လွတ်မြောက် နယ်များ အလွန် အရေးကြီးလာသည်။",
+    "my": "အရုပ် အနည်းငယ်သာ ကျန်တော့သော နောက်ဆုံး အပိုင်း ဖြစ်သည်။ King သည် တက်ကြွစွာ တိုက်ခိုက်သည့် အရုပ် ဖြစ်လာပြီး Passed pawn များ အလွန် အရေးကြီးလာသည်။",
     "needsReview": true
   },
   "prerequisites": [

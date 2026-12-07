@@ -6,59 +6,21 @@ To approve a draft, edit it in `src/i18n/my.json` (or `glossary.json`), remove `
 
 ## Chess terms (glossary.json)
 
-### Draft Burmese to check (62)
+### Draft Burmese to check (23)
 
 | Term | English | Burmese |
 | --- | --- | --- |
-| `king` | King | ဘုရင် |
-| `queen` | Queen | ဘုရင်မ |
-| `rook` | Rook | ရဲတိုက် |
-| `bishop` | Bishop | ဘိရှော့ |
-| `knight` | Knight | မြင်း |
-| `pawn` | Pawn | နယ် |
 | `piece` | Piece | အရုပ် |
-| `square` | Square | အကွက် |
-| `file` | File | ဒေါင်လိုက်တန်း |
-| `rank` | Rank | အလျားလိုက်တန်း |
-| `diagonal` | Diagonal | ထောင့်ဖြတ်တန်း |
-| `move` | Move | ရွှေ့ကွက် |
 | `capture` | Capture | စားခြင်း |
-| `check` | Check | ချက် |
-| `checkmate` | Checkmate | ချက်မိ |
-| `stalemate` | Stalemate | ပိတ်မိ သရေ |
-| `castling` | Castling | ရဲတိုက်ဝင်ခြင်း |
-| `en-passant` | En passant | ဖြတ်စားခြင်း (အန်ပါဆန့်) |
-| `promotion` | Promotion | ရာထူးတိုးခြင်း |
 | `material` | Material | အရုပ်အင်အား |
 | `trade` | Trade (exchange) | လဲစားခြင်း |
 | `threat` | Threat | ခြိမ်းခြောက်မှု |
-| `tempo` | Tempo | အလှည့် (တမ်ပို) |
-| `opening` | Opening | ပွဲဦးပိုင်း |
-| `middlegame` | Middlegame | ပွဲလယ်ပိုင်း |
-| `endgame` | Endgame | ပွဲသိမ်းပိုင်း |
 | `development` | Development | အရုပ်ထုတ်ခြင်း |
 | `center-control` | Center control | အလယ် ထိန်းချုပ်မှု |
-| `king-safety` | King safety | ဘုရင် လုံခြုံရေး |
-| `pawn-shield` | Pawn shield | နယ် အကာ |
+| `king-safety` | King safety | King လုံခြုံရေး |
+| `pawn-shield` | Pawn shield | Pawn အကာ |
 | `hanging-piece` | Hanging piece | အကာအကွယ်မဲ့ အရုပ် |
-| `fork` | Fork | နှစ်ဖက်တိုက် |
-| `pin` | Pin | ချုပ်ထားခြင်း |
-| `skewer` | Skewer | ထိုးဖောက်တိုက်ခြင်း |
-| `discovered-attack` | Discovered attack | ဖွင့်ထုတ် တိုက်ခိုက်ခြင်း |
-| `back-rank-mate` | Back-rank mate | နောက်တန်း ချက်မိ |
-| `open-file` | Open file | ပွင့်နေသော ဒေါင်လိုက်တန်း |
-| `semi-open-file` | Semi-open file | တစ်ဝက်ပွင့် ဒေါင်လိုက်တန်း |
-| `isolated-pawn` | Isolated pawn | အထီးကျန် နယ် |
-| `doubled-pawns` | Doubled pawns | ထပ်နေသော နယ်များ |
-| `passed-pawn` | Passed pawn | လွတ်မြောက် နယ် |
-| `outpost` | Outpost | ခံတပ်ကွက် |
-| `bishop-pair` | Bishop pair | ဘိရှော့ အတွဲ |
 | `space` | Space | နေရာ ကျယ်ဝန်းမှု |
-| `best-move` | Best move | အကောင်းဆုံး ရွှေ့ကွက် |
-| `good-move` | Good move | ကောင်းသော ရွှေ့ကွက် |
-| `inaccuracy` | Inaccuracy | မတိကျမှု |
-| `mistake` | Mistake | အမှား |
-| `blunder` | Blunder | အကြီးအကျယ် အမှား |
 | `evaluation` | Evaluation | အကဲဖြတ်ချက် |
 | `hint` | Hint | အရိပ်အမြွက် |
 | `takeback` | Takeback | နောက်ပြန်ယူခြင်း |
@@ -66,9 +28,8 @@ To approve a draft, edit it in `src/i18n/my.json` (or `glossary.json`), remove `
 | `strategy` | Strategy | မဟာဗျူဟာ |
 | `piece-movement` | Piece movement | အရုပ်များ သွားပုံ |
 | `defending` | Defending a piece | အရုပ်ကို ကာကွယ်ခြင်း |
-| `double-check` | Double check | နှစ်ထပ် ချက် |
 | `piece-activity` | Piece activity | အရုပ် လှုပ်ရှားနိုင်မှု |
-| `pawn-structure` | Pawn structure | နယ် ဖွဲ့စည်းပုံ |
+| `pawn-structure` | Pawn structure | Pawn ဖွဲ့စည်းပုံ |
 | `white` | White | အဖြူ |
 | `black` | Black | အမည်း |
 | `draw` | Draw | သရေ |
@@ -84,13 +45,13 @@ _None._
 | Key | English | Burmese |
 | --- | --- | --- |
 | `app.title` | Burmese Chess Coach | စစ်တုရင် နည်းပြ |
-| `app.tagline` | Learn chess with a reason for every move. | ရွှေ့ကွက်တိုင်းအတွက် အကြောင်းပြချက်နှင့်အတူ စစ်တုရင်ကို လေ့လာပါ။ |
+| `app.tagline` | Learn chess with a reason for every move. | Move တိုင်းအတွက် အကြောင်းပြချက်နှင့်အတူ စစ်တုရင်ကို လေ့လာပါ။ |
 | `lang.label` | Language | ဘာသာစကား |
 | `lang.autonym` | English | မြန်မာ |
 | `i18n.missingTranslation` | Burmese translation not available yet | မြန်မာဘာသာပြန် မရှိသေးပါ |
 | `common.comingSoon` | Coming in phase {phase} | အဆင့် {phase} တွင် ရရှိမည် |
 | `home.analyse.title` | Analyse a game | ပွဲကို သုံးသပ်ရန် |
-| `home.analyse.description` | Paste a Chess.com or Lichess link and see why each move was good or bad. | Chess.com သို့မဟုတ် Lichess လင့်ခ်ကို ကူးထည့်ပြီး ရွှေ့ကွက်တစ်ခုစီ ဘာကြောင့် ကောင်းသလဲ၊ ဆိုးသလဲ ကြည့်ပါ။ |
+| `home.analyse.description` | Paste a Chess.com or Lichess link and see why each move was good or bad. | Chess.com သို့မဟုတ် Lichess လင့်ခ်ကို ကူးထည့်ပြီး Move တစ်ခုစီ ဘာကြောင့် ကောင်းသလဲ၊ ဆိုးသလဲ ကြည့်ပါ။ |
 | `home.play.title` | Play the AI | AI နှင့် ကစားရန် |
 | `home.play.description` | Play at your level, with hints and takebacks. | အရိပ်အမြွက်များနှင့် နောက်ပြန်ယူခွင့်ဖြင့် သင့်အဆင့်အလိုက် ကစားပါ။ |
 | `home.lessons.title` | Lessons | သင်ခန်းစာများ |
@@ -132,19 +93,19 @@ _None._
 | `analyse.invalidPgn` | This doesn't look like a valid game. Check the moves and try again. | မှန်ကန်သော ပွဲ ပုံစံ မဟုတ်ပါ။ စစ်ဆေးပြီး ထပ်မံ ကြိုးစားပါ။ |
 | `analyse.another` | Analyse another game | နောက်ထပ်ပွဲ သုံးသပ်ရန် |
 | `analyse.loadingEngine` | Loading the chess engine… | စစ်တုရင် အင်ဂျင်ကို ဖွင့်နေသည်… |
-| `analyse.progress` | Checking move {current} of {total}… | ရွှေ့ကွက် {total} ခုအနက် {current} ခုမြောက်ကို စစ်ဆေးနေသည်… |
+| `analyse.progress` | Checking move {current} of {total}… | Move {total} ခုအနက် {current} ခုမြောက်ကို စစ်ဆေးနေသည်… |
 | `analyse.done` | Analysis complete | သုံးသပ်ခြင်း ပြီးဆုံးပါပြီ |
 | `analyse.engineError` | The chess engine could not start. Please reload the page. | စစ်တုရင် အင်ဂျင် မစနိုင်ပါ။ စာမျက်နှာကို ပြန်ဖွင့်ပါ။ |
 | `analyse.summary` | Summary | အနှစ်ချုပ် |
 | `analyse.startPosition` | Start position | စတင်နေရာ |
-| `analyse.moves` | Moves | ရွှေ့ကွက်များ |
-| `board.first` | First move | ပထမ ရွှေ့ကွက် |
-| `board.previous` | Previous move | ယခင် ရွှေ့ကွက် |
-| `board.next` | Next move | နောက် ရွှေ့ကွက် |
-| `board.last` | Last move | နောက်ဆုံး ရွှေ့ကွက် |
+| `analyse.moves` | Moves | Move များ |
+| `board.first` | First move | ပထမ Move |
+| `board.previous` | Previous move | ယခင် Move |
+| `board.next` | Next move | နောက် Move |
+| `board.last` | Last move | နောက်ဆုံး Move |
 | `board.flip` | Flip board | ဘုတ်ကို လှည့်ရန် |
 | `settings.showNumbers` | Show engine numbers | အင်ဂျင် ကိန်းဂဏန်းများ ပြရန် |
-| `settings.showNumbersHelp` | Off for beginners: moves are labelled in words instead. | အစပြုသူများအတွက် ပိတ်ထားသည်။ ရွှေ့ကွက်များကို ကိန်းဂဏန်းအစား စကားလုံးဖြင့် ဖော်ပြသည်။ |
+| `settings.showNumbersHelp` | Off for beginners: moves are labelled in words instead. | အစပြုသူများအတွက် ပိတ်ထားသည်။ Move များကို ကိန်းဂဏန်းအစား စကားလုံးဖြင့် ဖော်ပြသည်။ |
 | `import.linkTitle` | Paste a game link | ပွဲ လင့်ခ်ကို ကူးထည့်ပါ |
 | `import.linkHelp` | Copy the link of a finished game on Chess.com or Lichess. | Chess.com သို့မဟုတ် Lichess ရှိ ပြီးဆုံးသွားသော ပွဲ၏ လင့်ခ်ကို ကူးယူပါ။ |
 | `import.usernameForLink` | Chess.com username of either player | ကစားသမား တစ်ဦးဦး၏ Chess.com အသုံးပြုသူအမည် |
@@ -163,36 +124,36 @@ _None._
 | `import.error.game-not-found` | We couldn't find that game. Check the username is one of the two players and the game is from the last 3 months. | ထိုပွဲကို ရှာမတွေ့ပါ။ အသုံးပြုသူအမည်သည် ကစားသမား နှစ်ဦးထဲမှ တစ်ဦး ဖြစ်ကြောင်းနှင့် ပွဲသည် နောက်ဆုံး 3 လအတွင်းက ဖြစ်ကြောင်း စစ်ဆေးပါ။ |
 | `import.error.network` | Couldn't reach the chess site. Check your connection and try again. | စစ်တုရင် ဝဘ်ဆိုက်သို့ မချိတ်ဆက်နိုင်ပါ။ အင်တာနက်ကို စစ်ဆေးပြီး ထပ်မံ ကြိုးစားပါ။ |
 | `import.error.unsupported` | Only standard chess games can be analysed. | ပုံမှန် စစ်တုရင်ပွဲများကိုသာ သုံးသပ်နိုင်သည်။ |
-| `explain.allowsMate` | This lets your opponent give checkmate with {reply}. | ဤရွှေ့ကွက်ကြောင့် ပြိုင်ဘက်သည် {reply} ဖြင့် ချက်မိ ပေးနိုင်သွားသည်။ |
-| `explain.allowsBackRankMate` | Your king is trapped on its back rank: {reply} is checkmate. | သင့်ဘုရင်သည် နောက်တန်းတွင် ပိတ်မိနေသည်- {reply} သည် ချက်မိ ဖြစ်သည်။ |
-| `explain.allowsForcedMate` | This allows your opponent a forced checkmate. | ဤရွှေ့ကွက်ကြောင့် ပြိုင်ဘက်သည် မလွဲမသွေ ချက်မိ ပေးနိုင်သွားသည်။ |
+| `explain.allowsMate` | This lets your opponent give checkmate with {reply}. | ဤ Move ကြောင့် ပြိုင်ဘက်သည် {reply} ဖြင့် Checkmate ပေးနိုင်သွားသည်။ |
+| `explain.allowsBackRankMate` | Your king is trapped on its back rank: {reply} is checkmate. | သင့် King သည် Back rank တွင် ပိတ်မိနေသည်- {reply} သည် Checkmate ဖြစ်သည်။ |
+| `explain.allowsForcedMate` | This allows your opponent a forced checkmate. | ဤ Move ကြောင့် ပြိုင်ဘက်သည် မလွဲမသွေ Checkmate ပေးနိုင်သွားသည်။ |
 | `explain.hangsPiece` | Your {piece} on {square} can now be taken for free. | {square} ရှိ သင့် {piece} ကို ယခု အလကား စား၍ ရသွားပြီ။ |
-| `explain.allowsFork` | This allows a fork: {reply} attacks your {target1} and {target2} at once. | ဤရွှေ့ကွက်ကြောင့် နှစ်ဖက်တိုက် ခံရနိုင်သည်- {reply} သည် သင့် {target1} နှင့် {target2} ကို တစ်ပြိုင်နက် တိုက်သည်။ |
-| `explain.allowsPin` | This allows {reply}, which pins your {pinned} to your {behind}. | ဤရွှေ့ကွက်ကြောင့် {reply} ဖြင့် သင့် {pinned} ကို နောက်ရှိ {behind} နှင့် ချုပ်ထားနိုင်သွားသည်။ |
+| `explain.allowsFork` | This allows a fork: {reply} attacks your {target1} and {target2} at once. | ဤ Move ကြောင့် Fork ခံရနိုင်သည်- {reply} သည် သင့် {target1} နှင့် {target2} ကို တစ်ပြိုင်နက် တိုက်သည်။ |
+| `explain.allowsPin` | This allows {reply}, which pins your {pinned} to your {behind}. | ဤ Move ကြောင့် {reply} ဖြင့် သင့် {pinned} ကို နောက်ရှိ {behind} နှင့် Pin လုပ်ထားနိုင်သွားသည်။ |
 | `explain.losesMaterial` | This loses material after {reply}. | {reply} ပြီးနောက် အရုပ် ဆုံးရှုံးမည်။ |
-| `explain.missedMate` | You missed checkmate: {best}. | ချက်မိ ပေးနိုင်သည်ကို လွတ်သွားသည်- {best}။ |
-| `explain.missedFork` | You missed a fork: {best} attacks the {target1} and the {target2} at once. | နှစ်ဖက်တိုက် လွတ်သွားသည်- {best} သည် {target1} နှင့် {target2} ကို တစ်ပြိုင်နက် တိုက်သည်။ |
+| `explain.missedMate` | You missed checkmate: {best}. | Checkmate ပေးနိုင်သည်ကို လွတ်သွားသည်- {best}။ |
+| `explain.missedFork` | You missed a fork: {best} attacks the {target1} and the {target2} at once. | Fork လွတ်သွားသည်- {best} သည် {target1} နှင့် {target2} ကို တစ်ပြိုင်နက် တိုက်သည်။ |
 | `explain.missedFreePiece` | You missed a free {piece}: {best} wins it. | အလကား ရနိုင်သော {piece} ကို လွတ်သွားသည်- {best} ဖြင့် စားနိုင်သည်။ |
-| `explain.missedPin` | You missed {best}, which pins the {pinned} to the {behind}. | {best} ကို လွတ်သွားသည်။ ၎င်းသည် {pinned} ကို နောက်ရှိ {behind} နှင့် ချုပ်ထားသည်။ |
-| `explain.worse` | This makes your position clearly worse. {best} was better. | ဤရွှေ့ကွက်ကြောင့် သင့်အနေအထား သိသိသာသာ ဆိုးသွားသည်။ {best} က ပိုကောင်းသည်။ |
+| `explain.missedPin` | You missed {best}, which pins the {pinned} to the {behind}. | {best} ကို လွတ်သွားသည်။ ၎င်းသည် {pinned} ကို နောက်ရှိ {behind} နှင့် Pin လုပ်ထားသည်။ |
+| `explain.worse` | This makes your position clearly worse. {best} was better. | ဤ Move ကြောင့် သင့်အနေအထား သိသိသာသာ ဆိုးသွားသည်။ {best} က ပိုကောင်းသည်။ |
 | `explain.inaccuracy` | A small slip. {best} was a little better. | အမှားလေး တစ်ခု။ {best} က အနည်းငယ် ပိုကောင်းသည်။ |
-| `explain.deliversMate` | Checkmate! The game is over. | ချက်မိ! ပွဲ ပြီးဆုံးပါပြီ။ |
-| `explain.goodFork` | A fork! Your {piece} attacks the {target1} and the {target2} at once. | နှစ်ဖက်တိုက်! သင့် {piece} သည် {target1} နှင့် {target2} ကို တစ်ပြိုင်နက် တိုက်နေသည်။ |
+| `explain.deliversMate` | Checkmate! The game is over. | Checkmate! ပွဲ ပြီးဆုံးပါပြီ။ |
+| `explain.goodFork` | A fork! Your {piece} attacks the {target1} and the {target2} at once. | Fork! သင့် {piece} သည် {target1} နှင့် {target2} ကို တစ်ပြိုင်နက် တိုက်နေသည်။ |
 | `explain.winsPiece` | You win a {piece} for free. | {piece} တစ်ခုကို အလကား ရလိုက်သည်။ |
-| `explain.goodPin` | This pins the {pinned} to the {behind}, so it cannot move safely. | ဤရွှေ့ကွက်က {pinned} ကို နောက်ရှိ {behind} နှင့် ချုပ်ထားသဖြင့် ၎င်းကို ဘေးကင်းစွာ မရွှေ့နိုင်တော့ပါ။ |
-| `explain.threatensMate` | This threatens checkmate with {threat}. | ဤရွှေ့ကွက်သည် {threat} ဖြင့် ချက်မိ ပေးရန် ခြိမ်းခြောက်နေသည်။ |
-| `explain.castles` | Castling tucks your king into safety and brings a rook into the game. | ရဲတိုက်ဝင်ခြင်းက သင့်ဘုရင်ကို လုံခြုံရာသို့ ပို့ပေးပြီး ရဲတိုက်တစ်ခုကို ကစားပွဲထဲ ခေါ်ဆောင်လာသည်။ |
-| `explain.check` | Check! Your opponent has to deal with the attack on the king. | ချက်! ပြိုင်ဘက်သည် ဘုရင်အပေါ် တိုက်ခိုက်မှုကို ဖြေရှင်းရမည်။ |
-| `explain.develops` | This brings a new piece into the game. | ဤရွှေ့ကွက်သည် အရုပ်အသစ်တစ်ခုကို ကစားပွဲထဲသို့ ခေါ်ဆောင်လာသည်။ |
-| `explain.center` | This takes control of the center. | ဤရွှေ့ကွက်က အလယ်ကွက်များကို ထိန်းချုပ်သည်။ |
+| `explain.goodPin` | This pins the {pinned} to the {behind}, so it cannot move safely. | ဤ Move က {pinned} ကို နောက်ရှိ {behind} နှင့် Pin လုပ်ထားသဖြင့် ၎င်းကို ဘေးကင်းစွာ မရွှေ့နိုင်တော့ပါ။ |
+| `explain.threatensMate` | This threatens checkmate with {threat}. | ဤ Move သည် {threat} ဖြင့် Checkmate ပေးရန် ခြိမ်းခြောက်နေသည်။ |
+| `explain.castles` | Castling tucks your king into safety and brings a rook into the game. | Castling က သင့် King ကို လုံခြုံရာသို့ ပို့ပေးပြီး Rook တစ်ခုကို ကစားပွဲထဲ ခေါ်ဆောင်လာသည်။ |
+| `explain.check` | Check! Your opponent has to deal with the attack on the king. | Check! ပြိုင်ဘက်သည် King အပေါ် တိုက်ခိုက်မှုကို ဖြေရှင်းရမည်။ |
+| `explain.develops` | This brings a new piece into the game. | ဤ Move သည် အရုပ်အသစ်တစ်ခုကို ကစားပွဲထဲသို့ ခေါ်ဆောင်လာသည်။ |
+| `explain.center` | This takes control of the center. | ဤ Move က အလယ်ကွက်များကို ထိန်းချုပ်သည်။ |
 | `explain.best` | The engine's top choice. | အင်ဂျင်၏ ပထမဆုံး ရွေးချယ်မှု ဖြစ်သည်။ |
-| `explain.good` | A solid move. | ခိုင်မာသော ရွှေ့ကွက်။ |
-| `explain.detail.backRank` | The pawns in front of your king block its escape. Moving one of them earlier would have given the king a square to run to. | သင့်ဘုရင်ရှေ့ရှိ နယ်များက ဘုရင် ထွက်ပြေးရာလမ်းကို ပိတ်ထားသည်။ ယင်းတို့ထဲမှ တစ်ခုကို စောစောက ရွှေ့ထားခဲ့လျှင် ဘုရင် ပြေးစရာ အကွက် ရှိခဲ့မည်။ |
-| `explain.detail.weakensShield` | Moving a pawn in front of your castled king leaves holes your opponent can use. | ရဲတိုက်ဝင်ထားသော ဘုရင်ရှေ့ရှိ နယ်ကို ရွှေ့လိုက်လျှင် ပြိုင်ဘက် အသုံးချနိုင်မည့် ဟာကွက်များ ကျန်ခဲ့သည်။ |
-| `explain.detail.losesCastling` | Moving this piece gives up the right to castle, so your king may stay stuck in the center. | ဤအရုပ်ကို ရွှေ့ခြင်းဖြင့် ရဲတိုက်ဝင်ခွင့် ဆုံးရှုံးသဖြင့် သင့်ဘုရင် အလယ်တွင် ပိတ်မိနေနိုင်သည်။ |
-| `explain.detail.earlyQueen` | Bringing the queen out early lets your opponent attack it while developing their pieces. | ဘုရင်မကို စောစီးစွာ ထုတ်လိုက်လျှင် ပြိုင်ဘက်က ၎င်း၏ အရုပ်များကို ထုတ်ရင်း ဘုရင်မကို တိုက်နိုင်သည်။ |
+| `explain.good` | A solid move. | ခိုင်မာသော Move။ |
+| `explain.detail.backRank` | The pawns in front of your king block its escape. Moving one of them earlier would have given the king a square to run to. | သင့် King ရှေ့ရှိ Pawn များက King ထွက်ပြေးရာလမ်းကို ပိတ်ထားသည်။ ယင်းတို့ထဲမှ တစ်ခုကို စောစောက ရွှေ့ထားခဲ့လျှင် King ပြေးစရာ Square ရှိခဲ့မည်။ |
+| `explain.detail.weakensShield` | Moving a pawn in front of your castled king leaves holes your opponent can use. | Castle လုပ်ထားသော King ရှေ့ရှိ Pawn ကို ရွှေ့လိုက်လျှင် ပြိုင်ဘက် အသုံးချနိုင်မည့် ဟာကွက်များ ကျန်ခဲ့သည်။ |
+| `explain.detail.losesCastling` | Moving this piece gives up the right to castle, so your king may stay stuck in the center. | ဤအရုပ်ကို ရွှေ့ခြင်းဖြင့် Castle လုပ်ခွင့် ဆုံးရှုံးသဖြင့် သင့် King အလယ်တွင် ပိတ်မိနေနိုင်သည်။ |
+| `explain.detail.earlyQueen` | Bringing the queen out early lets your opponent attack it while developing their pieces. | Queen ကို စောစီးစွာ ထုတ်လိုက်လျှင် ပြိုင်ဘက်က ၎င်း၏ အရုပ်များကို ထုတ်ရင်း Queen ကို တိုက်နိုင်သည်။ |
 | `explain.detail.bestWas` | Better was {best}. | {best} က ပိုကောင်းသည်။ |
-| `explain.detail.line` | The engine expects: {line} | အင်ဂျင်က မျှော်လင့်ထားသည့် ရွှေ့ကွက်များ: {line} |
+| `explain.detail.line` | The engine expects: {line} | အင်ဂျင်က မျှော်လင့်ထားသည့် Move များ: {line} |
 | `explain.moreDetail` | More detail | အသေးစိတ် |
 | `explain.lessDetail` | Less detail | အတိုချုပ် |
 | `explain.learnMore` | Learn about: | ဆက်လက် လေ့လာရန်: |
@@ -202,14 +163,14 @@ _None._
 | `play.random` | Random | ကျပန်း |
 | `play.level` | Level {level} | အဆင့် {level} |
 | `play.levelHelp` | Level 1 is for complete beginners. Level 8 is very strong. | အဆင့် 1 သည် လုံးဝ အစပြုသူများအတွက် ဖြစ်သည်။ အဆင့် 8 သည် အလွန် အားကောင်းသည်။ |
-| `play.warnBlunders` | Warn me before a blunder | အကြီးအကျယ် အမှား မလုပ်မီ သတိပေးပါ |
-| `play.warnBlundersHelp` | Before your move is played, the coach checks it and lets you take it back. | သင့်ရွှေ့ကွက်ကို မရွှေ့မီ နည်းပြက စစ်ဆေးပြီး နောက်ပြန်ယူခွင့် ပေးသည်။ |
+| `play.warnBlunders` | Warn me before a blunder | Blunder မလုပ်မီ သတိပေးပါ |
+| `play.warnBlundersHelp` | Before your move is played, the coach checks it and lets you take it back. | သင့် Move ကို မရွှေ့မီ နည်းပြက စစ်ဆေးပြီး နောက်ပြန်ယူခွင့် ပေးသည်။ |
 | `play.start` | Start game | ပွဲ စတင်ရန် |
 | `play.yourMove` | Your move | သင့်အလှည့် |
 | `play.thinking` | The computer is thinking… | ကွန်ပျူတာ စဉ်းစားနေသည်… |
-| `play.checking` | Checking your move… | သင့်ရွှေ့ကွက်ကို စစ်ဆေးနေသည်… |
+| `play.checking` | Checking your move… | သင့် Move ကို စစ်ဆေးနေသည်… |
 | `play.hint` | Hint | အရိပ်အမြွက် |
-| `play.showMove` | Show the move | ရွှေ့ကွက်ကို ပြရန် |
+| `play.showMove` | Show the move | Move ကို ပြရန် |
 | `play.takeback` | Take back | နောက်ပြန်ရန် |
 | `play.resign` | Resign | အရှုံးပေးရန် |
 | `play.newGame` | New game | ပွဲသစ် |
@@ -219,22 +180,22 @@ _None._
 | `play.drawn` | The game is a draw. | ပွဲ သရေ ကျသည်။ |
 | `play.you` | You | သင် |
 | `play.computer` | Computer (level {level}) | ကွန်ပျူတာ (အဆင့် {level}) |
-| `play.warning.title` | Careful: this looks like a blunder | သတိ- ဤရွှေ့ကွက်သည် အကြီးအကျယ် အမှား ဖြစ်ပုံရသည် |
+| `play.warning.title` | Careful: this looks like a blunder | သတိ- ဤ Move သည် Blunder ဖြစ်ပုံရသည် |
 | `play.warning.takeBack` | Take it back | နောက်ပြန်ယူရန် |
 | `play.warning.playAnyway` | Play it anyway | မည်သို့ပင်ဖြစ်စေ ရွှေ့မည် |
-| `play.promote` | Promote to: | ရာထူးတိုးရန်: |
-| `hint.mate` | There is a checkmate in one move. Can you find it? | တစ်ကွက်တည်းဖြင့် ချက်မိ ပေးနိုင်သည်။ ရှာနိုင်မလား။ |
+| `play.promote` | Promote to: | Promote လုပ်ရန်: |
+| `hint.mate` | There is a checkmate in one move. Can you find it? | တစ်ကွက်တည်းဖြင့် Checkmate ပေးနိုင်သည်။ ရှာနိုင်မလား။ |
 | `hint.underAttack` | Your {piece} on {square} is under attack. Keep it safe. | {square} ရှိ သင့် {piece} တိုက်ခိုက်ခံနေရသည်။ ဘေးကင်းအောင် ထားပါ။ |
-| `hint.fork` | Look for a move that attacks two pieces at once. | အရုပ် နှစ်ခုကို တစ်ပြိုင်နက် တိုက်နိုင်သော ရွှေ့ကွက်ကို ရှာပါ။ |
+| `hint.fork` | Look for a move that attacks two pieces at once. | အရုပ် နှစ်ခုကို တစ်ပြိုင်နက် တိုက်နိုင်သော Move ကို ရှာပါ။ |
 | `hint.freePiece` | One of your opponent's pieces is undefended. Can you win it? | ပြိုင်ဘက်၏ အရုပ်တစ်ခုကို ကာကွယ်မထားပါ။ စားနိုင်မလား။ |
-| `hint.pin` | Look for a pin: attack a piece that has a more valuable one behind it. | ချုပ်ထားနိုင်သည့် ရွှေ့ကွက်ကို ရှာပါ- နောက်တွင် ပိုတန်ဖိုးကြီးသော အရုပ်ရှိသည့် အရုပ်ကို တိုက်ပါ။ |
-| `hint.threat` | Look for a move that threatens checkmate. | ချက်မိ ပေးရန် ခြိမ်းခြောက်နိုင်သော ရွှေ့ကွက်ကို ရှာပါ။ |
-| `hint.castle` | Think about getting your king to safety. | သင့်ဘုရင်ကို လုံခြုံရာသို့ ပို့ရန် စဉ်းစားပါ။ |
-| `hint.check` | Look for a useful check. | အသုံးဝင်သော ချက်ကို ရှာပါ။ |
+| `hint.pin` | Look for a pin: attack a piece that has a more valuable one behind it. | Pin လုပ်ထားနိုင်သည့် Move ကို ရှာပါ- နောက်တွင် ပိုတန်ဖိုးကြီးသော အရုပ်ရှိသည့် အရုပ်ကို တိုက်ပါ။ |
+| `hint.threat` | Look for a move that threatens checkmate. | Checkmate ပေးရန် ခြိမ်းခြောက်နိုင်သော Move ကို ရှာပါ။ |
+| `hint.castle` | Think about getting your king to safety. | သင့် King ကို လုံခြုံရာသို့ ပို့ရန် စဉ်းစားပါ။ |
+| `hint.check` | Look for a useful check. | အသုံးဝင်သော Check ကို ရှာပါ။ |
 | `hint.develop` | Bring another piece into the game. | နောက်ထပ် အရုပ်တစ်ခုကို ကစားပွဲထဲ ထုတ်ပါ။ |
 | `hint.center` | Fight for the center squares. | အလယ်ကွက်များအတွက် ယှဉ်ပြိုင်ပါ။ |
 | `hint.capture` | Look at the captures available. | စားနိုင်သော အရုပ်များကို ကြည့်ပါ။ |
-| `hint.general` | Look at checks, captures and threats first, then improve your worst piece. | ချက်၊ စားကွက်နှင့် ခြိမ်းခြောက်မှုများကို အရင်ကြည့်ပါ၊ ထို့နောက် အားအနည်းဆုံး အရုပ်ကို ပိုကောင်းသော နေရာသို့ ရွှေ့ပါ။ |
+| `hint.general` | Look at checks, captures and threats first, then improve your worst piece. | Check၊ စားကွက်နှင့် ခြိမ်းခြောက်မှုများကို အရင်ကြည့်ပါ၊ ထို့နောက် အားအနည်းဆုံး အရုပ်ကို ပိုကောင်းသော နေရာသို့ ရွှေ့ပါ။ |
 | `lessons.title` | Lessons | သင်ခန်းစာများ |
 | `lessons.subtitle` | Short games that each teach one idea. Finish a lesson to open the next one. | ပွဲတိုလေး တစ်ခုစီက အယူအဆ တစ်ခုစီကို သင်ပေးသည်။ နောက်သင်ခန်းစာကို ဖွင့်ရန် လက်ရှိ သင်ခန်းစာကို ပြီးအောင် လုပ်ပါ။ |
 | `lessons.done` | Done | ပြီးပါပြီ |
@@ -243,7 +204,7 @@ _None._
 | `lesson.yourMove` | Your move | သင့်အလှည့် |
 | `lesson.opponentThinking` | The opponent is replying… | ပြိုင်ဘက် ပြန်ရွှေ့နေသည်… |
 | `lesson.hint` | Hint | အရိပ်အမြွက် |
-| `lesson.showMove` | Show the move | ရွှေ့ကွက်ကို ပြရန် |
+| `lesson.showMove` | Show the move | Move ကို ပြရန် |
 | `lesson.tryAgain` | Try again | ထပ်ကြိုးစားပါ |
 | `lesson.restart` | Start over | အစက ပြန်စရန် |
 | `lesson.passed` | Lesson complete! | သင်ခန်းစာ ပြီးဆုံးပါပြီ! |
@@ -276,42 +237,42 @@ _None._
 
 | Concept | English | Burmese |
 | --- | --- | --- |
-| `back-rank-mate` | A rook or queen checkmates a king that is trapped on its first rank by its own pawns. Giving the king an escape square in time prevents it. | ရဲတိုက် သို့မဟုတ် ဘုရင်မက ကိုယ်ပိုင် နယ်များကြောင့် ပထမတန်းတွင် ပိတ်မိနေသော ဘုရင်ကို ချက်မိ ပေးခြင်း ဖြစ်သည်။ ဘုရင်အတွက် ပြေးစရာ အကွက်ကို အချိန်မီ ဖန်တီးထားလျှင် ကာကွယ်နိုင်သည်။ |
-| `bishop-pair` | Having both bishops when the opponent does not. Together they cover squares of both colours and are often an advantage in open positions. | ပြိုင်ဘက်တွင် မရှိချိန်၌ ဘိရှော့ နှစ်ခုလုံး ရှိနေခြင်း ဖြစ်သည်။ ၎င်းတို့ နှစ်ခုပေါင်း၍ အရောင် နှစ်မျိုးလုံးရှိ အကွက်များကို ထိန်းနိုင်ပြီး ပွင့်နေသော အနေအထားများတွင် အားသာချက် ဖြစ်လေ့ရှိသည်။ |
-| `capture` | Taking an opponent's piece by moving onto its square. Pawns capture one square diagonally forward, which is different from how they move. | ပြိုင်ဘက်၏ အရုပ်ရှိရာ အကွက်ပေါ်သို့ ရွှေ့၍ ထိုအရုပ်ကို စားခြင်း ဖြစ်သည်။ နယ်သည် ရှေ့သို့ ထောင့်ဖြတ် တစ်ကွက် စားပြီး ၎င်း၏ သွားပုံနှင့် ကွဲပြားသည်။ |
-| `castling` | A special move of the king and a rook: the king moves two squares toward the rook, and the rook moves to the square the king crossed. It is not allowed if the king is in check, would pass through or land on an attacked square, if either piece has already moved, or if any square between them is occupied. | ဘုရင်နှင့် ရဲတိုက်၏ အထူး ရွှေ့ကွက် ဖြစ်သည်- ဘုရင်သည် ရဲတိုက်ဘက်သို့ နှစ်ကွက် ရွှေ့ပြီး ရဲတိုက်သည် ဘုရင် ဖြတ်ကျော်သွားသော အကွက်သို့ ရွှေ့သည်။ ဘုရင် ချက်ခံနေရလျှင်၊ တိုက်ခိုက်ခံနေရသော အကွက်ကို ဖြတ်ရမည် သို့မဟုတ် ထိုအကွက်ပေါ် ရောက်မည်ဆိုလျှင်၊ အရုပ် တစ်ခုခု ရွှေ့ပြီးသား ဖြစ်လျှင်၊ သို့မဟုတ် ကြားရှိ အကွက်တစ်ခုခုတွင် အရုပ်ရှိနေလျှင် ရဲတိုက်ဝင်၍ မရပါ။ |
-| `center-control` | Occupying or attacking the central squares d4, d5, e4 and e5. Pieces in the center control more squares and can quickly reach either side of the board. | အလယ်ကွက် d4၊ d5၊ e4 နှင့် e5 တို့ကို နေရာယူခြင်း သို့မဟုတ် တိုက်ခိုက်ထားခြင်း ဖြစ်သည်။ အလယ်ရှိ အရုပ်များသည် အကွက် ပိုများများကို ထိန်းနိုင်ပြီး ဘုတ်၏ မည်သည့်ဘက်သို့မဆို လျင်မြန်စွာ ရောက်နိုင်သည်။ |
-| `check` | An attack on the king. The player in check must end it at once: move the king, block the attack, or capture the attacking piece. | ဘုရင်ကို တိုက်ခိုက်ခြင်း ဖြစ်သည်။ ချက်ခံရသူသည် ချက်ကို ချက်ချင်း ဖြေရှင်းရမည်- ဘုရင်ကို ရွှေ့ခြင်း၊ တိုက်ခိုက်မှုကို ကြားခံပိတ်ခြင်း သို့မဟုတ် တိုက်ခိုက်နေသော အရုပ်ကို စားခြင်း။ |
-| `checkmate` | Check with no legal way out. Checkmate ends the game, and the side giving it wins. | လွတ်မြောက်ရန် နည်းလမ်း မရှိတော့သော ချက် ဖြစ်သည်။ ချက်မိ ဖြစ်လျှင် ပွဲ ပြီးဆုံးပြီး ချက်မိ ပေးသူဘက်က နိုင်သည်။ |
+| `back-rank-mate` | A rook or queen checkmates a king that is trapped on its first rank by its own pawns. Giving the king an escape square in time prevents it. | Rook သို့မဟုတ် Queen က ကိုယ်ပိုင် Pawn များကြောင့် ပထမ Rank တွင် ပိတ်မိနေသော King ကို Checkmate ပေးခြင်း ဖြစ်သည်။ King အတွက် ပြေးစရာ Square ကို အချိန်မီ ဖန်တီးထားလျှင် ကာကွယ်နိုင်သည်။ |
+| `bishop-pair` | Having both bishops when the opponent does not. Together they cover squares of both colours and are often an advantage in open positions. | ပြိုင်ဘက်တွင် မရှိချိန်၌ Bishop နှစ်ခုလုံး ရှိနေခြင်း ဖြစ်သည်။ ၎င်းတို့ နှစ်ခုပေါင်း၍ အရောင် နှစ်မျိုးလုံးရှိ Square များကို ထိန်းနိုင်ပြီး ပွင့်နေသော အနေအထားများတွင် အားသာချက် ဖြစ်လေ့ရှိသည်။ |
+| `capture` | Taking an opponent's piece by moving onto its square. Pawns capture one square diagonally forward, which is different from how they move. | ပြိုင်ဘက်၏ အရုပ်ရှိရာ Square ပေါ်သို့ ရွှေ့၍ ထိုအရုပ်ကို စားခြင်း ဖြစ်သည်။ Pawn သည် ရှေ့သို့ ထောင့်ဖြတ် တစ်ကွက် စားပြီး ၎င်း၏ သွားပုံနှင့် ကွဲပြားသည်။ |
+| `castling` | A special move of the king and a rook: the king moves two squares toward the rook, and the rook moves to the square the king crossed. It is not allowed if the king is in check, would pass through or land on an attacked square, if either piece has already moved, or if any square between them is occupied. | King နှင့် Rook ၏ အထူး Move ဖြစ်သည်- King သည် Rook ဘက်သို့ နှစ်ကွက် ရွှေ့ပြီး Rook သည် King ဖြတ်ကျော်သွားသော Square သို့ ရွှေ့သည်။ King Check ခံနေရလျှင်၊ တိုက်ခိုက်ခံနေရသော Square ကို ဖြတ်ရမည် သို့မဟုတ် ထို Square ပေါ် ရောက်မည်ဆိုလျှင်၊ အရုပ် တစ်ခုခု ရွှေ့ပြီးသား ဖြစ်လျှင်၊ သို့မဟုတ် ကြားရှိ Square တစ်ခုခုတွင် အရုပ်ရှိနေလျှင် Castle လုပ်၍ မရပါ။ |
+| `center-control` | Occupying or attacking the central squares d4, d5, e4 and e5. Pieces in the center control more squares and can quickly reach either side of the board. | အလယ်ကွက် d4၊ d5၊ e4 နှင့် e5 တို့ကို နေရာယူခြင်း သို့မဟုတ် တိုက်ခိုက်ထားခြင်း ဖြစ်သည်။ အလယ်ရှိ အရုပ်များသည် Square ပိုများများကို ထိန်းနိုင်ပြီး ဘုတ်၏ မည်သည့်ဘက်သို့မဆို လျင်မြန်စွာ ရောက်နိုင်သည်။ |
+| `check` | An attack on the king. The player in check must end it at once: move the king, block the attack, or capture the attacking piece. | King ကို တိုက်ခိုက်ခြင်း ဖြစ်သည်။ Check ခံရသူသည် Check ကို ချက်ချင်း ဖြေရှင်းရမည်- King ကို ရွှေ့ခြင်း၊ တိုက်ခိုက်မှုကို ကြားခံပိတ်ခြင်း သို့မဟုတ် တိုက်ခိုက်နေသော အရုပ်ကို စားခြင်း။ |
+| `checkmate` | Check with no legal way out. Checkmate ends the game, and the side giving it wins. | လွတ်မြောက်ရန် နည်းလမ်း မရှိတော့သော Check ဖြစ်သည်။ Checkmate ဖြစ်လျှင် ပွဲ ပြီးဆုံးပြီး Checkmate ပေးသူဘက်က နိုင်သည်။ |
 | `defending` | Making sure a piece is protected, so that if the opponent captures it you can capture back. | အရုပ်တစ်ခုကို ကာကွယ်ထားခြင်း ဖြစ်သည်။ ပြိုင်ဘက်က ၎င်းကို စားလျှင် သင်က ပြန်စားနိုင်စေရန် ဖြစ်သည်။ |
-| `development` | Bringing knights and bishops off their starting squares so they join the game. In the opening, develop quickly and avoid moving the same piece twice without a good reason. | မြင်းနှင့် ဘိရှော့များကို ၎င်းတို့၏ စတင်နေရာမှ ထုတ်၍ ကစားပွဲထဲ ပါဝင်စေခြင်း ဖြစ်သည်။ ပွဲဦးပိုင်းတွင် အရုပ်များကို လျင်မြန်စွာ ထုတ်ပြီး အကြောင်းပြချက် ကောင်းမရှိဘဲ အရုပ်တစ်ခုတည်းကို နှစ်ကြိမ် မရွှေ့ပါနှင့်။ |
+| `development` | Bringing knights and bishops off their starting squares so they join the game. In the opening, develop quickly and avoid moving the same piece twice without a good reason. | Knight နှင့် Bishop များကို ၎င်းတို့၏ စတင်နေရာမှ ထုတ်၍ ကစားပွဲထဲ ပါဝင်စေခြင်း ဖြစ်သည်။ Opening တွင် အရုပ်များကို လျင်မြန်စွာ ထုတ်ပြီး အကြောင်းပြချက် ကောင်းမရှိဘဲ အရုပ်တစ်ခုတည်းကို နှစ်ကြိမ် မရွှေ့ပါနှင့်။ |
 | `discovered-attack` | Moving one piece uncovers an attack by another piece behind it. The piece that moves can make its own threat, so the opponent faces two threats at once. | အရုပ်တစ်ခုကို ရွှေ့လိုက်ခြင်းဖြင့် ၎င်းနောက်ရှိ အခြားအရုပ်၏ တိုက်ခိုက်မှု ပေါ်လာခြင်း ဖြစ်သည်။ ရွှေ့သော အရုပ်ကလည်း ကိုယ်ပိုင် ခြိမ်းခြောက်မှု ပြုလုပ်နိုင်သဖြင့် ပြိုင်ဘက်သည် ခြိမ်းခြောက်မှု နှစ်ခုကို တစ်ပြိုင်နက် ရင်ဆိုင်ရသည်။ |
-| `double-check` | Check from two pieces at the same time, usually created by a discovered attack. The only defence is to move the king. | အရုပ် နှစ်ခုက တစ်ပြိုင်နက် ချက်ပေးခြင်း ဖြစ်ပြီး များသောအားဖြင့် ဖွင့်ထုတ် တိုက်ခိုက်ခြင်းမှ ဖြစ်ပေါ်သည်။ ကာကွယ်ရန် တစ်ခုတည်းသော နည်းမှာ ဘုရင်ကို ရွှေ့ခြင်း ဖြစ်သည်။ |
-| `doubled-pawns` | Two pawns of the same colour on one file, usually after a capture. They often become weak because they cannot protect each other. | အရောင်တူ နယ် နှစ်ခု ဒေါင်လိုက်တန်း တစ်ခုတည်းတွင် ရှိနေခြင်း ဖြစ်ပြီး များသောအားဖြင့် စားပြီးနောက် ဖြစ်တတ်သည်။ ၎င်းတို့ အချင်းချင်း မကာကွယ်နိုင်သဖြင့် အားနည်းချက် ဖြစ်လာတတ်သည်။ |
-| `en-passant` | When a pawn moves two squares from its starting square and lands beside an enemy pawn, that enemy pawn may capture it as if it had moved only one square. It must be done on the very next move or the chance is lost. | နယ်တစ်ခုသည် ၎င်း၏ စတင်ကွက်မှ နှစ်ကွက် ရွှေ့၍ ပြိုင်ဘက် နယ်၏ ဘေးတွင် ရောက်လာလျှင် ထိုပြိုင်ဘက် နယ်က ၎င်းကို တစ်ကွက်သာ ရွှေ့ခဲ့သကဲ့သို့ စားနိုင်သည်။ ချက်ချင်း နောက်ရွှေ့ကွက်တွင်သာ စားနိုင်ပြီး မစားလျှင် အခွင့်အရေး ဆုံးရှုံးသည်။ |
-| `endgame` | The final phase, with few pieces left. The king becomes an active fighting piece and passed pawns become very important. | အရုပ် အနည်းငယ်သာ ကျန်တော့သော နောက်ဆုံး အပိုင်း ဖြစ်သည်။ ဘုရင်သည် တက်ကြွစွာ တိုက်ခိုက်သည့် အရုပ် ဖြစ်လာပြီး လွတ်မြောက် နယ်များ အလွန် အရေးကြီးလာသည်။ |
-| `fork` | One piece attacks two or more enemy pieces at the same time, so the opponent can save only one. Knights are famous for forks. | အရုပ်တစ်ခုက ပြိုင်ဘက် အရုပ် နှစ်ခု သို့မဟုတ် ထို့ထက်ပိုသော အရုပ်များကို တစ်ပြိုင်နက် တိုက်ခိုက်သဖြင့် ပြိုင်ဘက်သည် တစ်ခုကိုသာ ကယ်နိုင်သည်။ မြင်းသည် နှစ်ဖက်တိုက်ရာတွင် နာမည်ကြီးသည်။ |
-| `hanging-piece` | A piece that is attacked and not defended, or attacked by a cheaper piece. It can be taken for free. Checking for hanging pieces before every move prevents most beginner blunders. | တိုက်ခိုက်ခံနေရပြီး ကာကွယ်မထားသော အရုပ်၊ သို့မဟုတ် ၎င်းထက် တန်ဖိုးနည်းသော အရုပ်က တိုက်နေသော အရုပ် ဖြစ်သည်။ ၎င်းကို အလကား စားနိုင်သည်။ ရွှေ့ကွက်တိုင်း မရွှေ့မီ အကာအကွယ်မဲ့ အရုပ်များကို စစ်ဆေးခြင်းဖြင့် အစပြုသူ အမှားအများစုကို ကာကွယ်နိုင်သည်။ |
-| `isolated-pawn` | A pawn with no friendly pawns on the files next to it. No pawn can defend it, so it can become a target, although it can also support active piece play. | ဘေးချင်းကပ် ဒေါင်လိုက်တန်းများတွင် မိမိဘက် နယ် မရှိသော နယ် ဖြစ်သည်။ မည်သည့် နယ်ကမျှ ကာကွယ်မပေးနိုင်သဖြင့် ပစ်မှတ် ဖြစ်လာနိုင်သော်လည်း အရုပ်များ တက်ကြွစွာ ကစားနိုင်ရန်လည်း ကူညီပေးနိုင်သည်။ |
-| `king-safety` | Keeping the king protected from attack, usually by castling early and keeping pawns in front of it. | ဘုရင်ကို တိုက်ခိုက်မှုမှ ကာကွယ်ထားခြင်း ဖြစ်ပြီး များသောအားဖြင့် စောစီးစွာ ရဲတိုက်ဝင်ခြင်းနှင့် ဘုရင်ရှေ့တွင် နယ်များ ထားရှိခြင်းဖြင့် ပြုလုပ်သည်။ |
-| `material` | The value of the pieces each side has. A common guide: pawn 1, knight 3, bishop 3, rook 5, queen 9. Being ahead in material usually means being ahead in the game. | ဘက်တစ်ဖက်စီတွင် ရှိသော အရုပ်များ၏ တန်ဖိုး ဖြစ်သည်။ အသုံးများသော လမ်းညွှန်- နယ် 1၊ မြင်း 3၊ ဘိရှော့ 3၊ ရဲတိုက် 5၊ ဘုရင်မ 9။ အရုပ်အင်အား သာလျှင် များသောအားဖြင့် ပွဲတွင် သာနေသည်ဟု ဆိုလိုသည်။ |
-| `middlegame` | The phase after the opening, while most pieces are still on the board. Plans and tactics decide the game here. | ပွဲဦးပိုင်းနောက် အရုပ်အများစု ဘုတ်ပေါ်တွင် ရှိနေဆဲ အပိုင်း ဖြစ်သည်။ ဤအပိုင်းတွင် အစီအစဉ်များနှင့် တိုက်ကွက်များက ပွဲကို ဆုံးဖြတ်သည်။ |
-| `open-file` | A file with no pawns on it. Rooks and queens are strongest on open files, where they can reach deep into the opponent's position. | နယ် တစ်ခုမျှ မရှိသော ဒေါင်လိုက်တန်း ဖြစ်သည်။ ရဲတိုက်နှင့် ဘုရင်မတို့သည် ပွင့်နေသော ဒေါင်လိုက်တန်းများတွင် အားအကောင်းဆုံး ဖြစ်ပြီး ပြိုင်ဘက်၏ နယ်မြေထဲ နက်နက်ရှိုင်းရှိုင်း ရောက်နိုင်သည်။ |
-| `opening` | The first phase of the game. The main goals are to develop the pieces, fight for the center and castle. | ပွဲ၏ ပထမ အပိုင်း ဖြစ်သည်။ အဓိက ရည်မှန်းချက်များမှာ အရုပ်များ ထုတ်ခြင်း၊ အလယ်အတွက် ယှဉ်ပြိုင်ခြင်းနှင့် ရဲတိုက်ဝင်ခြင်း ဖြစ်သည်။ |
-| `outpost` | A square, usually in the opponent's half, that no enemy pawn can attack. A piece there, often a knight supported by a pawn, is very hard to remove. | ပြိုင်ဘက် နယ်များ မတိုက်နိုင်သော အကွက် ဖြစ်ပြီး များသောအားဖြင့် ပြိုင်ဘက်၏ ဘုတ်တစ်ဝက်တွင် ရှိသည်။ ထိုနေရာရှိ အရုပ် (များသောအားဖြင့် နယ်က ကာကွယ်ထားသော မြင်း) ကို ဖယ်ရှားရန် အလွန်ခက်သည်။ |
-| `passed-pawn` | A pawn with no enemy pawns in front of it on its own file or the files next to it. Only pieces can stop it from promoting. | မိမိ ဒေါင်လိုက်တန်း သို့မဟုတ် ဘေးချင်းကပ် ဒေါင်လိုက်တန်းများတွင် ရှေ့၌ ပြိုင်ဘက် နယ် မရှိသော နယ် ဖြစ်သည်။ ၎င်း ရာထူးတိုးခြင်းကို အရုပ်များကသာ တားနိုင်သည်။ |
-| `pawn-shield` | The pawns in front of a castled king. Moving them creates weak squares that the opponent can attack. | ရဲတိုက်ဝင်ထားသော ဘုရင်ရှေ့ရှိ နယ်များ ဖြစ်သည်။ ၎င်းတို့ကို ရွှေ့လျှင် ပြိုင်ဘက် တိုက်ခိုက်နိုင်မည့် အားနည်းသော အကွက်များ ဖြစ်ပေါ်သည်။ |
-| `pawn-structure` | The arrangement of both sides' pawns. Pawns cannot move backward, so the structure shapes the plans for the whole game. | ဘက်နှစ်ဖက်လုံး၏ နယ်များ နေရာချထားပုံ ဖြစ်သည်။ နယ်များ နောက်ပြန် မရွှေ့နိုင်သဖြင့် ဖွဲ့စည်းပုံက ပွဲတစ်ပွဲလုံး၏ အစီအစဉ်များကို ပုံဖော်သည်။ |
-| `piece-activity` | How many useful squares a piece controls. An active piece helps in attack and defence; a passive piece is blocked or stuck guarding. | အရုပ်တစ်ခု ထိန်းချုပ်ထားသော အသုံးဝင်သည့် အကွက် အရေအတွက် ဖြစ်သည်။ တက်ကြွသော အရုပ်သည် တိုက်ခိုက်ရာတွင်ရော ကာကွယ်ရာတွင်ပါ ကူညီသည်။ တက်ကြွမှု မရှိသော အရုပ်မှာ ပိတ်ဆို့ခံထားရ သို့မဟုတ် စောင့်ကြပ်ရင်း ပိတ်မိနေသည်။ |
-| `piece-movement` | How each piece moves: the king one square in any direction, the queen any distance in any direction, the rook along ranks and files, the bishop along diagonals, the knight in an L-shape that can jump over pieces, and the pawn straight forward one square (or two from its starting square). | အရုပ်တစ်ခုစီ သွားပုံ- ဘုရင်သည် မည်သည့် ဦးတည်ရာသို့မဆို တစ်ကွက်၊ ဘုရင်မသည် မည်သည့် ဦးတည်ရာသို့မဆို အကွာအဝေး အကန့်အသတ်မရှိ၊ ရဲတိုက်သည် အလျားလိုက်နှင့် ဒေါင်လိုက်တန်းများအတိုင်း၊ ဘိရှော့သည် ထောင့်ဖြတ်တန်းများအတိုင်း၊ မြင်းသည် အရုပ်များကို ကျော်ခုန်နိုင်သော L ပုံစံဖြင့်၊ နယ်သည် ရှေ့သို့ တည့်တည့် တစ်ကွက် (စတင်ကွက်မှဆိုလျှင် နှစ်ကွက်) သွားသည်။ |
-| `pin` | A piece cannot move without exposing a more valuable piece behind it. When the piece behind is the king, moving the pinned piece is illegal. | အရုပ်တစ်ခုသည် ၎င်းနောက်ရှိ ပိုတန်ဖိုးကြီးသော အရုပ်ကို ပေါ်သွားစေမည်ဖြစ်၍ မရွှေ့နိုင်ခြင်း ဖြစ်သည်။ နောက်ရှိ အရုပ်သည် ဘုရင် ဖြစ်လျှင် ချုပ်ထားခံရသော အရုပ်ကို ရွှေ့ခြင်းသည် စည်းမျဉ်းနှင့် မညီပါ။ |
-| `promotion` | A pawn that reaches the last rank is replaced by a queen, rook, bishop or knight of the same colour. Players choose a queen almost every time. | နောက်ဆုံးတန်းသို့ ရောက်သော နယ်ကို အရောင်တူ ဘုရင်မ၊ ရဲတိုက်၊ ဘိရှော့ သို့မဟုတ် မြင်းဖြင့် အစားထိုးခြင်း ဖြစ်သည်။ ကစားသမားများသည် အမြဲနီးပါး ဘုရင်မကို ရွေးကြသည်။ |
-| `semi-open-file` | A file with only the opponent's pawns on it. A rook there puts pressure on the enemy pawn. | ပြိုင်ဘက်၏ နယ်များသာ ရှိသော ဒေါင်လိုက်တန်း ဖြစ်သည်။ ထိုတန်းရှိ ရဲတိုက်သည် ပြိုင်ဘက် နယ်ကို ဖိအားပေးသည်။ |
-| `skewer` | Like a pin in reverse: a valuable piece is attacked and has to move, exposing a less valuable piece behind it to capture. | ချုပ်ထားခြင်းကို ပြောင်းပြန်လှန်ထားသကဲ့သို့ ဖြစ်သည်- တန်ဖိုးကြီးသော အရုပ်ကို တိုက်ခိုက်သဖြင့် ၎င်း ရွှေ့ရပြီး နောက်ရှိ တန်ဖိုးနည်းသော အရုပ် စားခံရနိုင်သည်။ |
-| `space` | Control of more squares, especially in the opponent's half, usually gained with advanced pawns. More space gives your pieces more room to move. | အကွက် ပိုများများကို ထိန်းချုပ်ထားခြင်း ဖြစ်ပြီး အထူးသဖြင့် ပြိုင်ဘက်၏ ဘုတ်တစ်ဝက်တွင် ဖြစ်သည်။ များသောအားဖြင့် ရှေ့တိုးထားသော နယ်များဖြင့် ရရှိသည်။ နေရာ ပိုကျယ်လျှင် သင့်အရုပ်များ လှုပ်ရှားရန် နေရာ ပိုရသည်။ |
-| `stalemate` | The player to move is not in check but has no legal move. The game is a draw, so the side that is winning must avoid it. | ရွှေ့ရမည့်သူသည် ချက်မခံရသော်လည်း စည်းမျဉ်းနှင့်ညီသော ရွှေ့ကွက် မရှိခြင်း ဖြစ်သည်။ ပွဲ သရေ ကျသဖြင့် နိုင်နေသောဘက်က ၎င်းကို ရှောင်ရမည်။ |
-| `tactic` | A short, forcing sequence of moves that wins material or gives checkmate. Tactics usually begin with checks, captures or threats. | အရုပ် ရရှိစေသော သို့မဟုတ် ချက်မိ ပေးနိုင်သော တိုတောင်းပြီး ပြိုင်ဘက်ကို ရွေးစရာ မရှိအောင် ဖိအားပေးသည့် ရွှေ့ကွက် အစဉ် ဖြစ်သည်။ တိုက်ကွက်များသည် များသောအားဖြင့် ချက်၊ စားကွက် သို့မဟုတ် ခြိမ်းခြောက်မှုဖြင့် စတင်သည်။ |
-| `threat` | A move that prepares to win something on the next move, such as attacking an undefended piece or threatening checkmate. After every opponent move, ask what it threatens. | နောက်ရွှေ့ကွက်တွင် တစ်ခုခု ရယူရန် ပြင်ဆင်သော ရွှေ့ကွက် ဖြစ်သည်၊ ဥပမာ ကာကွယ်မထားသော အရုပ်ကို တိုက်ခြင်း သို့မဟုတ် ချက်မိ ပေးရန် ခြိမ်းခြောက်ခြင်း။ ပြိုင်ဘက် ရွှေ့တိုင်း ၎င်းက ဘာကို ခြိမ်းခြောက်နေသလဲ မေးပါ။ |
+| `double-check` | Check from two pieces at the same time, usually created by a discovered attack. The only defence is to move the king. | အရုပ် နှစ်ခုက တစ်ပြိုင်နက် Check ပေးခြင်း ဖြစ်ပြီး များသောအားဖြင့် Discovered attack မှ ဖြစ်ပေါ်သည်။ ကာကွယ်ရန် တစ်ခုတည်းသော နည်းမှာ King ကို ရွှေ့ခြင်း ဖြစ်သည်။ |
+| `doubled-pawns` | Two pawns of the same colour on one file, usually after a capture. They often become weak because they cannot protect each other. | အရောင်တူ Pawn နှစ်ခု File တစ်ခုတည်းတွင် ရှိနေခြင်း ဖြစ်ပြီး များသောအားဖြင့် စားပြီးနောက် ဖြစ်တတ်သည်။ ၎င်းတို့ အချင်းချင်း မကာကွယ်နိုင်သဖြင့် အားနည်းချက် ဖြစ်လာတတ်သည်။ |
+| `en-passant` | When a pawn moves two squares from its starting square and lands beside an enemy pawn, that enemy pawn may capture it as if it had moved only one square. It must be done on the very next move or the chance is lost. | Pawn တစ်ခုသည် ၎င်း၏ စတင်ကွက်မှ နှစ်ကွက် ရွှေ့၍ ပြိုင်ဘက် Pawn ၏ ဘေးတွင် ရောက်လာလျှင် ထိုပြိုင်ဘက် Pawn က ၎င်းကို တစ်ကွက်သာ ရွှေ့ခဲ့သကဲ့သို့ စားနိုင်သည်။ ချက်ချင်း နောက် Move တွင်သာ စားနိုင်ပြီး မစားလျှင် အခွင့်အရေး ဆုံးရှုံးသည်။ |
+| `endgame` | The final phase, with few pieces left. The king becomes an active fighting piece and passed pawns become very important. | အရုပ် အနည်းငယ်သာ ကျန်တော့သော နောက်ဆုံး အပိုင်း ဖြစ်သည်။ King သည် တက်ကြွစွာ တိုက်ခိုက်သည့် အရုပ် ဖြစ်လာပြီး Passed pawn များ အလွန် အရေးကြီးလာသည်။ |
+| `fork` | One piece attacks two or more enemy pieces at the same time, so the opponent can save only one. Knights are famous for forks. | အရုပ်တစ်ခုက ပြိုင်ဘက် အရုပ် နှစ်ခု သို့မဟုတ် ထို့ထက်ပိုသော အရုပ်များကို တစ်ပြိုင်နက် တိုက်ခိုက်သဖြင့် ပြိုင်ဘက်သည် တစ်ခုကိုသာ ကယ်နိုင်သည်။ Knight သည် Fork လုပ်ရာတွင် နာမည်ကြီးသည်။ |
+| `hanging-piece` | A piece that is attacked and not defended, or attacked by a cheaper piece. It can be taken for free. Checking for hanging pieces before every move prevents most beginner blunders. | တိုက်ခိုက်ခံနေရပြီး ကာကွယ်မထားသော အရုပ်၊ သို့မဟုတ် ၎င်းထက် တန်ဖိုးနည်းသော အရုပ်က တိုက်နေသော အရုပ် ဖြစ်သည်။ ၎င်းကို အလကား စားနိုင်သည်။ Move တိုင်း မရွှေ့မီ အကာအကွယ်မဲ့ အရုပ်များကို စစ်ဆေးခြင်းဖြင့် အစပြုသူ အမှားအများစုကို ကာကွယ်နိုင်သည်။ |
+| `isolated-pawn` | A pawn with no friendly pawns on the files next to it. No pawn can defend it, so it can become a target, although it can also support active piece play. | ဘေးချင်းကပ် File များတွင် မိမိဘက် Pawn မရှိသော Pawn ဖြစ်သည်။ မည်သည့် Pawn ကမျှ ကာကွယ်မပေးနိုင်သဖြင့် ပစ်မှတ် ဖြစ်လာနိုင်သော်လည်း အရုပ်များ တက်ကြွစွာ ကစားနိုင်ရန်လည်း ကူညီပေးနိုင်သည်။ |
+| `king-safety` | Keeping the king protected from attack, usually by castling early and keeping pawns in front of it. | King ကို တိုက်ခိုက်မှုမှ ကာကွယ်ထားခြင်း ဖြစ်ပြီး များသောအားဖြင့် စောစီးစွာ Castling နှင့် King ရှေ့တွင် Pawn များ ထားရှိခြင်းဖြင့် ပြုလုပ်သည်။ |
+| `material` | The value of the pieces each side has. A common guide: pawn 1, knight 3, bishop 3, rook 5, queen 9. Being ahead in material usually means being ahead in the game. | ဘက်တစ်ဖက်စီတွင် ရှိသော အရုပ်များ၏ တန်ဖိုး ဖြစ်သည်။ အသုံးများသော လမ်းညွှန်- Pawn 1၊ Knight 3၊ Bishop 3၊ Rook 5၊ Queen 9။ အရုပ်အင်အား သာလျှင် များသောအားဖြင့် ပွဲတွင် သာနေသည်ဟု ဆိုလိုသည်။ |
+| `middlegame` | The phase after the opening, while most pieces are still on the board. Plans and tactics decide the game here. | Opening နောက် အရုပ်အများစု ဘုတ်ပေါ်တွင် ရှိနေဆဲ အပိုင်း ဖြစ်သည်။ ဤအပိုင်းတွင် အစီအစဉ်များနှင့် တိုက်ကွက်များက ပွဲကို ဆုံးဖြတ်သည်။ |
+| `open-file` | A file with no pawns on it. Rooks and queens are strongest on open files, where they can reach deep into the opponent's position. | Pawn တစ်ခုမျှ မရှိသော File ဖြစ်သည်။ Rook နှင့် Queen တို့သည် Open file များတွင် အားအကောင်းဆုံး ဖြစ်ပြီး ပြိုင်ဘက်၏ နယ်မြေထဲ နက်နက်ရှိုင်းရှိုင်း ရောက်နိုင်သည်။ |
+| `opening` | The first phase of the game. The main goals are to develop the pieces, fight for the center and castle. | ပွဲ၏ ပထမ အပိုင်း ဖြစ်သည်။ အဓိက ရည်မှန်းချက်များမှာ အရုပ်များ ထုတ်ခြင်း၊ အလယ်အတွက် ယှဉ်ပြိုင်ခြင်းနှင့် Castling ဖြစ်သည်။ |
+| `outpost` | A square, usually in the opponent's half, that no enemy pawn can attack. A piece there, often a knight supported by a pawn, is very hard to remove. | ပြိုင်ဘက် Pawn များ မတိုက်နိုင်သော Square ဖြစ်ပြီး များသောအားဖြင့် ပြိုင်ဘက်၏ ဘုတ်တစ်ဝက်တွင် ရှိသည်။ ထိုနေရာရှိ အရုပ် (များသောအားဖြင့် Pawn က ကာကွယ်ထားသော Knight) ကို ဖယ်ရှားရန် အလွန်ခက်သည်။ |
+| `passed-pawn` | A pawn with no enemy pawns in front of it on its own file or the files next to it. Only pieces can stop it from promoting. | မိမိ File သို့မဟုတ် ဘေးချင်းကပ် File များတွင် ရှေ့၌ ပြိုင်ဘက် Pawn မရှိသော Pawn ဖြစ်သည်။ ၎င်း Promotion ကို အရုပ်များကသာ တားနိုင်သည်။ |
+| `pawn-shield` | The pawns in front of a castled king. Moving them creates weak squares that the opponent can attack. | Castle လုပ်ထားသော King ရှေ့ရှိ Pawn များ ဖြစ်သည်။ ၎င်းတို့ကို ရွှေ့လျှင် ပြိုင်ဘက် တိုက်ခိုက်နိုင်မည့် အားနည်းသော Square များ ဖြစ်ပေါ်သည်။ |
+| `pawn-structure` | The arrangement of both sides' pawns. Pawns cannot move backward, so the structure shapes the plans for the whole game. | ဘက်နှစ်ဖက်လုံး၏ Pawn များ နေရာချထားပုံ ဖြစ်သည်။ Pawn များ နောက်ပြန် မရွှေ့နိုင်သဖြင့် ဖွဲ့စည်းပုံက ပွဲတစ်ပွဲလုံး၏ အစီအစဉ်များကို ပုံဖော်သည်။ |
+| `piece-activity` | How many useful squares a piece controls. An active piece helps in attack and defence; a passive piece is blocked or stuck guarding. | အရုပ်တစ်ခု ထိန်းချုပ်ထားသော အသုံးဝင်သည့် Square အရေအတွက် ဖြစ်သည်။ တက်ကြွသော အရုပ်သည် တိုက်ခိုက်ရာတွင်ရော ကာကွယ်ရာတွင်ပါ ကူညီသည်။ တက်ကြွမှု မရှိသော အရုပ်မှာ ပိတ်ဆို့ခံထားရ သို့မဟုတ် စောင့်ကြပ်ရင်း ပိတ်မိနေသည်။ |
+| `piece-movement` | How each piece moves: the king one square in any direction, the queen any distance in any direction, the rook along ranks and files, the bishop along diagonals, the knight in an L-shape that can jump over pieces, and the pawn straight forward one square (or two from its starting square). | အရုပ်တစ်ခုစီ သွားပုံ- King သည် မည်သည့် ဦးတည်ရာသို့မဆို တစ်ကွက်၊ Queen သည် မည်သည့် ဦးတည်ရာသို့မဆို အကွာအဝေး အကန့်အသတ်မရှိ၊ Rook သည် Rank နှင့် File များအတိုင်း၊ Bishop သည် Diagonal များအတိုင်း၊ Knight သည် အရုပ်များကို ကျော်ခုန်နိုင်သော L ပုံစံဖြင့်၊ Pawn သည် ရှေ့သို့ တည့်တည့် တစ်ကွက် (စတင်ကွက်မှဆိုလျှင် နှစ်ကွက်) သွားသည်။ |
+| `pin` | A piece cannot move without exposing a more valuable piece behind it. When the piece behind is the king, moving the pinned piece is illegal. | အရုပ်တစ်ခုသည် ၎င်းနောက်ရှိ ပိုတန်ဖိုးကြီးသော အရုပ်ကို ပေါ်သွားစေမည်ဖြစ်၍ မရွှေ့နိုင်ခြင်း ဖြစ်သည်။ နောက်ရှိ အရုပ်သည် King ဖြစ်လျှင် Pin ခံရသော အရုပ်ကို ရွှေ့ခြင်းသည် စည်းမျဉ်းနှင့် မညီပါ။ |
+| `promotion` | A pawn that reaches the last rank is replaced by a queen, rook, bishop or knight of the same colour. Players choose a queen almost every time. | နောက်ဆုံး Rank သို့ ရောက်သော Pawn ကို အရောင်တူ Queen၊ Rook၊ Bishop သို့မဟုတ် Knight ဖြင့် အစားထိုးခြင်း ဖြစ်သည်။ ကစားသမားများသည် အမြဲနီးပါး Queen ကို ရွေးကြသည်။ |
+| `semi-open-file` | A file with only the opponent's pawns on it. A rook there puts pressure on the enemy pawn. | ပြိုင်ဘက်၏ Pawn များသာ ရှိသော File ဖြစ်သည်။ ထိုတန်းရှိ Rook သည် ပြိုင်ဘက် Pawn ကို ဖိအားပေးသည်။ |
+| `skewer` | Like a pin in reverse: a valuable piece is attacked and has to move, exposing a less valuable piece behind it to capture. | Pin ကို ပြောင်းပြန်လှန်ထားသကဲ့သို့ ဖြစ်သည်- တန်ဖိုးကြီးသော အရုပ်ကို တိုက်ခိုက်သဖြင့် ၎င်း ရွှေ့ရပြီး နောက်ရှိ တန်ဖိုးနည်းသော အရုပ် စားခံရနိုင်သည်။ |
+| `space` | Control of more squares, especially in the opponent's half, usually gained with advanced pawns. More space gives your pieces more room to move. | Square ပိုများများကို ထိန်းချုပ်ထားခြင်း ဖြစ်ပြီး အထူးသဖြင့် ပြိုင်ဘက်၏ ဘုတ်တစ်ဝက်တွင် ဖြစ်သည်။ များသောအားဖြင့် ရှေ့တိုးထားသော Pawn များဖြင့် ရရှိသည်။ နေရာ ပိုကျယ်လျှင် သင့်အရုပ်များ လှုပ်ရှားရန် နေရာ ပိုရသည်။ |
+| `stalemate` | The player to move is not in check but has no legal move. The game is a draw, so the side that is winning must avoid it. | ရွှေ့ရမည့်သူသည် Check မခံရသော်လည်း စည်းမျဉ်းနှင့်ညီသော Move မရှိခြင်း ဖြစ်သည်။ ပွဲ သရေ ကျသဖြင့် နိုင်နေသောဘက်က ၎င်းကို ရှောင်ရမည်။ |
+| `tactic` | A short, forcing sequence of moves that wins material or gives checkmate. Tactics usually begin with checks, captures or threats. | အရုပ် ရရှိစေသော သို့မဟုတ် Checkmate ပေးနိုင်သော တိုတောင်းပြီး ပြိုင်ဘက်ကို ရွေးစရာ မရှိအောင် ဖိအားပေးသည့် Move အစဉ် ဖြစ်သည်။ တိုက်ကွက်များသည် များသောအားဖြင့် Check၊ စားကွက် သို့မဟုတ် ခြိမ်းခြောက်မှုဖြင့် စတင်သည်။ |
+| `threat` | A move that prepares to win something on the next move, such as attacking an undefended piece or threatening checkmate. After every opponent move, ask what it threatens. | နောက် Move တွင် တစ်ခုခု ရယူရန် ပြင်ဆင်သော Move ဖြစ်သည်၊ ဥပမာ ကာကွယ်မထားသော အရုပ်ကို တိုက်ခြင်း သို့မဟုတ် Checkmate ပေးရန် ခြိမ်းခြောက်ခြင်း။ ပြိုင်ဘက် ရွှေ့တိုင်း ၎င်းက ဘာကို ခြိမ်းခြောက်နေသလဲ မေးပါ။ |
 | `trade` | Exchanging pieces of about the same value. Trades are good when they help your position, for example when you are already ahead in material. | တန်ဖိုး ခန့်မှန်းခြေ တူညီသော အရုပ်များကို အပြန်အလှန် စားခြင်း ဖြစ်သည်။ သင့်အနေအထားကို ကူညီသည့်အခါ၊ ဥပမာ အရုပ်အင်အား သာနေပြီးသား ဖြစ်သည့်အခါ လဲစားခြင်းသည် ကောင်းသည်။ |
 
 ### Missing Burmese (0)
@@ -324,66 +285,66 @@ _None._
 
 | Lesson text | English | Burmese |
 | --- | --- | --- |
-| `lesson-piece-movement-01.title` | How the knight moves | မြင်း သွားပုံ |
-| `lesson-piece-movement-01.instructions` | The knight moves in an L shape: two squares one way, then one square to the side. It can jump over pieces. Bring your knight to the marked square e5 in two moves. | မြင်းသည် L ပုံစံဖြင့် သွားသည်- တစ်ဘက်သို့ နှစ်ကွက်၊ ထို့နောက် ဘေးသို့ တစ်ကွက်။ ၎င်းသည် အရုပ်များကို ကျော်ခုန်နိုင်သည်။ သင့်မြင်းကို ရွှေ့ကွက် နှစ်ကွက်အတွင်း မှတ်သားထားသော e5 အကွက်သို့ ရောက်အောင် ရွှေ့ပါ။ |
-| `lesson-piece-movement-01.hint1` | From g1 the knight can reach e2, f3 or h3. | g1 မှ မြင်းသည် e2၊ f3 သို့မဟုတ် h3 သို့ ရောက်နိုင်သည်။ |
+| `lesson-piece-movement-01.title` | How the knight moves | Knight သွားပုံ |
+| `lesson-piece-movement-01.instructions` | The knight moves in an L shape: two squares one way, then one square to the side. It can jump over pieces. Bring your knight to the marked square e5 in two moves. | Knight သည် L ပုံစံဖြင့် သွားသည်- တစ်ဘက်သို့ နှစ်ကွက်၊ ထို့နောက် ဘေးသို့ တစ်ကွက်။ ၎င်းသည် အရုပ်များကို ကျော်ခုန်နိုင်သည်။ သင့် Knight ကို Move နှစ်ခုအတွင်း မှတ်သားထားသော e5 Square သို့ ရောက်အောင် ရွှေ့ပါ။ |
+| `lesson-piece-movement-01.hint1` | From g1 the knight can reach e2, f3 or h3. | g1 မှ Knight သည် e2၊ f3 သို့မဟုတ် h3 သို့ ရောက်နိုင်သည်။ |
 | `lesson-piece-movement-01.hint2` | Which of those squares is an L-shape away from e5? | ထိုအကွက်များထဲမှ မည်သည့်အကွက်က e5 မှ L ပုံစံ တစ်ခုန် အကွာတွင် ရှိသလဲ။ |
 | `lesson-piece-movement-01.onGoodMove` | Good. Now one more jump. | ကောင်းပါသည်။ နောက်ထပ် တစ်ခုန်သာ ကျန်သည်။ |
 | `lesson-piece-movement-01.onWrongMove` | That square doesn't lead to e5 in time. Try another L-shaped jump. | ထိုအကွက်မှ e5 သို့ အချိန်မီ မရောက်နိုင်ပါ။ အခြား L ပုံစံ ခုန်ကွက်ကို စမ်းကြည့်ပါ။ |
 | `lesson-capture-01.title` | Take what is free | အလကား ရသည်ကို စားပါ |
-| `lesson-capture-01.instructions` | You capture by moving onto an enemy piece's square. Two black pieces can be taken by your rook, but only one of them is free. Win a piece without losing your rook. | ပြိုင်ဘက် အရုပ်ရှိရာ အကွက်ပေါ်သို့ ရွှေ့၍ စားနိုင်သည်။ သင့်ရဲတိုက်က အမည်း အရုပ် နှစ်ခုကို စားနိုင်သော်လည်း တစ်ခုသာ အလကား ဖြစ်သည်။ ရဲတိုက်ကို မဆုံးရှုံးဘဲ အရုပ်တစ်ခု ရယူပါ။ |
+| `lesson-capture-01.instructions` | You capture by moving onto an enemy piece's square. Two black pieces can be taken by your rook, but only one of them is free. Win a piece without losing your rook. | ပြိုင်ဘက် အရုပ်ရှိရာ Square ပေါ်သို့ ရွှေ့၍ စားနိုင်သည်။ သင့် Rook က အမည်း အရုပ် နှစ်ခုကို စားနိုင်သော်လည်း တစ်ခုသာ အလကား ဖြစ်သည်။ Rook ကို မဆုံးရှုံးဘဲ အရုပ်တစ်ခု ရယူပါ။ |
 | `lesson-capture-01.hint1` | Before you take, ask: can the piece be taken back? | မစားမီ မေးကြည့်ပါ- ထိုအရုပ်ကို စားပြီးနောက် ပြန်စားခံရနိုင်သလား။ |
-| `lesson-capture-01.hint2` | The knight on d6 is protected by the pawn on e7. The bishop on h1 is not protected. | d6 ရှိ မြင်းကို e7 ရှိ နယ်က ကာကွယ်ထားသည်။ h1 ရှိ ဘိရှော့ကို မည်သူမျှ ကာကွယ်မထားပါ။ |
+| `lesson-capture-01.hint2` | The knight on d6 is protected by the pawn on e7. The bishop on h1 is not protected. | d6 ရှိ Knight ကို e7 ရှိ Pawn က ကာကွယ်ထားသည်။ h1 ရှိ Bishop ကို မည်သူမျှ ကာကွယ်မထားပါ။ |
 | `lesson-capture-01.onGoodMove` | Well taken. | ကောင်းကောင်း စားလိုက်ပြီ။ |
-| `lesson-capture-01.onWrongMove` | That piece is protected: you would lose your rook for it. Look for a piece nobody protects. | ထိုအရုပ်ကို ကာကွယ်ထားသည်- ၎င်းအတွက် သင့်ရဲတိုက် ဆုံးရှုံးမည်။ မည်သူမျှ မကာကွယ်ထားသော အရုပ်ကို ရှာပါ။ |
+| `lesson-capture-01.onWrongMove` | That piece is protected: you would lose your rook for it. Look for a piece nobody protects. | ထိုအရုပ်ကို ကာကွယ်ထားသည်- ၎င်းအတွက် သင့် Rook ဆုံးရှုံးမည်။ မည်သူမျှ မကာကွယ်ထားသော အရုပ်ကို ရှာပါ။ |
 | `lesson-defending-01.title` | Keep your pieces safe | သင့်အရုပ်များကို ဘေးကင်းအောင် ထားပါ |
-| `lesson-defending-01.instructions` | The black rook attacks your knight on e5. Save it: move it to a safe square, or protect it with a pawn. Then keep all your pieces safe for one more move. | အမည်း ရဲတိုက်က e5 ရှိ သင့်မြင်းကို တိုက်နေသည်။ ၎င်းကို ကယ်ပါ- ဘေးကင်းသော အကွက်သို့ ရွှေ့ပါ သို့မဟုတ် နယ်ဖြင့် ကာကွယ်ပါ။ ထို့နောက် နောက်ထပ် ရွှေ့ကွက် တစ်ကွက်အထိ သင့်အရုပ် အားလုံးကို ဘေးကင်းအောင် ထားပါ။ |
-| `lesson-defending-01.hint1` | Which of your pawns could stand next to the knight to protect it? | သင့်နယ်များထဲမှ မည်သည့်နယ်က မြင်းဘေးတွင် ရပ်၍ ကာကွယ်ပေးနိုင်သလဲ။ |
-| `lesson-defending-01.hint2` | A pawn on d4 or f4 would protect the knight on e5. | d4 သို့မဟုတ် f4 ရှိ နယ်က e5 ရှိ မြင်းကို ကာကွယ်ပေးမည်။ |
+| `lesson-defending-01.instructions` | The black rook attacks your knight on e5. Save it: move it to a safe square, or protect it with a pawn. Then keep all your pieces safe for one more move. | အမည်း Rook က e5 ရှိ သင့် Knight ကို တိုက်နေသည်။ ၎င်းကို ကယ်ပါ- ဘေးကင်းသော Square သို့ ရွှေ့ပါ သို့မဟုတ် Pawn ဖြင့် ကာကွယ်ပါ။ ထို့နောက် နောက်ထပ် Move တစ်ခုအထိ သင့်အရုပ် အားလုံးကို ဘေးကင်းအောင် ထားပါ။ |
+| `lesson-defending-01.hint1` | Which of your pawns could stand next to the knight to protect it? | သင့် Pawn များထဲမှ မည်သည့် Pawn က Knight ဘေးတွင် ရပ်၍ ကာကွယ်ပေးနိုင်သလဲ။ |
+| `lesson-defending-01.hint2` | A pawn on d4 or f4 would protect the knight on e5. | d4 သို့မဟုတ် f4 ရှိ Pawn က e5 ရှိ Knight ကို ကာကွယ်ပေးမည်။ |
 | `lesson-defending-01.onGoodMove` | Your pieces are safe. Watch what the computer attacks next. | သင့်အရုပ်များ ဘေးကင်းပါသည်။ ကွန်ပျူတာ နောက်တစ်ခါ ဘာကို တိုက်မည်ကို စောင့်ကြည့်ပါ။ |
 | `lesson-defending-01.onWrongMove` | You lost material. Look at which black pieces attack yours before you move. | အရုပ် ဆုံးရှုံးသွားသည်။ မရွှေ့မီ မည်သည့် အမည်း အရုပ်များက သင့်အရုပ်များကို တိုက်နေသည်ကို ကြည့်ပါ။ |
-| `lesson-check-01.title` | Give check safely | ဘေးကင်းစွာ ချက်ပေးပါ |
-| `lesson-check-01.instructions` | A check attacks the enemy king. Give check with your queen, but on a square where the king cannot take her. | ချက်သည် ပြိုင်ဘက် ဘုရင်ကို တိုက်ခိုက်ခြင်း ဖြစ်သည်။ သင့်ဘုရင်မဖြင့် ချက်ပေးပါ၊ သို့သော် ဘုရင်က ဘုရင်မကို မစားနိုင်သော အကွက်မှ ပေးပါ။ |
-| `lesson-check-01.hint1` | The queen moves along straight lines and diagonals. Which lines reach the king on e8? | ဘုရင်မသည် ဖြောင့်တန်းများနှင့် ထောင့်ဖြတ်တန်းများအတိုင်း သွားသည်။ မည်သည့် တန်းများက e8 ရှိ ဘုရင်ဆီ ရောက်သလဲ။ |
-| `lesson-check-01.hint2` | The king can take a piece standing right next to it, unless that piece is protected. | ဘုရင်သည် ၎င်းဘေးတွင် ကပ်လျက်ရှိသော အရုပ်ကို စားနိုင်သည်၊ ထိုအရုပ်ကို ကာကွယ်ထားခြင်း မရှိလျှင်။ |
-| `lesson-check-01.onGoodMove` | Check! | ချက်! |
-| `lesson-check-01.onWrongMove` | That check puts the queen next to the king with no protection, so the king just takes her. Check from further away. | ထိုချက်သည် ဘုရင်မကို အကာအကွယ်မရှိဘဲ ဘုရင်ဘေးတွင် ထားသဖြင့် ဘုရင်က စားလိုက်ရုံသာ။ ပိုဝေးသော နေရာမှ ချက်ပေးပါ။ |
-| `lesson-checkmate-01.title` | Checkmate in one | တစ်ကွက်တည်းဖြင့် ချက်မိ |
-| `lesson-checkmate-01.instructions` | Checkmate means the king is in check and has no way out. Find the move that checkmates the black king. Your king can help. | ချက်မိ ဆိုသည်မှာ ဘုရင် ချက်ခံနေရပြီး လွတ်မြောက်ရန် နည်းလမ်း မရှိခြင်း ဖြစ်သည်။ အမည်း ဘုရင်ကို ချက်မိ ပေးမည့် ရွှေ့ကွက်ကို ရှာပါ။ သင့်ဘုရင်က ကူညီနိုင်သည်။ |
-| `lesson-checkmate-01.hint1` | The black king is stuck in the corner. Your king already covers a7 and b7. | အမည်း ဘုရင်သည် ထောင့်တွင် ပိတ်မိနေသည်။ သင့်ဘုရင်က a7 နှင့် b7 ကို ထိန်းထားပြီး ဖြစ်သည်။ |
-| `lesson-checkmate-01.hint2` | Put your queen next to the black king where your own king protects her. | သင့်ဘုရင်မကို အမည်း ဘုရင်ဘေးရှိ သင့်ဘုရင် ကာကွယ်ပေးနိုင်သော အကွက်ပေါ် ထားပါ။ |
-| `lesson-checkmate-01.onGoodMove` | Checkmate! | ချက်မိ! |
-| `lesson-checkmate-01.onWrongMove` | That is not checkmate: the black king can still escape or take. Look for a protected square next to it. | ထိုသည် ချက်မိ မဟုတ်ပါ- အမည်း ဘုရင်သည် ထွက်ပြေးနိုင် သို့မဟုတ် စားနိုင်သေးသည်။ ဘုရင်ဘေးရှိ ကာကွယ်ထားသော အကွက်ကို ရှာပါ။ |
-| `lesson-fork-01.title` | Knight fork | မြင်းဖြင့် နှစ်ဖက်တိုက် |
-| `lesson-fork-01.instructions` | A fork is one piece attacking two at once. Jump your knight to a square where it checks the king and attacks the rook at the same time, then win the rook. | နှစ်ဖက်တိုက် ဆိုသည်မှာ အရုပ်တစ်ခုက အရုပ် နှစ်ခုကို တစ်ပြိုင်နက် တိုက်ခြင်း ဖြစ်သည်။ ဘုရင်ကို ချက်ပေးပြီး ရဲတိုက်ကိုပါ တစ်ပြိုင်နက် တိုက်နိုင်သော အကွက်သို့ မြင်းကို ခုန်ပါ၊ ထို့နောက် ရဲတိုက်ကို စားပါ။ |
-| `lesson-fork-01.hint1` | Look for a square that is a knight's jump from both the king on e8 and the rook on a8. | e8 ရှိ ဘုရင်နှင့် a8 ရှိ ရဲတိုက် နှစ်ခုလုံးမှ မြင်းခုန် တစ်ခါ အကွာရှိ အကွက်ကို ရှာပါ။ |
-| `lesson-fork-01.hint2` | From c7, the knight attacks e8 and a8. | c7 မှ မြင်းသည် e8 နှင့် a8 ကို တိုက်သည်။ |
-| `lesson-fork-01.onGoodMove` | Fork! The king must move, and the rook is left alone. | နှစ်ဖက်တိုက်! ဘုရင် ရွှေ့ရမည်ဖြစ်ပြီး ရဲတိုက်ကို ကာကွယ်မည့်သူ မရှိတော့ပါ။ |
-| `lesson-fork-01.onWrongMove` | Look for the one knight jump that attacks the king and the rook together. | ဘုရင်နှင့် ရဲတိုက်ကို အတူတကွ တိုက်နိုင်သော မြင်းခုန် တစ်ခုတည်းကို ရှာပါ။ |
-| `lesson-pin-01.title` | Pin the queen | ဘုရင်မကို ချုပ်ထားပါ |
-| `lesson-pin-01.instructions` | A pin attacks a piece that cannot move away without exposing a more valuable piece behind it. Pin the black queen to her king, then win her. | ချုပ်ထားခြင်း ဆိုသည်မှာ နောက်ရှိ ပိုတန်ဖိုးကြီးသော အရုပ်ကို မပေါ်စေဘဲ မရွှေ့နိုင်သော အရုပ်ကို တိုက်ခြင်း ဖြစ်သည်။ အမည်း ဘုရင်မကို ၎င်း၏ ဘုရင်နှင့် ချုပ်ထားပြီး ဘုရင်မကို စားပါ။ |
-| `lesson-pin-01.hint1` | The queen and the king stand on the same file. | ဘုရင်မနှင့် ဘုရင်သည် ဒေါင်လိုက်တန်း တစ်ခုတည်းပေါ်တွင် ရှိသည်။ |
-| `lesson-pin-01.hint2` | Put your rook on that file, protected by your king. | သင့်ရဲတိုက်ကို ထိုဒေါင်လိုက်တန်းပေါ် သင့်ဘုရင် ကာကွယ်ပေးနိုင်သော နေရာတွင် ထားပါ။ |
-| `lesson-pin-01.onGoodMove` | The queen is pinned: she cannot step off the file without leaving her king in check. | ဘုရင်မ ချုပ်ထားခံရပြီ- ဘုရင်ကို ချက်ခံရအောင် မထားခဲ့ဘဲ ဒေါင်လိုက်တန်းမှ မထွက်နိုင်တော့ပါ။ |
-| `lesson-pin-01.onWrongMove` | Find a line that holds both the queen and the king behind her. | ဘုရင်မနှင့် ၎င်းနောက်ရှိ ဘုရင် နှစ်ခုလုံး တည်ရှိသော တန်းကို ရှာပါ။ |
-| `lesson-skewer-01.title` | Skewer | ထိုးဖောက်တိုက်ခြင်း |
-| `lesson-skewer-01.instructions` | A skewer is like a pin turned around: you attack the more valuable piece, it moves away, and you take the piece behind it. Check the king so that the rook behind it falls. | ထိုးဖောက်တိုက်ခြင်းသည် ချုပ်ထားခြင်းကို ပြောင်းပြန်လှန်ထားသကဲ့သို့ ဖြစ်သည်- ပိုတန်ဖိုးကြီးသော အရုပ်ကို တိုက်လိုက်၊ ၎င်း ရှောင်သွားလျှင် နောက်ရှိ အရုပ်ကို စားပါ။ ဘုရင်ကို ချက်ပေး၍ နောက်ရှိ ရဲတိုက်ကို ရယူပါ။ |
-| `lesson-skewer-01.hint1` | The king and the black rook are on the same file. | ဘုရင်နှင့် အမည်း ရဲတိုက်သည် ဒေါင်လိုက်တန်း တစ်ခုတည်းပေါ်တွင် ရှိသည်။ |
-| `lesson-skewer-01.hint2` | Check the king along that file; when it steps aside, the rook is yours. | ထိုဒေါင်လိုက်တန်းအတိုင်း ဘုရင်ကို ချက်ပေးပါ။ ဘုရင် ဘေးသို့ ရှောင်သည့်အခါ ရဲတိုက်ကို စားနိုင်မည်။ |
-| `lesson-skewer-01.onGoodMove` | The king had to step aside. Now take what was behind it. | ဘုရင် ဘေးသို့ ရှောင်ရပြီ။ ယခု ၎င်းနောက်ရှိ အရုပ်ကို စားပါ။ |
-| `lesson-skewer-01.onWrongMove` | Check along the line that has the king in front and the rook behind. | ရှေ့တွင် ဘုရင်၊ နောက်တွင် ရဲတိုက် ရှိသော တန်းအတိုင်း ချက်ပေးပါ။ |
-| `lesson-back-rank-mate-01.title` | Back-rank mate | နောက်တန်း ချက်မိ |
-| `lesson-back-rank-mate-01.instructions` | The black king is shut in by its own pawns. Find the checkmate on the back rank. | အမည်း ဘုရင်သည် ၎င်း၏ ကိုယ်ပိုင် နယ်များကြောင့် ပိတ်မိနေသည်။ နောက်တန်းတွင် ချက်မိ ပေးမည့် ရွှေ့ကွက်ကို ရှာပါ။ |
-| `lesson-back-rank-mate-01.hint1` | The pawns on f7, g7 and h7 block the king's escape. | f7၊ g7 နှင့် h7 ရှိ နယ်များက ဘုရင် ထွက်ပြေးရာလမ်းကို ပိတ်ထားသည်။ |
-| `lesson-back-rank-mate-01.hint2` | A rook check on the eighth rank cannot be escaped or blocked here. | 8 တန်းပေါ်ရှိ ရဲတိုက်၏ ချက်ကို ဤနေရာတွင် ရှောင်၍လည်း မရ၊ ကြားခံပိတ်၍လည်း မရပါ။ |
-| `lesson-back-rank-mate-01.onGoodMove` | Back-rank mate! | နောက်တန်း ချက်မိ! |
-| `lesson-back-rank-mate-01.onWrongMove` | Not checkmate yet. Which rank is the black king trapped on? | ချက်မိ မဖြစ်သေးပါ။ အမည်း ဘုရင်သည် မည်သည့် တန်းတွင် ပိတ်မိနေသလဲ။ |
-| `lesson-castling-01.title` | Castle to safety | ရဲတိုက်ဝင်၍ လုံခြုံအောင် |
-| `lesson-castling-01.instructions` | Castling moves your king to safety and brings a rook into play in one move. Move your king two squares towards the h1 rook to castle kingside. | ရဲတိုက်ဝင်ခြင်းသည် ရွှေ့ကွက် တစ်ခုတည်းဖြင့် ဘုရင်ကို လုံခြုံရာသို့ ပို့ပြီး ရဲတိုက်ကို ကစားပွဲထဲ ခေါ်ဆောင်လာသည်။ ဘုရင်ဘက်သို့ ရဲတိုက်ဝင်ရန် ဘုရင်ကို h1 ရှိ ရဲတိုက်ဘက်သို့ နှစ်ကွက် ရွှေ့ပါ။ |
-| `lesson-castling-01.hint1` | The squares f1 and g1 are empty, and your king and rook have not moved yet. | f1 နှင့် g1 အကွက်များ လွတ်နေပြီး သင့်ဘုရင်နှင့် ရဲတိုက် မရွှေ့ရသေးပါ။ |
-| `lesson-castling-01.hint2` | Move the king from e1 to g1; the rook jumps over to f1. | ဘုရင်ကို e1 မှ g1 သို့ ရွှေ့ပါ။ ရဲတိုက်သည် f1 သို့ ကျော်ရွှေ့သွားမည်။ |
-| `lesson-castling-01.onGoodMove` | Castled. Your king is tucked away behind its pawns. | ရဲတိုက်ဝင်ပြီးပါပြီ။ သင့်ဘုရင်သည် ၎င်း၏ နယ်များနောက်တွင် လုံခြုံစွာ ရှိနေသည်။ |
-| `lesson-castling-01.onWrongMove` | That isn't castling. Move the king two squares towards the h1 rook. | ထိုသည် ရဲတိုက်ဝင်ခြင်း မဟုတ်ပါ။ ဘုရင်ကို h1 ရှိ ရဲတိုက်ဘက်သို့ နှစ်ကွက် ရွှေ့ပါ။ |
+| `lesson-check-01.title` | Give check safely | ဘေးကင်းစွာ Check ပေးပါ |
+| `lesson-check-01.instructions` | A check attacks the enemy king. Give check with your queen, but on a square where the king cannot take her. | Check သည် ပြိုင်ဘက် King ကို တိုက်ခိုက်ခြင်း ဖြစ်သည်။ သင့် Queen ဖြင့် Check ပေးပါ၊ သို့သော် King က Queen ကို မစားနိုင်သော Square မှ ပေးပါ။ |
+| `lesson-check-01.hint1` | The queen moves along straight lines and diagonals. Which lines reach the king on e8? | Queen သည် ဖြောင့်တန်းများနှင့် Diagonal များအတိုင်း သွားသည်။ မည်သည့် တန်းများက e8 ရှိ King ဆီ ရောက်သလဲ။ |
+| `lesson-check-01.hint2` | The king can take a piece standing right next to it, unless that piece is protected. | King သည် ၎င်းဘေးတွင် ကပ်လျက်ရှိသော အရုပ်ကို စားနိုင်သည်၊ ထိုအရုပ်ကို ကာကွယ်ထားခြင်း မရှိလျှင်။ |
+| `lesson-check-01.onGoodMove` | Check! | Check! |
+| `lesson-check-01.onWrongMove` | That check puts the queen next to the king with no protection, so the king just takes her. Check from further away. | ထို Check သည် Queen ကို အကာအကွယ်မရှိဘဲ King ဘေးတွင် ထားသဖြင့် King က စားလိုက်ရုံသာ။ ပိုဝေးသော နေရာမှ Check ပေးပါ။ |
+| `lesson-checkmate-01.title` | Checkmate in one | တစ်ကွက်တည်းဖြင့် Checkmate |
+| `lesson-checkmate-01.instructions` | Checkmate means the king is in check and has no way out. Find the move that checkmates the black king. Your king can help. | Checkmate ဆိုသည်မှာ King Check ခံနေရပြီး လွတ်မြောက်ရန် နည်းလမ်း မရှိခြင်း ဖြစ်သည်။ အမည်း King ကို Checkmate ပေးမည့် Move ကို ရှာပါ။ သင့် King က ကူညီနိုင်သည်။ |
+| `lesson-checkmate-01.hint1` | The black king is stuck in the corner. Your king already covers a7 and b7. | အမည်း King သည် ထောင့်တွင် ပိတ်မိနေသည်။ သင့် King က a7 နှင့် b7 ကို ထိန်းထားပြီး ဖြစ်သည်။ |
+| `lesson-checkmate-01.hint2` | Put your queen next to the black king where your own king protects her. | သင့် Queen ကို အမည်း King ဘေးရှိ သင့် King ကာကွယ်ပေးနိုင်သော Square ပေါ် ထားပါ။ |
+| `lesson-checkmate-01.onGoodMove` | Checkmate! | Checkmate! |
+| `lesson-checkmate-01.onWrongMove` | That is not checkmate: the black king can still escape or take. Look for a protected square next to it. | ထိုသည် Checkmate မဟုတ်ပါ- အမည်း King သည် ထွက်ပြေးနိုင် သို့မဟုတ် စားနိုင်သေးသည်။ King ဘေးရှိ ကာကွယ်ထားသော Square ကို ရှာပါ။ |
+| `lesson-fork-01.title` | Knight fork | Knight ဖြင့် Fork |
+| `lesson-fork-01.instructions` | A fork is one piece attacking two at once. Jump your knight to a square where it checks the king and attacks the rook at the same time, then win the rook. | Fork ဆိုသည်မှာ အရုပ်တစ်ခုက အရုပ် နှစ်ခုကို တစ်ပြိုင်နက် တိုက်ခြင်း ဖြစ်သည်။ King ကို Check ပေးပြီး Rook ကိုပါ တစ်ပြိုင်နက် တိုက်နိုင်သော Square သို့ Knight ကို ခုန်ပါ၊ ထို့နောက် Rook ကို စားပါ။ |
+| `lesson-fork-01.hint1` | Look for a square that is a knight's jump from both the king on e8 and the rook on a8. | e8 ရှိ King နှင့် a8 ရှိ Rook နှစ်ခုလုံးမှ Knight ခုန် တစ်ခါ အကွာရှိ Square ကို ရှာပါ။ |
+| `lesson-fork-01.hint2` | From c7, the knight attacks e8 and a8. | c7 မှ Knight သည် e8 နှင့် a8 ကို တိုက်သည်။ |
+| `lesson-fork-01.onGoodMove` | Fork! The king must move, and the rook is left alone. | Fork! King ရွှေ့ရမည်ဖြစ်ပြီး Rook ကို ကာကွယ်မည့်သူ မရှိတော့ပါ။ |
+| `lesson-fork-01.onWrongMove` | Look for the one knight jump that attacks the king and the rook together. | King နှင့် Rook ကို အတူတကွ တိုက်နိုင်သော Knight ခုန် တစ်ခုတည်းကို ရှာပါ။ |
+| `lesson-pin-01.title` | Pin the queen | Queen ကို Pin လုပ်ထားပါ |
+| `lesson-pin-01.instructions` | A pin attacks a piece that cannot move away without exposing a more valuable piece behind it. Pin the black queen to her king, then win her. | Pin ဆိုသည်မှာ နောက်ရှိ ပိုတန်ဖိုးကြီးသော အရုပ်ကို မပေါ်စေဘဲ မရွှေ့နိုင်သော အရုပ်ကို တိုက်ခြင်း ဖြစ်သည်။ အမည်း Queen ကို ၎င်း၏ King နှင့် Pin လုပ်ထားပြီး Queen ကို စားပါ။ |
+| `lesson-pin-01.hint1` | The queen and the king stand on the same file. | Queen နှင့် King သည် File တစ်ခုတည်းပေါ်တွင် ရှိသည်။ |
+| `lesson-pin-01.hint2` | Put your rook on that file, protected by your king. | သင့် Rook ကို ထို File ပေါ် သင့် King ကာကွယ်ပေးနိုင်သော နေရာတွင် ထားပါ။ |
+| `lesson-pin-01.onGoodMove` | The queen is pinned: she cannot step off the file without leaving her king in check. | Queen Pin ခံရပြီ- King ကို Check ခံရအောင် မထားခဲ့ဘဲ File မှ မထွက်နိုင်တော့ပါ။ |
+| `lesson-pin-01.onWrongMove` | Find a line that holds both the queen and the king behind her. | Queen နှင့် ၎င်းနောက်ရှိ King နှစ်ခုလုံး တည်ရှိသော တန်းကို ရှာပါ။ |
+| `lesson-skewer-01.title` | Skewer | Skewer |
+| `lesson-skewer-01.instructions` | A skewer is like a pin turned around: you attack the more valuable piece, it moves away, and you take the piece behind it. Check the king so that the rook behind it falls. | Skewer သည် Pin ကို ပြောင်းပြန်လှန်ထားသကဲ့သို့ ဖြစ်သည်- ပိုတန်ဖိုးကြီးသော အရုပ်ကို တိုက်လိုက်၊ ၎င်း ရှောင်သွားလျှင် နောက်ရှိ အရုပ်ကို စားပါ။ King ကို Check ပေး၍ နောက်ရှိ Rook ကို ရယူပါ။ |
+| `lesson-skewer-01.hint1` | The king and the black rook are on the same file. | King နှင့် အမည်း Rook သည် File တစ်ခုတည်းပေါ်တွင် ရှိသည်။ |
+| `lesson-skewer-01.hint2` | Check the king along that file; when it steps aside, the rook is yours. | ထို File အတိုင်း King ကို Check ပေးပါ။ King ဘေးသို့ ရှောင်သည့်အခါ Rook ကို စားနိုင်မည်။ |
+| `lesson-skewer-01.onGoodMove` | The king had to step aside. Now take what was behind it. | King ဘေးသို့ ရှောင်ရပြီ။ ယခု ၎င်းနောက်ရှိ အရုပ်ကို စားပါ။ |
+| `lesson-skewer-01.onWrongMove` | Check along the line that has the king in front and the rook behind. | ရှေ့တွင် King၊ နောက်တွင် Rook ရှိသော တန်းအတိုင်း Check ပေးပါ။ |
+| `lesson-back-rank-mate-01.title` | Back-rank mate | Back-rank mate |
+| `lesson-back-rank-mate-01.instructions` | The black king is shut in by its own pawns. Find the checkmate on the back rank. | အမည်း King သည် ၎င်း၏ ကိုယ်ပိုင် Pawn များကြောင့် ပိတ်မိနေသည်။ Back rank တွင် Checkmate ပေးမည့် Move ကို ရှာပါ။ |
+| `lesson-back-rank-mate-01.hint1` | The pawns on f7, g7 and h7 block the king's escape. | f7၊ g7 နှင့် h7 ရှိ Pawn များက King ထွက်ပြေးရာလမ်းကို ပိတ်ထားသည်။ |
+| `lesson-back-rank-mate-01.hint2` | A rook check on the eighth rank cannot be escaped or blocked here. | Rank 8 ပေါ်ရှိ Rook ၏ Check ကို ဤနေရာတွင် ရှောင်၍လည်း မရ၊ ကြားခံပိတ်၍လည်း မရပါ။ |
+| `lesson-back-rank-mate-01.onGoodMove` | Back-rank mate! | Back-rank mate! |
+| `lesson-back-rank-mate-01.onWrongMove` | Not checkmate yet. Which rank is the black king trapped on? | Checkmate မဖြစ်သေးပါ။ အမည်း King သည် မည်သည့် Rank တွင် ပိတ်မိနေသလဲ။ |
+| `lesson-castling-01.title` | Castle to safety | Castle လုပ်၍ လုံခြုံအောင် |
+| `lesson-castling-01.instructions` | Castling moves your king to safety and brings a rook into play in one move. Move your king two squares towards the h1 rook to castle kingside. | Castling သည် Move တစ်ခုတည်းဖြင့် King ကို လုံခြုံရာသို့ ပို့ပြီး Rook ကို ကစားပွဲထဲ ခေါ်ဆောင်လာသည်။ King ဘက်သို့ Castle လုပ်ရန် King ကို h1 ရှိ Rook ဘက်သို့ နှစ်ကွက် ရွှေ့ပါ။ |
+| `lesson-castling-01.hint1` | The squares f1 and g1 are empty, and your king and rook have not moved yet. | f1 နှင့် g1 Square များ လွတ်နေပြီး သင့် King နှင့် Rook မရွှေ့ရသေးပါ။ |
+| `lesson-castling-01.hint2` | Move the king from e1 to g1; the rook jumps over to f1. | King ကို e1 မှ g1 သို့ ရွှေ့ပါ။ Rook သည် f1 သို့ ကျော်ရွှေ့သွားမည်။ |
+| `lesson-castling-01.onGoodMove` | Castled. Your king is tucked away behind its pawns. | Castle လုပ်ပြီးပါပြီ။ သင့် King သည် ၎င်း၏ Pawn များနောက်တွင် လုံခြုံစွာ ရှိနေသည်။ |
+| `lesson-castling-01.onWrongMove` | That isn't castling. Move the king two squares towards the h1 rook. | ထိုသည် Castling မဟုတ်ပါ။ King ကို h1 ရှိ Rook ဘက်သို့ နှစ်ကွက် ရွှေ့ပါ။ |
 
 ### Missing Burmese (0)
 

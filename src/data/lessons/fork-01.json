@@ -4,12 +4,12 @@
   "level": "beginner",
   "title": {
     "en": "Knight fork",
-    "my": "မြင်းဖြင့် နှစ်ဖက်တိုက်",
+    "my": "Knight ဖြင့် Fork",
     "needsReview": true
   },
   "instructions": {
     "en": "A fork is one piece attacking two at once. Jump your knight to a square where it checks the king and attacks the rook at the same time, then win the rook.",
-    "my": "နှစ်ဖက်တိုက် ဆိုသည်မှာ အရုပ်တစ်ခုက အရုပ် နှစ်ခုကို တစ်ပြိုင်နက် တိုက်ခြင်း ဖြစ်သည်။ ဘုရင်ကို ချက်ပေးပြီး ရဲတိုက်ကိုပါ တစ်ပြိုင်နက် တိုက်နိုင်သော အကွက်သို့ မြင်းကို ခုန်ပါ၊ ထို့နောက် ရဲတိုက်ကို စားပါ။",
+    "my": "Fork ဆိုသည်မှာ အရုပ်တစ်ခုက အရုပ် နှစ်ခုကို တစ်ပြိုင်နက် တိုက်ခြင်း ဖြစ်သည်။ King ကို Check ပေးပြီး Rook ကိုပါ တစ်ပြိုင်နက် တိုက်နိုင်သော Square သို့ Knight ကို ခုန်ပါ၊ ထို့နောက် Rook ကို စားပါ။",
     "needsReview": true
   },
   "startFen": "r3k3/7p/8/3N4/8/8/7P/4K3 w - - 0 1",
@@ -39,12 +39,12 @@
   "hints": [
     {
       "en": "Look for a square that is a knight's jump from both the king on e8 and the rook on a8.",
-      "my": "e8 ရှိ ဘုရင်နှင့် a8 ရှိ ရဲတိုက် နှစ်ခုလုံးမှ မြင်းခုန် တစ်ခါ အကွာရှိ အကွက်ကို ရှာပါ။",
+      "my": "e8 ရှိ King နှင့် a8 ရှိ Rook နှစ်ခုလုံးမှ Knight ခုန် တစ်ခါ အကွာရှိ Square ကို ရှာပါ။",
       "needsReview": true
     },
     {
       "en": "From c7, the knight attacks e8 and a8.",
-      "my": "c7 မှ မြင်းသည် e8 နှင့် a8 ကို တိုက်သည်။",
+      "my": "c7 မှ Knight သည် e8 နှင့် a8 ကို တိုက်သည်။",
       "needsReview": true
     }
   ],
@@ -58,12 +58,12 @@
   "feedback": {
     "onGoodMove": {
       "en": "Fork! The king must move, and the rook is left alone.",
-      "my": "နှစ်ဖက်တိုက်! ဘုရင် ရွှေ့ရမည်ဖြစ်ပြီး ရဲတိုက်ကို ကာကွယ်မည့်သူ မရှိတော့ပါ။",
+      "my": "Fork! King ရွှေ့ရမည်ဖြစ်ပြီး Rook ကို ကာကွယ်မည့်သူ မရှိတော့ပါ။",
       "needsReview": true
     },
     "onWrongMove": {
       "en": "Look for the one knight jump that attacks the king and the rook together.",
-      "my": "ဘုရင်နှင့် ရဲတိုက်ကို အတူတကွ တိုက်နိုင်သော မြင်းခုန် တစ်ခုတည်းကို ရှာပါ။",
+      "my": "King နှင့် Rook ကို အတူတကွ တိုက်နိုင်သော Knight ခုန် တစ်ခုတည်းကို ရှာပါ။",
       "needsReview": true
     }
   },
