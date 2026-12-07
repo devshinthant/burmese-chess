@@ -9,9 +9,7 @@
   },
   "prerequisites": [
     "middlegame",
-    "passed-pawn",
-    "trade",
-    "stalemate"
+    "passed-pawn"
   ],
   "relatedLessons": [],
   "examples": []

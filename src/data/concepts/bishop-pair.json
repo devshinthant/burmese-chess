@@ -9,8 +9,7 @@
   },
   "prerequisites": [
     "material",
-    "piece-activity",
-    "pawn-structure"
+    "piece-activity"
   ],
   "relatedLessons": [],
   "examples": []

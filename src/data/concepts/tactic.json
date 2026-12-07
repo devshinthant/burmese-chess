@@ -9,8 +9,7 @@
   },
   "prerequisites": [
     "threat",
-    "hanging-piece",
-    "check"
+    "hanging-piece"
   ],
   "relatedLessons": [],
   "examples": []

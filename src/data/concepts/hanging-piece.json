@@ -9,8 +9,7 @@
   },
   "prerequisites": [
     "defending",
-    "material",
-    "threat"
+    "material"
   ],
   "relatedLessons": [
     "lesson-hanging-piece-01"

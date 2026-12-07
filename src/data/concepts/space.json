@@ -9,8 +9,7 @@
   },
   "prerequisites": [
     "center-control",
-    "pawn-structure",
-    "piece-activity"
+    "pawn-structure"
   ],
   "relatedLessons": [],
   "examples": []

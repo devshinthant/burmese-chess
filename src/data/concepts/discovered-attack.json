@@ -8,8 +8,7 @@
     "needsReview": true
   },
   "prerequisites": [
-    "tactic",
-    "threat"
+    "tactic"
   ],
   "relatedLessons": [
     "lesson-discovered-attack-01"

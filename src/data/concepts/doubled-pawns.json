@@ -8,8 +8,7 @@
     "needsReview": true
   },
   "prerequisites": [
-    "pawn-structure",
-    "defending"
+    "pawn-structure"
   ],
   "relatedLessons": [],
   "examples": []

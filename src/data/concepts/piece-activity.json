@@ -8,8 +8,7 @@
     "needsReview": true
   },
   "prerequisites": [
-    "development",
-    "center-control"
+    "development"
   ],
   "relatedLessons": [],
   "examples": []

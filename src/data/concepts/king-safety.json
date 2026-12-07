@@ -9,8 +9,7 @@
   },
   "prerequisites": [
     "check",
-    "castling",
-    "threat"
+    "castling"
   ],
   "relatedLessons": [],
   "examples": []
