@@ -1,0 +1,64 @@
+{
+  "id": "lesson-checkmate-02",
+  "conceptId": "checkmate",
+  "level": "beginner",
+  "title": {
+    "en": "Two-rook mate",
+    "my": "Rook နှစ်ခုဖြင့် Checkmate",
+    "needsReview": true
+  },
+  "instructions": {
+    "en": "Two rooks can mate a king on the edge. One rook guards the seventh rank so the king can't step forward; the other gives check on the eighth.",
+    "my": "Rook နှစ်ခုဖြင့် အစွန်းရှိ King ကို Checkmate ပေးနိုင်သည်။ Rook တစ်ခုက Rank 7 ကို စောင့်ထားသဖြင့် King ရှေ့မတိုးနိုင်၊ အခြား Rook က Rank 8 တွင် Check ပေးသည်။",
+    "needsReview": true
+  },
+  "startFen": "4k3/1R6/8/8/8/8/8/R5K1 w - - 0 1",
+  "playerColor": "white",
+  "opponent": {
+    "mode": "scripted",
+    "skill": 0,
+    "script": [
+      {
+        "expect": [
+          "a1a8"
+        ]
+      }
+    ]
+  },
+  "solution": [
+    "a1a8"
+  ],
+  "hints": [
+    {
+      "en": "Your rook on b7 already covers the whole seventh rank.",
+      "my": "b7 ရှိ သင့် Rook က Rank 7 တစ်ခုလုံးကို ထိန်းထားပြီး ဖြစ်သည်။",
+      "needsReview": true
+    },
+    {
+      "en": "Bring the other rook up the a-file to the eighth rank.",
+      "my": "အခြား Rook ကို a File အတိုင်း Rank 8 သို့ တက်ပါ။",
+      "needsReview": true
+    }
+  ],
+  "success": {
+    "type": "checkmate",
+    "params": {
+      "maxMoves": 1
+    }
+  },
+  "feedback": {
+    "onGoodMove": {
+      "en": "Checkmate! This is called the ladder mate.",
+      "my": "Checkmate! ဤသည်ကို လှေကား Checkmate ဟု ခေါ်သည်။",
+      "needsReview": true
+    },
+    "onWrongMove": {
+      "en": "Not mate yet: keep the rook on b7 guarding the seventh rank, and check with the other rook.",
+      "my": "Checkmate မဖြစ်သေးပါ- b7 ရှိ Rook ကို Rank 7 တွင် ထားပြီး အခြား Rook ဖြင့် Check ပေးပါ။",
+      "needsReview": true
+    }
+  },
+  "next": [
+    "lesson-stalemate-01"
+  ]
+}

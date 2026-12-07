@@ -1,0 +1,67 @@
+{
+  "id": "lesson-promotion-01",
+  "conceptId": "promotion",
+  "level": "beginner",
+  "title": {
+    "en": "Promote your pawn",
+    "my": "Pawn ကို Promote လုပ်ပါ",
+    "needsReview": true
+  },
+  "instructions": {
+    "en": "A pawn that reaches the last rank becomes a new piece. Push your pawn to e8 and make it a queen, the strongest piece.",
+    "my": "နောက်ဆုံး Rank သို့ ရောက်သော Pawn သည် အရုပ်အသစ် ဖြစ်လာသည်။ သင့် Pawn ကို e8 သို့ တိုးပြီး အားအကောင်းဆုံး အရုပ် ဖြစ်သော Queen အဖြစ် ပြောင်းပါ။",
+    "needsReview": true
+  },
+  "startFen": "8/4P3/8/8/8/2K5/8/k7 w - - 0 1",
+  "playerColor": "white",
+  "opponent": {
+    "mode": "scripted",
+    "skill": 0,
+    "script": [
+      {
+        "expect": [
+          "e7e8q"
+        ],
+        "reply": "a1a2"
+      }
+    ]
+  },
+  "solution": [
+    "e7e8q"
+  ],
+  "hints": [
+    {
+      "en": "Your pawn on e7 is one step from the last rank.",
+      "my": "e7 ရှိ သင့် Pawn သည် နောက်ဆုံး Rank မှ တစ်ကွက်သာ လိုသည်။",
+      "needsReview": true
+    },
+    {
+      "en": "Move it to e8 and pick the queen.",
+      "my": "၎င်းကို e8 သို့ ရွှေ့ပြီး Queen ကို ရွေးပါ။",
+      "needsReview": true
+    }
+  ],
+  "success": {
+    "type": "piece-on-square",
+    "params": {
+      "piece": "q",
+      "square": "e8",
+      "maxMoves": 1
+    }
+  },
+  "feedback": {
+    "onGoodMove": {
+      "en": "A new queen! Now you can hunt the king.",
+      "my": "Queen အသစ် ရပြီ! ယခု King ကို လိုက်ဖမ်းနိုင်ပြီ။",
+      "needsReview": true
+    },
+    "onWrongMove": {
+      "en": "Promote on e8, and choose the queen.",
+      "my": "e8 တွင် Promote လုပ်ပြီး Queen ကို ရွေးပါ။",
+      "needsReview": true
+    }
+  },
+  "next": [
+    "lesson-en-passant-01"
+  ]
+}

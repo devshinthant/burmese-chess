@@ -288,7 +288,7 @@ _None._
 
 ## Lessons (src/data/lessons)
 
-### Draft Burmese to check (60)
+### Draft Burmese to check (108)
 
 | Lesson text | English | Burmese |
 | --- | --- | --- |
@@ -352,6 +352,54 @@ _None._
 | `lesson-castling-01.hint2` | Move the king from e1 to g1; the rook jumps over to f1. | King ကို e1 မှ g1 သို့ ရွှေ့ပါ။ Rook သည် f1 သို့ ကျော်ရွှေ့သွားမည်။ |
 | `lesson-castling-01.onGoodMove` | Castled. Your king is tucked away behind its pawns. | Castle လုပ်ပြီးပါပြီ။ သင့် King သည် ၎င်း၏ Pawn များနောက်တွင် လုံခြုံစွာ ရှိနေသည်။ |
 | `lesson-castling-01.onWrongMove` | That isn't castling. Move the king two squares towards the h1 rook. | ထိုသည် Castling မဟုတ်ပါ။ King ကို h1 ရှိ Rook ဘက်သို့ နှစ်ကွက် ရွှေ့ပါ။ |
+| `lesson-promotion-01.title` | Promote your pawn | Pawn ကို Promote လုပ်ပါ |
+| `lesson-promotion-01.instructions` | A pawn that reaches the last rank becomes a new piece. Push your pawn to e8 and make it a queen, the strongest piece. | နောက်ဆုံး Rank သို့ ရောက်သော Pawn သည် အရုပ်အသစ် ဖြစ်လာသည်။ သင့် Pawn ကို e8 သို့ တိုးပြီး အားအကောင်းဆုံး အရုပ် ဖြစ်သော Queen အဖြစ် ပြောင်းပါ။ |
+| `lesson-promotion-01.hint1` | Your pawn on e7 is one step from the last rank. | e7 ရှိ သင့် Pawn သည် နောက်ဆုံး Rank မှ တစ်ကွက်သာ လိုသည်။ |
+| `lesson-promotion-01.hint2` | Move it to e8 and pick the queen. | ၎င်းကို e8 သို့ ရွှေ့ပြီး Queen ကို ရွေးပါ။ |
+| `lesson-promotion-01.onGoodMove` | A new queen! Now you can hunt the king. | Queen အသစ် ရပြီ! ယခု King ကို လိုက်ဖမ်းနိုင်ပြီ။ |
+| `lesson-promotion-01.onWrongMove` | Promote on e8, and choose the queen. | e8 တွင် Promote လုပ်ပြီး Queen ကို ရွေးပါ။ |
+| `lesson-en-passant-01.title` | En passant | En passant |
+| `lesson-en-passant-01.instructions` | Black's pawn just moved two squares, from d7 to d5, and landed beside your pawn on e5. Right now, and only now, you can take it en passant: your pawn moves to d6 and the black pawn is removed. | အမည်း Pawn သည် d7 မှ d5 သို့ နှစ်ကွက် ရွှေ့လာပြီး e5 ရှိ သင့် Pawn ဘေးတွင် ရပ်နေသည်။ ယခုချိန်တွင်သာ En passant ဖြင့် စားနိုင်သည်- သင့် Pawn သည် d6 သို့ ရွှေ့ပြီး အမည်း Pawn ကို ဖယ်ရှားလိုက်မည်။ |
+| `lesson-en-passant-01.hint1` | Your pawn captures diagonally forward, onto the square the black pawn passed over. | သင့် Pawn သည် အမည်း Pawn ဖြတ်ကျော်သွားသော Square သို့ ထောင့်ဖြတ် ရှေ့တိုး စားသည်။ |
+| `lesson-en-passant-01.hint2` | Move your pawn from e5 to d6. | သင့် Pawn ကို e5 မှ d6 သို့ ရွှေ့ပါ။ |
+| `lesson-en-passant-01.onGoodMove` | En passant! The pawn on d5 is gone. | En passant! d5 ရှိ Pawn ပျောက်သွားပြီ။ |
+| `lesson-en-passant-01.onWrongMove` | Take the d5 pawn en passant by moving to d6. Wait one move and the chance is gone. | d6 သို့ ရွှေ့၍ d5 ရှိ Pawn ကို En passant စားပါ။ တစ်ကွက် စောင့်လိုက်လျှင် အခွင့်အရေး ဆုံးရှုံးမည်။ |
+| `lesson-hanging-piece-01.title` | Spot the free piece | အလကား အရုပ်ကို ရှာပါ |
+| `lesson-hanging-piece-01.instructions` | A hanging piece is attacked and not defended. One black piece is hanging, far from your pieces. Look along every line your pieces can reach, and take it. | အကာအကွယ်မဲ့ အရုပ်ဆိုသည်မှာ တိုက်ခိုက်ခံနေရပြီး မည်သူမျှ မကာကွယ်ထားသော အရုပ် ဖြစ်သည်။ အမည်း အရုပ်တစ်ခုသည် သင့်အရုပ်များနှင့် ဝေးသော နေရာတွင် အကာအကွယ်မဲ့ ဖြစ်နေသည်။ သင့်အရုပ်များ ရောက်နိုင်သော လမ်းကြောင်းတိုင်းကို ကြည့်ပြီး စားပါ။ |
+| `lesson-hanging-piece-01.hint1` | Long diagonals are easy to miss. Follow your bishop's diagonal to the corner. | ရှည်လျားသော Diagonal များကို လွတ်သွားတတ်သည်။ သင့် Bishop ၏ Diagonal အတိုင်း ထောင့်အထိ လိုက်ကြည့်ပါ။ |
+| `lesson-hanging-piece-01.hint2` | The rook on h8 has no defender. | h8 ရှိ Rook ကို မည်သူမျှ မကာကွယ်ထားပါ။ |
+| `lesson-hanging-piece-01.onGoodMove` | A free rook! Always check what your long-range pieces can reach. | Rook တစ်ခု အလကား ရပြီ! သင့် အဝေးတိုက် အရုပ်များ ဘယ်အထိ ရောက်နိုင်သည်ကို အမြဲ စစ်ပါ။ |
+| `lesson-hanging-piece-01.onWrongMove` | That doesn't win anything. One black piece can be taken for free: look along the long diagonal. | ထို Move က ဘာမှ မရပါ။ အမည်း အရုပ်တစ်ခုကို အလကား စားနိုင်သည်- ရှည်လျားသော Diagonal အတိုင်း ကြည့်ပါ။ |
+| `lesson-fork-02.title` | Pawn fork | Pawn ဖြင့် Fork |
+| `lesson-fork-02.instructions` | Even a pawn can fork. Push your pawn so it attacks the knight and the bishop at once. Black can save only one: then take the other. | Pawn ကလည်း Fork လုပ်နိုင်သည်။ Knight နှင့် Bishop ကို တစ်ပြိုင်နက် တိုက်နိုင်အောင် သင့် Pawn ကို တိုးပါ။ အမည်းက တစ်ခုကိုသာ ကယ်နိုင်မည်- ထို့နောက် ကျန်တစ်ခုကို စားပါ။ |
+| `lesson-fork-02.hint1` | A pawn attacks the two squares diagonally in front of it. | Pawn သည် ၎င်း၏ ရှေ့ ထောင့်ဖြတ် Square နှစ်ခုကို တိုက်သည်။ |
+| `lesson-fork-02.hint2` | On d5, your pawn attacks c6 and e6, and your knight on c3 protects it. | d5 တွင် သင့် Pawn သည် c6 နှင့် e6 ကို တိုက်ပြီး c3 ရှိ သင့် Knight က ၎င်းကို ကာကွယ်ပေးသည်။ |
+| `lesson-fork-02.onGoodMove` | Fork! Black can't save both pieces. | Fork! အမည်းက အရုပ် နှစ်ခုလုံးကို မကယ်နိုင်ပါ။ |
+| `lesson-fork-02.onWrongMove` | Find the pawn move that attacks both black pieces, then take the one left behind. | အမည်း အရုပ် နှစ်ခုလုံးကို တိုက်နိုင်သော Pawn Move ကို ရှာပါ၊ ထို့နောက် ကျန်ခဲ့သော အရုပ်ကို စားပါ။ |
+| `lesson-discovered-attack-01.title` | Discovered attack | Discovered attack |
+| `lesson-discovered-attack-01.instructions` | Your bishop stands between your rook and the black king. Move the bishop with a threat of its own: the rook gives check, Black must answer it, and the bishop's threat comes true. | သင့် Bishop သည် သင့် Rook နှင့် အမည်း King ကြားတွင် ရပ်နေသည်။ Bishop ကို ကိုယ်ပိုင် ခြိမ်းခြောက်မှုဖြင့် ရွှေ့ပါ- Rook က Check ပေးမည်၊ အမည်းက Check ကို ဖြေရှင်းရမည်ဖြစ်ပြီး Bishop ၏ ခြိမ်းခြောက်မှု အကောင်အထည်ပေါ်လာမည်။ |
+| `lesson-discovered-attack-01.hint1` | Any bishop move lets the rook on e1 give check. Which one also attacks the queen on a4? | Bishop ဘယ်လို ရွှေ့ရွှေ့ e1 ရှိ Rook က Check ပေးမည်။ ဘယ် Move က a4 ရှိ Queen ကိုပါ တိုက်သလဲ။ |
+| `lesson-discovered-attack-01.hint2` | From c2, the bishop attacks a4 along the diagonal. | c2 မှ Bishop သည် Diagonal အတိုင်း a4 ကို တိုက်သည်။ |
+| `lesson-discovered-attack-01.onGoodMove` | Discovered check! Black has to save the king, so the queen falls. | Discovered check! အမည်းက King ကို ကယ်ရသဖြင့် Queen ဆုံးရှုံးရပြီ။ |
+| `lesson-discovered-attack-01.onWrongMove` | Move the bishop to a square where it attacks the queen, so the rook gives check. Then take the queen. | Queen ကို တိုက်နိုင်သော Square သို့ Bishop ကို ရွှေ့ပါ၊ ထိုအခါ Rook က Check ပေးမည်။ ထို့နောက် Queen ကို စားပါ။ |
+| `lesson-double-check-01.title` | Double check | Double check |
+| `lesson-double-check-01.instructions` | In a double check, two pieces give check at once. Blocking or capturing can't stop both, so the king must move. Here the black king has no square to go to: give double check and it's checkmate. | Double check တွင် အရုပ် နှစ်ခုက တစ်ပြိုင်နက် Check ပေးသည်။ ကြားခံပိတ်ခြင်း သို့မဟုတ် စားခြင်းဖြင့် နှစ်ခုလုံးကို မတားနိုင်သဖြင့် King သည် ရွှေ့ရမည်။ ဤနေရာတွင် အမည်း King ပြေးစရာ Square မရှိပါ- Double check ပေးလိုက်လျှင် Checkmate ဖြစ်မည်။ |
+| `lesson-double-check-01.hint1` | Your knight blocks the rook's line to the king. Where can the knight jump to give check as well? | သင့် Knight က King ဆီသို့ Rook ၏ လမ်းကြောင်းကို ပိတ်ထားသည်။ Knight သည် Check ပါ ပေးနိုင်ရန် မည်သည့်နေရာသို့ ခုန်နိုင်သလဲ။ |
+| `lesson-double-check-01.hint2` | From d6 or f6, the knight checks e8, and the rook checks along the e-file. | d6 သို့မဟုတ် f6 မှ Knight က e8 ကို Check ပေးပြီး Rook က e File အတိုင်း Check ပေးသည်။ |
+| `lesson-double-check-01.onGoodMove` | Double check, and checkmate! | Double check နှင့် Checkmate! |
+| `lesson-double-check-01.onWrongMove` | That isn't checkmate. Jump the knight to a square where it gives check too, alongside the rook. | ထိုသည် Checkmate မဟုတ်ပါ။ Rook နှင့်အတူ Check ပေးနိုင်သော Square သို့ Knight ကို ခုန်ပါ။ |
+| `lesson-checkmate-02.title` | Two-rook mate | Rook နှစ်ခုဖြင့် Checkmate |
+| `lesson-checkmate-02.instructions` | Two rooks can mate a king on the edge. One rook guards the seventh rank so the king can't step forward; the other gives check on the eighth. | Rook နှစ်ခုဖြင့် အစွန်းရှိ King ကို Checkmate ပေးနိုင်သည်။ Rook တစ်ခုက Rank 7 ကို စောင့်ထားသဖြင့် King ရှေ့မတိုးနိုင်၊ အခြား Rook က Rank 8 တွင် Check ပေးသည်။ |
+| `lesson-checkmate-02.hint1` | Your rook on b7 already covers the whole seventh rank. | b7 ရှိ သင့် Rook က Rank 7 တစ်ခုလုံးကို ထိန်းထားပြီး ဖြစ်သည်။ |
+| `lesson-checkmate-02.hint2` | Bring the other rook up the a-file to the eighth rank. | အခြား Rook ကို a File အတိုင်း Rank 8 သို့ တက်ပါ။ |
+| `lesson-checkmate-02.onGoodMove` | Checkmate! This is called the ladder mate. | Checkmate! ဤသည်ကို လှေကား Checkmate ဟု ခေါ်သည်။ |
+| `lesson-checkmate-02.onWrongMove` | Not mate yet: keep the rook on b7 guarding the seventh rank, and check with the other rook. | Checkmate မဖြစ်သေးပါ- b7 ရှိ Rook ကို Rank 7 တွင် ထားပြီး အခြား Rook ဖြင့် Check ပေးပါ။ |
+| `lesson-stalemate-01.title` | Mate, don't stalemate | Stalemate မဟုတ်ဘဲ Checkmate ပေးပါ |
+| `lesson-stalemate-01.instructions` | If the side to move has no legal move and is not in check, it's stalemate: a draw, even when you have a queen. Checkmate the black king in one move, and don't leave it stuck without check. | ရွှေ့ရမည့်ဘက်တွင် စည်းမျဉ်းနှင့်ညီသော Move မရှိဘဲ Check လည်း မခံရလျှင် Stalemate ဖြစ်သည်- Queen ရှိနေသော်လည်း သရေ ကျသည်။ အမည်း King ကို တစ်ကွက်တည်းဖြင့် Checkmate ပေးပါ၊ Check မပေးဘဲ ပိတ်မိအောင် မထားခဲ့ပါနှင့်။ |
+| `lesson-stalemate-01.hint1` | Your king already covers a7 and b7. A move like Qc7 takes b8 too, without check: that's stalemate. | သင့် King က a7 နှင့် b7 ကို ထိန်းထားပြီး ဖြစ်သည်။ Qc7 ကဲ့သို့ Move က Check မပေးဘဲ b8 ကိုပါ ပိတ်လိုက်သဖြင့် Stalemate ဖြစ်သည်။ |
+| `lesson-stalemate-01.hint2` | Check along the eighth rank from d8. | d8 မှ Rank 8 အတိုင်း Check ပေးပါ။ |
+| `lesson-stalemate-01.onGoodMove` | Checkmate, not stalemate. Well spotted! | Stalemate မဟုတ်ဘဲ Checkmate! ကောင်းကောင်း မြင်ခဲ့သည်။ |
+| `lesson-stalemate-01.onWrongMove` | Not checkmate. Make sure your move gives check, or it may be stalemate. | Checkmate မဟုတ်ပါ။ သင့် Move က Check ပေးကြောင်း သေချာပါစေ၊ မဟုတ်လျှင် Stalemate ဖြစ်နိုင်သည်။ |
 
 ### Missing Burmese (0)
 

@@ -11,6 +11,8 @@
     "discovered-attack",
     "check"
   ],
-  "relatedLessons": [],
+  "relatedLessons": [
+    "lesson-double-check-01"
+  ],
   "examples": []
 }

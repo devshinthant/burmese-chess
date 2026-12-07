@@ -10,6 +10,8 @@
   "prerequisites": [
     "capture"
   ],
-  "relatedLessons": [],
+  "relatedLessons": [
+    "lesson-en-passant-01"
+  ],
   "examples": []
 }

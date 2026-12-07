@@ -10,6 +10,8 @@
   "prerequisites": [
     "tactic"
   ],
-  "relatedLessons": [],
+  "relatedLessons": [
+    "lesson-discovered-attack-01"
+  ],
   "examples": []
 }

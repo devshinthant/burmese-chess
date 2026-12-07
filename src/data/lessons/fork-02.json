@@ -1,0 +1,73 @@
+{
+  "id": "lesson-fork-02",
+  "conceptId": "fork",
+  "level": "beginner",
+  "title": {
+    "en": "Pawn fork",
+    "my": "Pawn ဖြင့် Fork",
+    "needsReview": true
+  },
+  "instructions": {
+    "en": "Even a pawn can fork. Push your pawn so it attacks the knight and the bishop at once. Black can save only one: then take the other.",
+    "my": "Pawn ကလည်း Fork လုပ်နိုင်သည်။ Knight နှင့် Bishop ကို တစ်ပြိုင်နက် တိုက်နိုင်အောင် သင့် Pawn ကို တိုးပါ။ အမည်းက တစ်ခုကိုသာ ကယ်နိုင်မည်- ထို့နောက် ကျန်တစ်ခုကို စားပါ။",
+    "needsReview": true
+  },
+  "startFen": "6k1/6pp/2n1b3/8/3P4/2N5/5PPP/6K1 w - - 0 1",
+  "playerColor": "white",
+  "opponent": {
+    "mode": "scripted",
+    "skill": 0,
+    "script": [
+      {
+        "expect": [
+          "d4d5"
+        ],
+        "reply": "c6e5"
+      },
+      {
+        "expect": [
+          "d5e6"
+        ],
+        "reply": "g8f8"
+      }
+    ]
+  },
+  "solution": [
+    "d4d5",
+    "d5e6"
+  ],
+  "hints": [
+    {
+      "en": "A pawn attacks the two squares diagonally in front of it.",
+      "my": "Pawn သည် ၎င်း၏ ရှေ့ ထောင့်ဖြတ် Square နှစ်ခုကို တိုက်သည်။",
+      "needsReview": true
+    },
+    {
+      "en": "On d5, your pawn attacks c6 and e6, and your knight on c3 protects it.",
+      "my": "d5 တွင် သင့် Pawn သည် c6 နှင့် e6 ကို တိုက်ပြီး c3 ရှိ သင့် Knight က ၎င်းကို ကာကွယ်ပေးသည်။",
+      "needsReview": true
+    }
+  ],
+  "success": {
+    "type": "material-gain",
+    "params": {
+      "amount": 3,
+      "maxMoves": 2
+    }
+  },
+  "feedback": {
+    "onGoodMove": {
+      "en": "Fork! Black can't save both pieces.",
+      "my": "Fork! အမည်းက အရုပ် နှစ်ခုလုံးကို မကယ်နိုင်ပါ။",
+      "needsReview": true
+    },
+    "onWrongMove": {
+      "en": "Find the pawn move that attacks both black pieces, then take the one left behind.",
+      "my": "အမည်း အရုပ် နှစ်ခုလုံးကို တိုက်နိုင်သော Pawn Move ကို ရှာပါ၊ ထို့နောက် ကျန်ခဲ့သော အရုပ်ကို စားပါ။",
+      "needsReview": true
+    }
+  },
+  "next": [
+    "lesson-discovered-attack-01"
+  ]
+}

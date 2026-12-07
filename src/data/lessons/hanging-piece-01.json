@@ -1,0 +1,66 @@
+{
+  "id": "lesson-hanging-piece-01",
+  "conceptId": "hanging-piece",
+  "level": "beginner",
+  "title": {
+    "en": "Spot the free piece",
+    "my": "အလကား အရုပ်ကို ရှာပါ",
+    "needsReview": true
+  },
+  "instructions": {
+    "en": "A hanging piece is attacked and not defended. One black piece is hanging, far from your pieces. Look along every line your pieces can reach, and take it.",
+    "my": "အကာအကွယ်မဲ့ အရုပ်ဆိုသည်မှာ တိုက်ခိုက်ခံနေရပြီး မည်သူမျှ မကာကွယ်ထားသော အရုပ် ဖြစ်သည်။ အမည်း အရုပ်တစ်ခုသည် သင့်အရုပ်များနှင့် ဝေးသော နေရာတွင် အကာအကွယ်မဲ့ ဖြစ်နေသည်။ သင့်အရုပ်များ ရောက်နိုင်သော လမ်းကြောင်းတိုင်းကို ကြည့်ပြီး စားပါ။",
+    "needsReview": true
+  },
+  "startFen": "2k4r/8/4p3/3n4/8/5N2/1B3PPP/6K1 w - - 0 1",
+  "playerColor": "white",
+  "opponent": {
+    "mode": "scripted",
+    "skill": 0,
+    "script": [
+      {
+        "expect": [
+          "b2h8"
+        ],
+        "reply": "c8d7"
+      }
+    ]
+  },
+  "solution": [
+    "b2h8"
+  ],
+  "hints": [
+    {
+      "en": "Long diagonals are easy to miss. Follow your bishop's diagonal to the corner.",
+      "my": "ရှည်လျားသော Diagonal များကို လွတ်သွားတတ်သည်။ သင့် Bishop ၏ Diagonal အတိုင်း ထောင့်အထိ လိုက်ကြည့်ပါ။",
+      "needsReview": true
+    },
+    {
+      "en": "The rook on h8 has no defender.",
+      "my": "h8 ရှိ Rook ကို မည်သူမျှ မကာကွယ်ထားပါ။",
+      "needsReview": true
+    }
+  ],
+  "success": {
+    "type": "material-gain",
+    "params": {
+      "amount": 5,
+      "maxMoves": 1
+    }
+  },
+  "feedback": {
+    "onGoodMove": {
+      "en": "A free rook! Always check what your long-range pieces can reach.",
+      "my": "Rook တစ်ခု အလကား ရပြီ! သင့် အဝေးတိုက် အရုပ်များ ဘယ်အထိ ရောက်နိုင်သည်ကို အမြဲ စစ်ပါ။",
+      "needsReview": true
+    },
+    "onWrongMove": {
+      "en": "That doesn't win anything. One black piece can be taken for free: look along the long diagonal.",
+      "my": "ထို Move က ဘာမှ မရပါ။ အမည်း အရုပ်တစ်ခုကို အလကား စားနိုင်သည်- ရှည်လျားသော Diagonal အတိုင်း ကြည့်ပါ။",
+      "needsReview": true
+    }
+  },
+  "next": [
+    "lesson-fork-02"
+  ]
+}

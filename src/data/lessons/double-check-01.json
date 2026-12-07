@@ -1,0 +1,65 @@
+{
+  "id": "lesson-double-check-01",
+  "conceptId": "double-check",
+  "level": "intermediate",
+  "title": {
+    "en": "Double check",
+    "my": "Double check",
+    "needsReview": true
+  },
+  "instructions": {
+    "en": "In a double check, two pieces give check at once. Blocking or capturing can't stop both, so the king must move. Here the black king has no square to go to: give double check and it's checkmate.",
+    "my": "Double check တွင် အရုပ် နှစ်ခုက တစ်ပြိုင်နက် Check ပေးသည်။ ကြားခံပိတ်ခြင်း သို့မဟုတ် စားခြင်းဖြင့် နှစ်ခုလုံးကို မတားနိုင်သဖြင့် King သည် ရွှေ့ရမည်။ ဤနေရာတွင် အမည်း King ပြေးစရာ Square မရှိပါ- Double check ပေးလိုက်လျှင် Checkmate ဖြစ်မည်။",
+    "needsReview": true
+  },
+  "startFen": "3qkb2/3p1p2/8/8/4N3/8/5PPP/4R1K1 w - - 0 1",
+  "playerColor": "white",
+  "opponent": {
+    "mode": "scripted",
+    "skill": 0,
+    "script": [
+      {
+        "expect": [
+          "e4f6",
+          "e4d6"
+        ]
+      }
+    ]
+  },
+  "solution": [
+    "e4f6"
+  ],
+  "hints": [
+    {
+      "en": "Your knight blocks the rook's line to the king. Where can the knight jump to give check as well?",
+      "my": "သင့် Knight က King ဆီသို့ Rook ၏ လမ်းကြောင်းကို ပိတ်ထားသည်။ Knight သည် Check ပါ ပေးနိုင်ရန် မည်သည့်နေရာသို့ ခုန်နိုင်သလဲ။",
+      "needsReview": true
+    },
+    {
+      "en": "From d6 or f6, the knight checks e8, and the rook checks along the e-file.",
+      "my": "d6 သို့မဟုတ် f6 မှ Knight က e8 ကို Check ပေးပြီး Rook က e File အတိုင်း Check ပေးသည်။",
+      "needsReview": true
+    }
+  ],
+  "success": {
+    "type": "checkmate",
+    "params": {
+      "maxMoves": 1
+    }
+  },
+  "feedback": {
+    "onGoodMove": {
+      "en": "Double check, and checkmate!",
+      "my": "Double check နှင့် Checkmate!",
+      "needsReview": true
+    },
+    "onWrongMove": {
+      "en": "That isn't checkmate. Jump the knight to a square where it gives check too, alongside the rook.",
+      "my": "ထိုသည် Checkmate မဟုတ်ပါ။ Rook နှင့်အတူ Check ပေးနိုင်သော Square သို့ Knight ကို ခုန်ပါ။",
+      "needsReview": true
+    }
+  },
+  "next": [
+    "lesson-checkmate-02"
+  ]
+}

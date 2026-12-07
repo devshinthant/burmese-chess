@@ -56,5 +56,7 @@
       "needsReview": true
     }
   },
-  "next": []
+  "next": [
+    "lesson-promotion-01"
+  ]
 }

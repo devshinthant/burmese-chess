@@ -11,6 +11,8 @@
     "defending",
     "material"
   ],
-  "relatedLessons": [],
+  "relatedLessons": [
+    "lesson-hanging-piece-01"
+  ],
   "examples": []
 }

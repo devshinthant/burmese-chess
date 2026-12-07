@@ -1,0 +1,73 @@
+{
+  "id": "lesson-discovered-attack-01",
+  "conceptId": "discovered-attack",
+  "level": "beginner",
+  "title": {
+    "en": "Discovered attack",
+    "my": "Discovered attack",
+    "needsReview": true
+  },
+  "instructions": {
+    "en": "Your bishop stands between your rook and the black king. Move the bishop with a threat of its own: the rook gives check, Black must answer it, and the bishop's threat comes true.",
+    "my": "သင့် Bishop သည် သင့် Rook နှင့် အမည်း King ကြားတွင် ရပ်နေသည်။ Bishop ကို ကိုယ်ပိုင် ခြိမ်းခြောက်မှုဖြင့် ရွှေ့ပါ- Rook က Check ပေးမည်၊ အမည်းက Check ကို ဖြေရှင်းရမည်ဖြစ်ပြီး Bishop ၏ ခြိမ်းခြောက်မှု အကောင်အထည်ပေါ်လာမည်။",
+    "needsReview": true
+  },
+  "startFen": "4k3/5ppp/8/8/q3B3/8/5PPP/4R1K1 w - - 0 1",
+  "playerColor": "white",
+  "opponent": {
+    "mode": "scripted",
+    "skill": 0,
+    "script": [
+      {
+        "expect": [
+          "e4c2"
+        ],
+        "reply": "e8f8"
+      },
+      {
+        "expect": [
+          "c2a4"
+        ],
+        "reply": "f8g8"
+      }
+    ]
+  },
+  "solution": [
+    "e4c2",
+    "c2a4"
+  ],
+  "hints": [
+    {
+      "en": "Any bishop move lets the rook on e1 give check. Which one also attacks the queen on a4?",
+      "my": "Bishop ဘယ်လို ရွှေ့ရွှေ့ e1 ရှိ Rook က Check ပေးမည်။ ဘယ် Move က a4 ရှိ Queen ကိုပါ တိုက်သလဲ။",
+      "needsReview": true
+    },
+    {
+      "en": "From c2, the bishop attacks a4 along the diagonal.",
+      "my": "c2 မှ Bishop သည် Diagonal အတိုင်း a4 ကို တိုက်သည်။",
+      "needsReview": true
+    }
+  ],
+  "success": {
+    "type": "material-gain",
+    "params": {
+      "amount": 9,
+      "maxMoves": 2
+    }
+  },
+  "feedback": {
+    "onGoodMove": {
+      "en": "Discovered check! Black has to save the king, so the queen falls.",
+      "my": "Discovered check! အမည်းက King ကို ကယ်ရသဖြင့် Queen ဆုံးရှုံးရပြီ။",
+      "needsReview": true
+    },
+    "onWrongMove": {
+      "en": "Move the bishop to a square where it attacks the queen, so the rook gives check. Then take the queen.",
+      "my": "Queen ကို တိုက်နိုင်သော Square သို့ Bishop ကို ရွှေ့ပါ၊ ထိုအခါ Rook က Check ပေးမည်။ ထို့နောက် Queen ကို စားပါ။",
+      "needsReview": true
+    }
+  },
+  "next": [
+    "lesson-double-check-01"
+  ]
+}

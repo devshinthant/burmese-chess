@@ -65,7 +65,7 @@ Source brief: `chess-project-brief.md` (Burmese Chess Coach). Build one phase at
 - Lessons are JSON in `src/data/lessons/`, played by one generic player (`/lessons`, `/lessons/:id`). Schema follows the brief, plus `solution` (one winning line: the last hint shows it as an arrow, and tests replay it) and per-step `expect`/`reply` in the script.
 - Success checks in `src/lib/lessons/success.ts` (pure, unit-tested): `checkmate`, `give-check`, `piece-on-square`, `material-gain` (judged after the opponent's reply), `survive-n-moves`.
 - Wrong moves (outside the script, or failing the goal) show feedback and a "Try again" that undoes them. Hints are revealed one at a time.
-- 10 beginner lessons: knight movement, capture, defending (vs engine), check, mate in one, fork, pin, skewer, back-rank mate, castling. Chained with `next`; progress and unlocks saved locally.
+- 18 lessons: knight movement, capture, defending (vs engine), check, mate in one, fork, pin, skewer, back-rank mate, castling, then (added 2026-12-07) promotion, en passant, hanging piece, pawn fork, discovered attack, double check (intermediate), two-rook mate, mate-don't-stalemate. Chained with `next`; progress and unlocks saved locally.
 - Build checks: every lesson's concept exists and links back via `relatedLessons`, the start FEN is legal with the learner to move, and every scripted solution actually wins.
 - Concept cards link to their lessons, with ✓ when done. Lesson text is listed in `NEEDS_REVIEW.md`.
 

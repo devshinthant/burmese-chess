@@ -10,6 +10,8 @@
   "prerequisites": [
     "checkmate"
   ],
-  "relatedLessons": [],
+  "relatedLessons": [
+    "lesson-stalemate-01"
+  ],
   "examples": []
 }

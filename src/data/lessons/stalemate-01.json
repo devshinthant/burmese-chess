@@ -1,0 +1,62 @@
+{
+  "id": "lesson-stalemate-01",
+  "conceptId": "stalemate",
+  "level": "beginner",
+  "title": {
+    "en": "Mate, don't stalemate",
+    "my": "Stalemate မဟုတ်ဘဲ Checkmate ပေးပါ",
+    "needsReview": true
+  },
+  "instructions": {
+    "en": "If the side to move has no legal move and is not in check, it's stalemate: a draw, even when you have a queen. Checkmate the black king in one move, and don't leave it stuck without check.",
+    "my": "ရွှေ့ရမည့်ဘက်တွင် စည်းမျဉ်းနှင့်ညီသော Move မရှိဘဲ Check လည်း မခံရလျှင် Stalemate ဖြစ်သည်- Queen ရှိနေသော်လည်း သရေ ကျသည်။ အမည်း King ကို တစ်ကွက်တည်းဖြင့် Checkmate ပေးပါ၊ Check မပေးဘဲ ပိတ်မိအောင် မထားခဲ့ပါနှင့်။",
+    "needsReview": true
+  },
+  "startFen": "k7/8/1K6/8/8/8/8/3Q4 w - - 0 1",
+  "playerColor": "white",
+  "opponent": {
+    "mode": "scripted",
+    "skill": 0,
+    "script": [
+      {
+        "expect": [
+          "d1d8"
+        ]
+      }
+    ]
+  },
+  "solution": [
+    "d1d8"
+  ],
+  "hints": [
+    {
+      "en": "Your king already covers a7 and b7. A move like Qc7 takes b8 too, without check: that's stalemate.",
+      "my": "သင့် King က a7 နှင့် b7 ကို ထိန်းထားပြီး ဖြစ်သည်။ Qc7 ကဲ့သို့ Move က Check မပေးဘဲ b8 ကိုပါ ပိတ်လိုက်သဖြင့် Stalemate ဖြစ်သည်။",
+      "needsReview": true
+    },
+    {
+      "en": "Check along the eighth rank from d8.",
+      "my": "d8 မှ Rank 8 အတိုင်း Check ပေးပါ။",
+      "needsReview": true
+    }
+  ],
+  "success": {
+    "type": "checkmate",
+    "params": {
+      "maxMoves": 1
+    }
+  },
+  "feedback": {
+    "onGoodMove": {
+      "en": "Checkmate, not stalemate. Well spotted!",
+      "my": "Stalemate မဟုတ်ဘဲ Checkmate! ကောင်းကောင်း မြင်ခဲ့သည်။",
+      "needsReview": true
+    },
+    "onWrongMove": {
+      "en": "Not checkmate. Make sure your move gives check, or it may be stalemate.",
+      "my": "Checkmate မဟုတ်ပါ။ သင့် Move က Check ပေးကြောင်း သေချာပါစေ၊ မဟုတ်လျှင် Stalemate ဖြစ်နိုင်သည်။",
+      "needsReview": true
+    }
+  },
+  "next": []
+}

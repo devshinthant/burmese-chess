@@ -1,0 +1,66 @@
+{
+  "id": "lesson-en-passant-01",
+  "conceptId": "en-passant",
+  "level": "beginner",
+  "title": {
+    "en": "En passant",
+    "my": "En passant",
+    "needsReview": true
+  },
+  "instructions": {
+    "en": "Black's pawn just moved two squares, from d7 to d5, and landed beside your pawn on e5. Right now, and only now, you can take it en passant: your pawn moves to d6 and the black pawn is removed.",
+    "my": "အမည်း Pawn သည် d7 မှ d5 သို့ နှစ်ကွက် ရွှေ့လာပြီး e5 ရှိ သင့် Pawn ဘေးတွင် ရပ်နေသည်။ ယခုချိန်တွင်သာ En passant ဖြင့် စားနိုင်သည်- သင့် Pawn သည် d6 သို့ ရွှေ့ပြီး အမည်း Pawn ကို ဖယ်ရှားလိုက်မည်။",
+    "needsReview": true
+  },
+  "startFen": "4k3/8/8/3pP3/8/8/8/4K3 w - d6 0 1",
+  "playerColor": "white",
+  "opponent": {
+    "mode": "scripted",
+    "skill": 0,
+    "script": [
+      {
+        "expect": [
+          "e5d6"
+        ],
+        "reply": "e8d8"
+      }
+    ]
+  },
+  "solution": [
+    "e5d6"
+  ],
+  "hints": [
+    {
+      "en": "Your pawn captures diagonally forward, onto the square the black pawn passed over.",
+      "my": "သင့် Pawn သည် အမည်း Pawn ဖြတ်ကျော်သွားသော Square သို့ ထောင့်ဖြတ် ရှေ့တိုး စားသည်။",
+      "needsReview": true
+    },
+    {
+      "en": "Move your pawn from e5 to d6.",
+      "my": "သင့် Pawn ကို e5 မှ d6 သို့ ရွှေ့ပါ။",
+      "needsReview": true
+    }
+  ],
+  "success": {
+    "type": "material-gain",
+    "params": {
+      "amount": 1,
+      "maxMoves": 1
+    }
+  },
+  "feedback": {
+    "onGoodMove": {
+      "en": "En passant! The pawn on d5 is gone.",
+      "my": "En passant! d5 ရှိ Pawn ပျောက်သွားပြီ။",
+      "needsReview": true
+    },
+    "onWrongMove": {
+      "en": "Take the d5 pawn en passant by moving to d6. Wait one move and the chance is gone.",
+      "my": "d6 သို့ ရွှေ့၍ d5 ရှိ Pawn ကို En passant စားပါ။ တစ်ကွက် စောင့်လိုက်လျှင် အခွင့်အရေး ဆုံးရှုံးမည်။",
+      "needsReview": true
+    }
+  },
+  "next": [
+    "lesson-hanging-piece-01"
+  ]
+}
